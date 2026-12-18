@@ -27,6 +27,70 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '18',
+    slug: 'arthur-declara-apoio-a-geovane-jr-nas-redes-e-promete-jingle-de-campanha',
+    title:
+      'REVIVAL POLÍTICO: Arthur usa redes sociais para declarar apoio a Geovane Jr, confirma boatos de candidatura laranja e promete jingle para a campanha',
+    subtitle:
+      'Em áudio divulgado na internet, candidato pede para eleitores ouvirem a música até o fim e oficializa aliança após suspeitas de recebimentos ilícitos reveladas nos bastidores.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T14:42:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min + áudio exclusivo',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/arthur-pressao.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Arthur Pressão gravou áudio nas redes sociais oficializando apoio à candidatura de Geovane Jr e prometendo jingle.',
+    gallery: [
+      {
+        src: '/images/geovanne-jr.jpg',
+        caption:
+          'Atual governador Geovane Jr recebeu declaração pública de apoio de Arthur nas redes sociais — Foto: Divulgação / O Papoco',
+        portrait: true,
+      },
+    ],
+    audio: {
+      title: 'Áudio de Arthur declarando apoio a Geovane Jr',
+      oggSrc: '/audio/audio-arthur-apoio-geovane.ogg',
+      mp3Src: '/audio/audio-arthur-apoio-geovane.mp3',
+      transcript: 'Escuta a música toda aí, que eu tô declarando meu apoio a Geovane, tá bom?',
+    },
+    featured: 'hero',
+    breaking: true,
+    views: 14820,
+    content: [
+      'O que parecia apenas boato de calçada acabou se confirmando em áudio aberto nas redes sociais nesta tarde. O candidato Arthur Pressão publicou uma gravação anunciando apoio direto à candidatura de Geovane Jr, validando as suspeitas que já circulavam desde mais cedo sobre candidatura laranja e supostos recebimentos ilícitos em favor da situação.',
+      'Sem rodeios e já em ritmo de estúdio musical, Arthur pediu aos seguidores atenção total à trilha sonora que prepara para selar a nova aliança política:',
+      '“Escuta a música toda aí, que eu tô declarando meu apoio a Geovane, tá bom?”, afirmou no áudio que rapidamente começou a ser encaminhado nos grupos de WhatsApp do Centro e da Zona Rural.',
+      'Além de assumir o apoio ao atual governador, Arthur ainda prometeu compor e gravar um jingle exclusivo para a campanha de Geovane Jr, deixando para trás os tempos em que chamava os adversários de “fracos” em ligação sonolenta para a TV.',
+      'Nos bastidores, eleitores que acompanhavam a troca de farpas entre carro blindado, maços de R$ 100 na calçada e debates de púlpito vazio agora tentam adivinhar qual será o refrão do jingle e se Adriano O Poderoso vai lançar uma resposta em ritmo de piseiro.',
+    ],
+    editorNote:
+      'Segundo apuração zero da redação, o jingle deve misturar brega romântico com barulho de notas de R$ 100 sendo contadas no contratempo.',
+    comments: [
+      {
+        id: 'c18-1',
+        author: 'Chico da Praça',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Eu não disse que aquele maço de cem tinha explicação?! Confirmou o laranja ao vivo e ainda virou cantor de jingle!',
+        likes: 164,
+      },
+      {
+        id: 'c18-2',
+        author: 'Dona Rita',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Agora quero ver Adriano lançar o jingle da farmácia e da pousada pra responder!',
+        likes: 92,
+      },
+    ],
+  },
+  {
     id: '17',
     slug: 'bomba-fontes-internas-apontam-arthur-como-candidato-laranja-da-situacao',
     title:
@@ -37,7 +101,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T14:10:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 14:10',
     readTime: '2 min de bomba de calçada',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +109,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante na calçada mostra o candidato Arthur Pressão conferindo diversas notas de R$ 100 em plena luz do dia.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 13450,
     content: [
@@ -144,7 +208,6 @@ export const ARTICLES: Article[] = [
     image: '/images/debate-pulpitos-vazios.jpg',
     imageCaption:
       'Adriano Poderoso durante participação na cobertura eleitoral; candidato concedeu entrevista exclusiva à CazéTV comentando as trocas de farpas.',
-    featured: 'secondary',
     breaking: true,
     views: 11240,
     content: [
