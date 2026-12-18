@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '22',
+    slug: 'geovane-jr-e-flagrado-em-caminhada-noturna-com-mochila-suspeita-e-oposicao-reage',
+    title:
+      'Geovane Jr é flagrado em caminhada de campanha carregando “mochila” suspeita e oposição aponta fachada para compra de votos',
+    subtitle:
+      'Visitando eleitores à noite pelas ruas de paralelepípedo, candidato carregava volume em formato curioso que gerou boatos de propina; rivais garantem não temer demonstração de força política.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Vila Popular',
+    publishedAt: '2026-12-18T20:04:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de caminhada noturna',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-caminhada-mochila.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Registro noturno mostra o candidato Geovane Jr caminhando pelas ruas do bairro carregando uma misteriosa “mochila” em formato de violão.',
+    featured: 'hero',
+    breaking: true,
+    views: 20120,
+    content: [
+      'A campanha noturna em Monteiro ganhou mais uma imagem que está dando o que falar nos grupos de calçada. O candidato Geovane Jr foi flagrado caminhando por ruas de paralelepípedo durante uma série de visitas a eleitores, carregando nas costas uma grande mochila preta que imediatamente acendeu o radar de boatos da cidade.',
+      'Embora o formato suspeito da bagagem lembre suspeitosamente uma capa de violão — alimentando inclusive teorias antigas de que ele ainda estaria ensaiando serenata —, boatos que circulam nos bastidores afirmam que a mochila estaria na verdade cheia de propina.',
+      'Com a divulgação da foto de costas sob os postes da rua, a oposição não demorou a reagir e classificou a caminhada como uma “fachada para tentativa de compra de votos” em plena luz da lua.',
+      'Ainda segundo integrantes do grupo adversário, a movimentação noturna não intimida o outro lado da disputa: opositores garantem que não temem a demonstração de força política e prometem intensificar as rondas de fiscalização em todas as esquinas.',
+      'Enquanto isso, moradores que viram Geovane passar de chinelo e passo firme ainda tentam descobrir se dentro da mochila havia santinhos, notas dobradas ou apenas um violão afinado para tocar o próximo jingle ao vivo.',
+    ],
+    editorNote:
+      'A redação de O Papoco analisou a silhueta da mochila e concluiu com 0% de precisão técnica que ali cabem tanto R$ 500 mil em notas de dois reais quanto uma modão de seresta em Lá Maior.',
+    comments: [
+      {
+        id: 'c22-1',
+        author: 'Toinho da Vila',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 2 min',
+        text: 'Essa mochila em formato de violão não engana ninguém, ou tem serenata ou tem troco de campanha aí dentro kkkkk',
+        likes: 162,
+      },
+      {
+        id: 'c22-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Cada noite uma foto melhor que a outra! O Papoco tá cobrindo melhor que a CNN!',
+        likes: 94,
+      },
+    ],
+  },
+  {
     id: '21',
     slug: 'arthur-pressao-cobra-investigacoes-sobre-lavagem-e-desvio-de-santinhos-e-ameaca-tse',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T19:53:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 19:53',
     readTime: '2 min de tribunal de calçada',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Arthur Pressão endureceu o discurso como aliado de Geovane Jr e prometeu acionar o TSE caso não receba respostas.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 18940,
     content: [
@@ -160,7 +210,6 @@ export const ARTICLES: Article[] = [
       transcript:
         'Ê, tamo junto meu povo! Chega mais que a festa começou! (...) O gordo disparou, disparou, disparou! O imenso disparou, disparou, disparou! De bairro em bairro a notícia corre, o coração da nossa gente não se esconde...',
     },
-    featured: 'secondary',
     breaking: true,
     views: 16490,
     content: [
