@@ -27,6 +27,71 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '19',
+    slug: 'o-imenso-disparou-o-gordo-disparou-arthur-publica-jingle-de-geovane-jr',
+    title:
+      '“O imenso disparou, o gordo disparou!” — Candidato Arthur cumpre promessa e publica jingle oficial em apoio à campanha de Geovane Jr',
+    subtitle:
+      'Ao som de sanfona eletrônica e refrão grudento, faixa de 2 minutos e 22 segundos já toca nos carros de som e celebra a aliança entre Arthur Pressão e o atual governador.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T14:57:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min + jingle completo',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovanne-jr.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Geovane Jr ganhou jingle completo produzido após declaração pública de apoio de Arthur Pressão.',
+    gallery: [
+      {
+        src: '/images/arthur-pressao.jpg',
+        caption:
+          'Arthur Pressão cumpriu o prometido no áudio anterior e soltou a música completa para a campanha — Foto: Divulgação / O Papoco',
+        portrait: true,
+      },
+    ],
+    audio: {
+      title: 'Jingle Oficial — “O Gordo Disparou” (Apoio de Arthur a Geovane Jr)',
+      oggSrc: '/audio/jingle-o-gordo-disparou.ogg',
+      mp3Src: '/audio/jingle-o-gordo-disparou.mp3',
+      transcript:
+        'Ê, tamo junto meu povo! Chega mais que a festa começou! (...) O gordo disparou, disparou, disparou! O imenso disparou, disparou, disparou! De bairro em bairro a notícia corre, o coração da nossa gente não se esconde...',
+    },
+    featured: 'hero',
+    breaking: true,
+    views: 16490,
+    content: [
+      'Promessa feita, batidão entregue. Poucos minutos depois de anunciar nas redes sociais que gravaria uma música para selar sua aliança eleitoral, o candidato Arthur Pressão publicou oficialmente o jingle em apoio à campanha de Geovane Jr — e a faixa já está ecoando pelas ruas de Monteiro.',
+      'Abrindo com grito de locutor de vaquejada — “Ê, tamo junto meu povo! Chega mais que a festa começou!” — e puxando uma levada animada de sanfona e forró eletrônico, o jingle transforma as provocações dos últimos debates em refrão de paredão.',
+      'No trecho principal que já caiu na boca do eleitorado do Centro e da Zona Rural, o coro repete sem piedade: “O gordo disparou, disparou, disparou! O imenso disparou, disparou, disparou!”, exaltando a virada de aliança com versos sobre abraço na praça, união do sertão e o recado de que “de bairro em bairro a notícia corre”.',
+      'A publicação do jingle consolida a reviravolta mais rápida da história política de O Papoco: em menos de 15 horas, Arthur saiu da ausência no debate e das acusações de candidatura laranja para o posto oficial de hitmaker da campanha de Geovane Jr.',
+      'Enquanto o paredão testa os graves do novo hit na Praça João Pessoa, a redação já aguarda para saber se Adriano O Poderoso vai contratar um trio elétrico no Serrote de Cima para responder à altura musical.',
+    ],
+    editorNote:
+      'Dica da Redação: dê o play acima no jingle completo de 2 minutos e 22 segundos. Não nos responsabilizamos se você passar o resto da tarde cantarolando “o imenso disparou”.',
+    comments: [
+      {
+        id: 'c19-1',
+        author: 'Cicinho do Som',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 2 min',
+        text: 'Já baixei pro pendrive do carro de som! Quando toca “o imenso disparou” o pessoal da feira bate palma na hora kkkkk',
+        likes: 198,
+      },
+      {
+        id: 'c19-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'há 1 min',
+        text: 'Essa eleição de Monteiro merece um Grammy do Cariri!',
+        likes: 114,
+      },
+    ],
+  },
+  {
     id: '18',
     slug: 'arthur-declara-apoio-a-geovane-jr-nas-redes-e-promete-jingle-de-campanha',
     title:
@@ -37,7 +102,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T14:42:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 14:42',
     readTime: '2 min + áudio exclusivo',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -59,7 +124,7 @@ export const ARTICLES: Article[] = [
       mp3Src: '/audio/audio-arthur-apoio-geovane.mp3',
       transcript: 'Escuta a música toda aí, que eu tô declarando meu apoio a Geovane, tá bom?',
     },
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 14820,
     content: [
@@ -159,7 +224,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Eleitor da região exibe imagem declarando apoio oficial a Adriano O Poderoso (31 MPM) após divulgação dos números da zona rural.',
-    featured: 'secondary',
     breaking: true,
     views: 11890,
     content: [
