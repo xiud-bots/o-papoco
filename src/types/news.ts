@@ -14,7 +14,8 @@ export type BairroName =
   | 'Alto da Bela Vista'
   | 'Jardim Boa Vista'
   | 'Lourdinha'
-  | 'Vila Nova';
+  | 'Vila Nova'
+  | 'Zona Rural';
 
 export interface ArticleComment {
   id: string;

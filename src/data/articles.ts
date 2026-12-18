@@ -18,6 +18,7 @@ export const BAIRROS: BairroName[] = [
   'Jardim Boa Vista',
   'Lourdinha',
   'Vila Nova',
+  'Zona Rural',
 ];
 
 /**
@@ -25,6 +26,55 @@ export const BAIRROS: BairroName[] = [
  * Para adicionar novas matérias gradativamente, basta inserir um novo objeto no topo deste array.
  */
 export const ARTICLES: Article[] = [
+  {
+    id: '8',
+    slug: '21-campeonato-rural-de-futebol-de-galo-de-briga-inicia-fase-de-grupos-em-janeiro-de-2027',
+    title:
+      '21º Campeonato Rural de Futebol de Galo de Briga inicia fase de grupos em janeiro de 2027 com VAR operado por jumento',
+    subtitle:
+      'Segundo apuração exclusiva do repórter Cabelo de Palha, torneio contará com 16 seleções emplumadas, chuteira de borracha tamanho 02 e proibição expressa de bicar a bola para dentro do açude.',
+    category: 'esportes-duvidosos',
+    categoryLabel: 'Esportes Duvidosos',
+    bairro: 'Zona Rural',
+    publishedAt: '2026-12-18T01:28:00-03:00',
+    displayDate: 'Hoje, às 01:28',
+    readTime: '3 min de pura espora',
+    author: 'Repórter Cabelo de Palha',
+    authorRole: 'Fonte Rural & Setorista de Terreiro',
+    image: '/images/futebol-galo-briga.jpg',
+    imageCaption:
+      'Treino de reconhecimento do gramado batido antes da abertura da fase de grupos; artilheiro Carijó testou três dribles de asa.',
+    featured: 'hero',
+    breaking: true,
+    views: 5190,
+    content: [
+      'O calendário esportivo mais inexplicável do Cariri já tem data marcada para começar. Conforme revelou em primeira mão o repórter Cabelo de Palha, a organização da Liga Agropecuária da Bola Murcha confirmou que o 21º Campeonato Rural de Futebol de Galo de Briga dará o pontapé inicial da fase de grupos na primeira quinzena de janeiro de 2027.',
+      'Ao todo, 16 equipes vindas de sítios e comunidades rurais de Monteiro foram sorteadas em quatro chaves batizadas oficialmente de Grupo do Milho Debulhado, Grupo da Cerca Caída, Grupo do Poleiro Alto e Grupo da Poeira Fina. Cada partida terá dois tempos de 11 minutos — ou até o momento em que passar um carro de som tocando brega na estrada de barro e desconcentrar os zagueiros.',
+      'A grande novidade da 21ª edição é a estreia do “VAR de Orelha”, comandado pelo jumento Severino, que ficará posicionado atrás do gol norte observando lances polêmicos. Caso concorde com o pênalti, Severino abana a orelha esquerda; se considerar simulação de queda na área, dá um zurro de reprovação e manda seguir o jogo.',
+      'O regulamento deste ano também endureceu as punições disciplinares: galo que tentar cantar antes da cobrança de escanteio leva cartão amarelo preventivo, e jogadores que chutarem a bola de capotão miniatura para dentro do matagal de xique-xique perdem dois caroços de fava na tabela de classificação.',
+      'De acordo com o repórter Cabelo de Palha, os favoritos ao título de 2027 são o Atlético do Sítio Angico — atual tricampeão invicto de posse de asa — e o Esporte Clube Espora Cega, que contratou recentemente um galo-índio canhoto especializado em cobrança de falta com efeito.',
+    ],
+    editorNote:
+      'Fonte: Repórter Cabelo de Palha. A redação de O Papoco esclarece que nenhum galo foi convocado contra a própria vontade; todos assinaram contrato em troca de ração balanceada e sombra após o intervalo.',
+    comments: [
+      {
+        id: 'c8-1',
+        author: 'Seu Expedito do Sítio',
+        bairro: 'Zona Rural',
+        timeAgo: 'há 12 min',
+        text: 'Se o repórter Cabelo de Palha falou, tá falado! Meu galo camisa 9 já tá treinando cabeceio na espiga.',
+        likes: 53,
+      },
+      {
+        id: 'c8-2',
+        author: 'Givanildo da Lourdinha',
+        bairro: 'Lourdinha',
+        timeAgo: 'há 4 min',
+        text: 'Ano passado o juiz terminou o clássico aos 8 minutos porque acabou a água do balde. Espero que em 2027 tenha hidratação!',
+        likes: 27,
+      },
+    ],
+  },
   {
     id: '1',
     slug: 'pomba-do-centro-tenta-abrir-conta-em-banco-apos-descobrir-pix',
@@ -43,7 +93,7 @@ export const ARTICLES: Article[] = [
     image: '/images/pomba-banco.jpg',
     imageCaption:
       'Suspeita posou para foto após ser barrada pelo detector de metais por carregar duas tampinhas de refrigerante no bico.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 4812,
     content: [
@@ -133,7 +183,6 @@ export const ARTICLES: Article[] = [
     image: '/images/buraco-aniversario.jpg',
     imageCaption:
       'Cléber comemorou seu primeiro aninho cercado por um cone emprestado e vizinhos em clima de confraternização.',
-    featured: 'secondary',
     breaking: false,
     views: 3410,
     content: [
