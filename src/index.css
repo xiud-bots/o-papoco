@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-slab: "Roboto Slab", Georgia, serif;
+  --font-editorial: "Newsreader", Georgia, serif;
+  --color-papoco-red: #c4161c;
+  --color-papoco-red-dark: #990f14;
+  --color-papoco-ink: #2b2b2b;
+  --color-papoco-paper: #f4f5f7;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f5f7;
+    color: #1f2937;
+  }
+}
+
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 42s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+@keyframes spark-pulse {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.14) rotate(8deg);
+    opacity: 0.9;
+  }
+}
+
+.spark-animate {
+  transform-origin: 299px 18px;
+  animation: spark-pulse 1.5s ease-in-out infinite;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

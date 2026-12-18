@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bombGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#555" />
+      <stop offset="45%" stop-color="#1f1f1f" />
+      <stop offset="100%" stop-color="#050505" />
+    </radialGradient>
+  </defs>
+  <circle cx="30" cy="38" r="22" fill="url(#bombGrad)" />
+  <rect x="26" y="13" width="10" height="7" rx="2" transform="rotate(14 31 16)" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5" />
+  <path d="M33 14 C35 5, 45 4, 49 11" fill="none" stroke="#9a5b25" stroke-width="3.5" stroke-linecap="round" />
+  <polygon points="52,4 54,10 60,9 55,13 58,19 52,15 47,18 49,12 45,8 50,9" fill="#ef4444" stroke="#facc15" stroke-width="1.2" />
+</svg>
