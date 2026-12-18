@@ -27,6 +27,62 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '24',
+    slug: 'adriano-cobra-apoiadores-em-grupo-e-dispara-quem-nao-ta-comigo-ta-contra-mim',
+    title:
+      'Em grupo da campanha, Adriano sobe o tom com apoiadores vistos com rivais e áudio viraliza: “Quem não tá comigo, tá contra mim!”',
+    subtitle:
+      'Gravação atribuída ao candidato passou a circular por toda Monteiro após supostas visitas de concorrentes a aliados gerarem clima de ultimato nos bastidores.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T20:35:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min + áudio vazado',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-poderoso.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Áudio atribuído a Adriano O Poderoso circulou nos grupos de Monteiro após flagras de visitas de candidatos adversários.',
+    audio: {
+      title: 'Áudio atribuído a Adriano no grupo da campanha',
+      oggSrc: '/audio/audio-adriano-quem-nao-ta-comigo.ogg',
+      mp3Src: '/audio/audio-adriano-quem-nao-ta-comigo.mp3',
+      transcript: 'Porque eu digo logo: quem não tá comigo, tá contra mim.',
+    },
+    featured: 'hero',
+    breaking: true,
+    views: 22980,
+    content: [
+      'O clima interno na campanha de Adriano O Poderoso ficou ainda mais tenso nesta noite. Após circularem relatos de que alguns apoiadores teriam sido vistos recebendo visitas de outros candidatos na calçada de casa, mensagens acaloradas teriam tomado conta do grupo oficial da chapa.',
+      'No centro da repercussão está um áudio curto, atribuído ao próprio candidato, que rapidamente vazou para além dos muros da campanha e passou a ser compartilhado por toda Monteiro.',
+      'Sem rodeios, a gravação traz o recado direto aos indecisos e aos anfitriões de última hora: “Porque eu digo logo: quem não tá comigo, tá contra mim”, dispara a voz atribuída a Adriano, em tom de ultimato político.',
+      'Nos bastidores, o episódio é visto como reflexo direto da disputa acirrada por cabos eleitorais e da caminhada noturna de Geovane Jr pelas ruas do bairro — que acendeu o alerta vermelho na coordenação de Adriano.',
+      'Enquanto aliados tentam garantir no grupo que só ofereceram um copo d’água aos visitantes da oposição, eleitores do Centro comentam que o nível de cobrança de fidelidade em Monteiro já está maior que reunião de condomínio.',
+    ],
+    editorNote:
+      'A redação tentou confirmar se alguém saiu do grupo depois do áudio, mas o administrador trancou as mensagens apenas para envio de figurinha do candidato.',
+    comments: [
+      {
+        id: 'c24-1',
+        author: 'Chico da Praça',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Se receber visita na calçada já dá bronca no grupo, imagina quem tomar café com o adversário kkkkk',
+        likes: 189,
+      },
+      {
+        id: 'c24-2',
+        author: 'Dona Rita',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Cada hora vaza um áudio novo nessa cidade, não dá nem tempo de piscar!',
+        likes: 103,
+      },
+    ],
+  },
+  {
     id: '23',
     slug: 'campanhas-de-geovanne-e-adriano-brigam-por-apoio-do-cabo-eleitoral-guilherme',
     title:
@@ -37,7 +93,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T20:18:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:18',
     readTime: '2 min de bate-boca eleitoral',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +101,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Cabo eleitoral Guilherme, disputado voto a voto e figurinha a figurinha pelas campanhas de Geovanne Jr e Adriano Poderoso.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 21430,
     content: [
@@ -145,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Arthur Pressão endureceu o discurso como aliado de Geovane Jr e prometeu acionar o TSE caso não receba respostas.',
-    featured: 'secondary',
     breaking: true,
     views: 18940,
     content: [
