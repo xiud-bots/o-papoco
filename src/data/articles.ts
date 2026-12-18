@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '23',
+    slug: 'campanhas-de-geovanne-e-adriano-brigam-por-apoio-do-cabo-eleitoral-guilherme',
+    title:
+      'Campanhas de Geovanne e Adriano brigam por apoio do cabo eleitoral Guilherme; discussão acalorada quase chega às vias de fato',
+    subtitle:
+      'Considerado peça-chave nos grupos da cidade, articulador virou alvo de disputa intensa entre os dois candidatos, que elevaram o tom na calçada e precisaram ser separados pela turma do deixa-disso.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T20:18:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de bate-boca eleitoral',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/cabo-eleitoral-guilherme.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Cabo eleitoral Guilherme, disputado voto a voto e figurinha a figurinha pelas campanhas de Geovanne Jr e Adriano Poderoso.',
+    featured: 'hero',
+    breaking: true,
+    views: 21430,
+    content: [
+      'A noite desta sexta-feira esquentou além da conta na disputa eleitoral de Monteiro. As campanhas de Geovanne Jr e Adriano O Poderoso protagonizaram uma briga acalorada pela conquista do apoio de um único nome considerado estratégico nos bastidores: o cabo eleitoral Guilherme.',
+      'De acordo com testemunhas que acompanhavam a movimentação entre o Centro e a Vila Popular, os dois grupos vinham tentando convencer Guilherme há horas — com promessas que incluíam vaga na linha de frente da carreata, controle do grupo de WhatsApp e lugar reservado perto da caixa de som.',
+      'O clima saiu do controle quando representantes das duas chapas — e os próprios candidatos — se encontraram na mesma esquina tentando puxar o cabo eleitoral para o seu lado. A discussão subiu rapidamente de volume, sobrou dedo em riste, troca de acusações sobre santinhos e mochilas suspeitas, e por muito pouco o debate de calçada não terminou nas vias de fato.',
+      'Moradores que tomavam refrigerante na calçada intervieram a tempo de acalmar os ânimos, lembrando que a eleição de O Papoco só aceita confronto no gogó e no jingle de paredão.',
+      'Procurado após o tumulto, Guilherme limitou-se a tirar uma selfie tranquila no espelho e deixou no ar qual campanha vai receber seu voto e sua força de articulação antes da próxima virada de madrugada.',
+    ],
+    editorNote:
+      'Segundo analistas imaginários do Cariri, quem conquistar o apoio de Guilherme ganha automaticamente mais 48 figurinhas exclusivas no grupo da campanha.',
+    comments: [
+      {
+        id: 'c23-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Se Guilherme fechar com um dos lados, a eleição acaba hoje mesmo! O passe do homem tá valorizado demais!',
+        likes: 171,
+      },
+      {
+        id: 'c23-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Ainda bem que separaram antes da confusão, senão ia faltar gelo na padaria!',
+        likes: 95,
+      },
+    ],
+  },
+  {
     id: '22',
     slug: 'geovane-jr-e-flagrado-em-caminhada-noturna-com-mochila-suspeita-e-oposicao-reage',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Vila Popular',
     publishedAt: '2026-12-18T20:04:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:04',
     readTime: '2 min de caminhada noturna',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro noturno mostra o candidato Geovane Jr caminhando pelas ruas do bairro carregando uma misteriosa “mochila” em formato de violão.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 20120,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno que circula nos grupos de Monteiro mostra o candidato na moto durante a suposta noitada boêmia.',
-    featured: 'secondary',
     breaking: true,
     views: 17850,
     content: [
