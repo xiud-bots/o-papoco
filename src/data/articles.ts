@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '16',
+    slug: 'pesquisa-zona-rural-mostra-interior-em-peso-apoiando-adriano-o-poderoso',
+    title:
+      'Pesquisa na Zona Rural mostra o interior em peso apoiando Adriano O Poderoso; candidato só não saiu na frente no Serrote de Cima e na Gameleira',
+    subtitle:
+      'Levantamento realizado em sítios, porteiras e mercearias rurais de Monteiro registrou forte adesão ao 31 MPM, com eleitores posando com arte oficial declarando apoio.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Zona Rural',
+    publishedAt: '2026-12-18T02:21:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de estrada de barro',
+    author: 'Repórter Cabelo de Palha',
+    authorRole: 'Instituto DataCalçada / Zona Rural',
+    image: '/images/eleitor-apoio-adriano.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Eleitor da região exibe imagem declarando apoio oficial a Adriano O Poderoso (31 MPM) após divulgação dos números da zona rural.',
+    featured: 'hero',
+    breaking: true,
+    views: 11890,
+    content: [
+      'Uma pesquisa divulgada nesta madrugada movimentou os bastidores da Zona Rural de Monteiro. De acordo com o levantamento realizado sem nenhum rigor científico pelo Instituto DataCalçada em comunidades, sítios e estradas vicinais, o interior está apoiando em peso o candidato Adriano O Poderoso (31 MPM).',
+      'Segundo os entrevistadores que percorreram o trecho entre bodegas, currais e pontos de parada de lotação, a vantagem de Adriano aparece de forma disparada na maioria absoluta das localidades rurais consultadas, embalada pelo engajamento de eleitores que já circulam nos grupos com a arte oficial “Estou com Adriano”.',
+      'Os números apontam que o candidato só não saiu na frente em dois pontos específicos do mapa rural: no Serrote de Cima e na Gameleira. Moradores explicam que no Serrote de Cima a pesquisa coincidiu com o treino de um galo camisa 10 para o Campeonato Rural de 2027, o que dividiu as atenções da urna improvisada.',
+      'Já na Gameleira, o empate técnico teria ocorrido porque metade dos entrevistados estava ocupada discutindo quem ia ficar com a sombra da algaroba no domingo à tarde.',
+      'Com exceção desses dois redutos, o apoio declarado ao 31 MPM dominou o levantamento do interior, levando eleitores da zona rural a postarem fotos de óculos escuros e camisa alinhada reafirmando apoio ao candidato.',
+    ],
+    editorNote:
+      'A margem de erro da pesquisa é de 47 pontos percentuais para mais ou para o lado que pagar o café com cuscuz primeiro.',
+    comments: [
+      {
+        id: 'c16-1',
+        author: 'Seu Expedito do Sítio',
+        bairro: 'Zona Rural',
+        timeAgo: 'há 2 min',
+        text: 'Aqui no sítio é 31 MPM na veia! Só o pessoal da Gameleira que ainda tá indeciso.',
+        likes: 98,
+      },
+      {
+        id: 'c16-2',
+        author: 'Toinho do Serrote',
+        bairro: 'Zona Rural',
+        timeAgo: 'há 1 min',
+        text: 'No Serrote de Cima o pessoal não respondeu a pesquisa porque tava todo mundo no dominó!',
+        likes: 54,
+      },
+    ],
+  },
+  {
     id: '15',
     slug: 'em-entrevista-a-cazetv-adriano-ataca-arthur-pressao-e-cita-pousada',
     title:
@@ -37,14 +87,14 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T02:14:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 02:14',
     readTime: '2 min de transmissão ao vivo',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
     image: '/images/debate-pulpitos-vazios.jpg',
     imageCaption:
       'Adriano Poderoso durante participação na cobertura eleitoral; candidato concedeu entrevista exclusiva à CazéTV comentando as trocas de farpas.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 11240,
     content: [
@@ -200,7 +250,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Arthur Pressão falou rapidamente na calçada do hotel antes de embarcar no carro blindado.',
-    featured: 'secondary',
     breaking: true,
     views: 8420,
     content: [

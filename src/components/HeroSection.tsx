@@ -20,11 +20,19 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         onClick={() => onSelectArticle(heroArticle.slug)}
         className="lg:col-span-7 bg-white rounded-lg overflow-hidden border border-gray-200 shadow-xs hover:shadow-md transition cursor-pointer group flex flex-col"
       >
-        <div className="relative aspect-16/10 w-full overflow-hidden bg-gray-100">
+        <div
+          className={`relative aspect-16/10 w-full overflow-hidden ${
+            heroArticle.imagePortrait
+              ? 'bg-gradient-to-br from-zinc-900 via-zinc-800 to-red-950'
+              : 'bg-gray-100'
+          }`}
+        >
           <img
             src={heroArticle.image}
             alt={heroArticle.title}
-            className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
+            className={`w-full h-full group-hover:scale-[1.02] transition-transform duration-300 ${
+              heroArticle.imagePortrait ? 'object-contain' : 'object-cover object-top'
+            }`}
           />
           <div className="absolute top-3 left-3 flex items-center gap-2">
             <span className="bg-[#C4161C] text-white text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded shadow-sm">
