@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '17',
+    slug: 'bomba-fontes-internas-apontam-arthur-como-candidato-laranja-da-situacao',
+    title:
+      'BOMBA: Fontes internas informam que Arthur seria candidato laranja e estaria apoiando a campanha da situação sob suspeita de recebimentos ilícitos',
+    subtitle:
+      'Registro feito na calçada mostrando o concorrente com um maço de notas de R$ 100 em mãos aumentou a desconfiança nos bastidores da disputa em Monteiro.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T14:10:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de bomba de calçada',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/arthur-dinheiro-vivo.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante na calçada mostra o candidato Arthur Pressão conferindo diversas notas de R$ 100 em plena luz do dia.',
+    featured: 'hero',
+    breaking: true,
+    views: 13450,
+    content: [
+      'Uma nova bomba acaba de sacudir os bastidores da corrida eleitoral em Monteiro nesta tarde. Fontes internas ligadas aos grupos de campanha informam que o candidato Arthur Pressão estaria atuando, na verdade, como um “candidato laranja” e apoiando discretamente a campanha da situação sob suspeita de recebimentos ilícitos.',
+      'Os rumores ganharam ainda mais força após começar a circular uma foto feita na calçada do Centro em que Arthur aparece sorridente, conferindo um generoso leque de notas de R$ 100 em dinheiro vivo ao lado de motos estacionadas.',
+      'Segundo os informantes — que pediram anonimato absoluto para continuar tomando café na praça sem serem cobrados —, a candidatura solo de Arthur serviria apenas para dividir votos e confundir os debates enquanto os bastidores da situação seguiriam intactos.',
+      'Questionados sobre o episódio, correligionários da oposição ironizaram a coincidência entre as faltas ao debate, a saída em carro blindado e a repentina fartura de cédulas azuis na mão do concorrente.',
+      'Até o fechamento desta edição sem nenhuma credibilidade, Arthur Pressão não confirmou se o dinheiro era fundo partidário, troco de picolé ou adiantamento de alguma missão secreta de campanha.',
+    ],
+    editorNote:
+      'A redação de O Papoco tentou contar quantas notas de R$ 100 havia na foto, mas perdeu a conta na quarta cédula e decidiu publicar mesmo assim.',
+    comments: [
+      {
+        id: 'c17-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 3 min',
+        text: 'Essa eleição tem mais reviravolta que novela das oito! Primeiro o debate vazio, depois o áudio, agora candidato laranja com maço de cem na mão!',
+        likes: 156,
+      },
+      {
+        id: 'c17-2',
+        author: 'Luan da Vila Nova',
+        bairro: 'Vila Nova',
+        timeAgo: 'há 1 min',
+        text: 'Se isso aí for troco do pão, quero saber onde fica essa padaria kkkkk',
+        likes: 89,
+      },
+    ],
+  },
+  {
     id: '16',
     slug: 'pesquisa-zona-rural-mostra-interior-em-peso-apoiando-adriano-o-poderoso',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Zona Rural',
     publishedAt: '2026-12-18T02:21:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 02:21',
     readTime: '2 min de estrada de barro',
     author: 'Repórter Cabelo de Palha',
     authorRole: 'Instituto DataCalçada / Zona Rural',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Eleitor da região exibe imagem declarando apoio oficial a Adriano O Poderoso (31 MPM) após divulgação dos números da zona rural.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 11890,
     content: [
@@ -144,7 +194,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano Poderoso concedeu entrevista emocionada na calçada em frente a um restaurante chique após a repercussão do 1º debate.',
-    featured: 'secondary',
     breaking: true,
     views: 10180,
     content: [
