@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '20',
+    slug: 'escandalo-adriano-e-flagrado-em-noitada-boemia-sob-suspeita-de-empresa-de-fachada',
+    title:
+      'ESCÂNDALO: Garotas de programa, lavagem de dinheiro e empresa de fachada — Candidato Adriano é flagrado na noite em moto após suposto desvio da farmácia',
+    subtitle:
+      'Fontes sem credibilidade afirmam que o cachê das moças da noite teria saído de uma suposta empresa de fachada criada para bancar as noitadas boêmias do candidato.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T15:39:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de plantão noturno',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-noitada-moto.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante noturno que circula nos grupos de Monteiro mostra o candidato na moto durante a suposta noitada boêmia.',
+    featured: 'hero',
+    breaking: true,
+    views: 17850,
+    content: [
+      'Um novo escândalo acaba de explodir no noticiário sem compromisso de Monteiro. Segundo fontes de bastidores que não dormem nem na sexta-feira de madrugada, o candidato Adriano Poderoso foi flagrado aproveitando uma noitada boêmia em cima de uma moto ao lado de companhia chamativa de peruca cor-de-rosa.',
+      'De acordo com os mesmos informantes, o suposto cachê das garotas de programa e os custos das madrugadas animadas estariam sendo bancados com recursos desviados da farmácia — que, na versão mais recente das fofocas de calçada, funcionaria como uma suposta empresa de fachada.',
+      'As fontes apontam que a farmácia teria como único propósito lavar dinheiro para financiar as noitadas boêmias do candidato, justamente depois de Adriano ter subido o tom em áudio vazado avisando que “se vier baixar o nível para falar da farmácia, aí o negócio vai ter outro tom aqui”.',
+      'Com a divulgação do registro fotográfico noturno, eleitores do Centro e da Zona Rural voltaram a lembrar o refrão de “o imenso disparou” e passaram a cobrar explicações sobre quem pagou a gasolina da moto e o penteado cor-de-rosa na garupa.',
+      'Procurada pela redação de O Papoco, a assessoria imaginária de Adriano não atendeu porque ainda estava tentando explicar se a peruca fazia parte do plano de governo ou do estoque promocional da farmácia.',
+    ],
+    editorNote:
+      'O Papoco reforça seu slogan oficial: notícias sem nenhuma credibilidade. Qualquer semelhança com garupa de moto na madrugada de Monteiro é pura coincidência festiva.',
+    comments: [
+      {
+        id: 'c20-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 2 min',
+        text: 'A cada hora sai um capítulo novo! Primeiro o áudio defendendo a farmácia, agora essa garupa de peruca rosa kkkkk',
+        likes: 184,
+      },
+      {
+        id: 'c20-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Isso sim é jornalismo de calçada raiz! Quero ver a resposta de Adriano na próxima live!',
+        likes: 97,
+      },
+    ],
+  },
+  {
     id: '19',
     slug: 'o-imenso-disparou-o-gordo-disparou-arthur-publica-jingle-de-geovane-jr',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T14:57:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 14:57',
     readTime: '2 min + jingle completo',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -60,7 +110,7 @@ export const ARTICLES: Article[] = [
       transcript:
         'Ê, tamo junto meu povo! Chega mais que a festa começou! (...) O gordo disparou, disparou, disparou! O imenso disparou, disparou, disparou! De bairro em bairro a notícia corre, o coração da nossa gente não se esconde...',
     },
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 16490,
     content: [
@@ -174,7 +224,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante na calçada mostra o candidato Arthur Pressão conferindo diversas notas de R$ 100 em plena luz do dia.',
-    featured: 'secondary',
     breaking: true,
     views: 13450,
     content: [
