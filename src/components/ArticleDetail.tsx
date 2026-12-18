@@ -10,6 +10,7 @@ import {
   ThumbsUp,
   Laugh,
   Sparkles,
+  Volume2,
 } from 'lucide-react';
 import type { Article, ArticleComment, BairroName } from '../types/news';
 import { BAIRROS } from '../data/articles';
@@ -188,6 +189,38 @@ export const ArticleDetail: React.FC<ArticleDetailProps> = ({
               {article.imageCaption} — Foto: Arquivo Imaginário / O Papoco
             </figcaption>
           </figure>
+
+          {/* Leaked Audio Player */}
+          {article.audio && (
+            <div className="my-6 rounded-lg border-2 border-[#C4161C]/30 bg-[#1F1F1F] text-white overflow-hidden shadow-sm">
+              <div className="bg-[#C4161C] px-4 py-2 flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider">
+                  <Volume2 className="w-4 h-4" />
+                  {article.audio.title}
+                </span>
+                <span className="text-[10px] font-bold uppercase bg-black/30 px-2 py-0.5 rounded-full">
+                  Arquivo Vazado
+                </span>
+              </div>
+              <div className="p-4 space-y-3">
+                <audio controls preload="metadata" className="w-full">
+                  <source src={article.audio.oggSrc} type="audio/ogg" />
+                  {article.audio.mp3Src && (
+                    <source src={article.audio.mp3Src} type="audio/mpeg" />
+                  )}
+                  Seu navegador não suporta reprodução de áudio.
+                </audio>
+                {article.audio.transcript && (
+                  <div className="bg-black/35 border border-white/10 rounded p-3 text-xs text-gray-200 leading-relaxed">
+                    <span className="font-bold uppercase tracking-wider text-red-400 block mb-1">
+                      Transcrição do áudio:
+                    </span>
+                    “{article.audio.transcript}”
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
 
           {/* Article Body */}
           <div className="space-y-4 text-gray-800 text-base sm:text-[17px] leading-relaxed font-editorial">

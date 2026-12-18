@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clock, MapPin } from 'lucide-react';
+import { Clock, MapPin, Volume2 } from 'lucide-react';
 import type { Article } from '../types/news';
 
 interface HeroSectionProps {
@@ -34,6 +34,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <MapPin className="w-3 h-3 text-red-400" />
               {heroArticle.bairro}
             </span>
+            {heroArticle.audio && (
+              <span className="bg-amber-400 text-black text-[10px] font-black uppercase tracking-wider px-2 py-1 rounded inline-flex items-center gap-1 shadow-sm">
+                <Volume2 className="w-3 h-3" />
+                Áudio Vazado
+              </span>
+            )}
           </div>
         </div>
 

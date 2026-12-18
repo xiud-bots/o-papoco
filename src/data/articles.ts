@@ -27,6 +27,64 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '13',
+    slug: 'fontes-internas-vazam-audio-de-adriano-subindo-o-tom-sobre-farmacia-e-chamando-rivais-de-fracos',
+    title:
+      'ÚLTIMA HORA: Fontes internas vazam áudio da campanha com Adriano subindo o tom sobre menções à farmácia e chamando oponentes de “fracos”',
+    subtitle:
+      'Em gravação obtida nos bastidores, candidato reagiu às provocações recentes e voltou a criticar adversários que se recusaram a comparecer ao debate; veja a recapitulação do que Arthur disse antes.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T01:57:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '3 min + áudio vazado',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-poderoso.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano Poderoso teria reagido nos bastidores da campanha após novas menções à farmácia circularem nos grupos da cidade.',
+    audio: {
+      title: 'Áudio vazado da campanha de Adriano',
+      oggSrc: '/audio/audio-adriano-farmacia.ogg',
+      mp3Src: '/audio/audio-adriano-farmacia.mp3',
+      transcript:
+        'O negócio é o seguinte: se vier baixar o nível para falar da farmácia, aí o negócio vai ter outro tom aqui.',
+    },
+    featured: 'hero',
+    breaking: true,
+    views: 9310,
+    content: [
+      'A disputa eleitoral em Monteiro atingiu temperatura máxima nesta madrugada. Fontes internas ligadas à própria campanha vazaram um áudio curto, porém direto, no qual o candidato Adriano Poderoso sobe o tom ao responder às menções recentes envolvendo a farmácia.',
+      'Na gravação de sete segundos — que já circula entre correligionários e ouvintes de rádio do Centro —, Adriano avisa que não vai aceitar ataques abaixo da linha de calçada: “O negócio é o seguinte: se vier baixar o nível para falar da farmácia, aí o negócio vai ter outro tom aqui”.',
+      'Segundo os mesmos informantes, além do recado gravado, Adriano voltou a classificar os oponentes como “fracos” por terem se recusado a aparecer para debater cara a cara no estúdio, onde apenas ele compareceu entre os púlpitos vazios.',
+      'Recapitulação — o que Arthur Pressão disse nas matérias anteriores: o clima azedou após duas declarações explosivas atribuídas ao concorrente Arthur Pressão publicadas por O Papoco nas últimas horas. Primeiro, em ligação telefônica com a Globo atendida com voz sonolenta e rouca, Arthur justificou a falta ao debate dizendo: “Nem sabia que precisava de debate até porque meus candidatos são muito fracos!” — e completou a fala com provocações censuradas pela produção envolvendo justamente a farmácia de Adriano e o tal de Patrick.',
+      'Pouco depois, interceptado na saída de um hotel antes de sair no banco de trás de um carro blindado deixando forte cheiro de cachaça na calçada, Arthur voltou a atacar os dois adversários: disse que Geovanne Jr faltou porque estaria “tocando serenata pra galega” e disparou diretamente contra Adriano: “Adriano?? Não sei nem quem é! Manda ele voltar a vender os tadala falso dele que ele ganha mais!”.',
+      'Com o vazamento do áudio de resposta, o eleitorado de Monteiro agora aguarda para saber se haverá tréplica na porta de outra padaria ou se os candidatos finalmente vão dividir o mesmo palco sem fugir para o carro blindado.',
+    ],
+    editorNote:
+      'O áudio foi periciado pelo departamento de fofocas de O Papoco e confirmado como 100% autêntico no volume máximo do WhatsApp.',
+    comments: [
+      {
+        id: 'c13-1',
+        author: 'Zé da Farmacinha',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Mexeu com a farmácia, o tom mudou na hora! Agora quero ver o próximo capítulo.',
+        likes: 121,
+      },
+      {
+        id: 'c13-2',
+        author: 'Socorro da Lourdinha',
+        bairro: 'Lourdinha',
+        timeAgo: 'há 1 min',
+        text: 'Já ouvi esse áudio cinco vezes aqui na calçada, tá melhor que série!',
+        likes: 63,
+      },
+    ],
+  },
+  {
     id: '12',
     slug: 'arthur-pressao-da-entrevista-na-saida-do-hotel-e-sai-de-carro-blindado',
     title:
@@ -37,7 +95,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T01:48:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 01:48',
     readTime: '2 min na porta do hotel',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +103,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Arthur Pressão falou rapidamente na calçada do hotel antes de embarcar no carro blindado.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 8420,
     content: [
@@ -152,7 +210,6 @@ export const ARTICLES: Article[] = [
         portrait: true,
       },
     ],
-    featured: 'secondary',
     breaking: true,
     views: 7105,
     content: [

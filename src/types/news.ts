@@ -43,6 +43,12 @@ export interface Article {
   imageCaption: string;
   imagePortrait?: boolean;
   gallery?: { src: string; caption: string; portrait?: boolean }[];
+  audio?: {
+    title: string;
+    oggSrc: string;
+    mp3Src?: string;
+    transcript?: string;
+  };
   featured?: 'hero' | 'secondary';
   breaking?: boolean;
   views: number;
