@@ -68,7 +68,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <img
                 src={article.image}
                 alt={article.title}
-                className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-300"
               />
               <span className="absolute top-2 left-2 bg-[#C4161C] text-white text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded">
                 {article.bairro}

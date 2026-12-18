@@ -95,7 +95,7 @@ export const NewsFeed: React.FC<NewsFeedProps> = ({
                 <img
                   src={article.image}
                   alt={article.title}
-                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-300"
                 />
                 <span className="absolute bottom-2 left-2 bg-black/75 text-white text-[10px] font-bold px-2 py-0.5 rounded inline-flex items-center gap-1">
                   <MapPin className="w-2.5 h-2.5 text-red-400" />

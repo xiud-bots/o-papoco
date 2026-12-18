@@ -27,6 +27,63 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '10',
+    slug: 'adriano-poderoso-concede-entrevista-a-radio-bandeirantes-e-provoca-adversarios',
+    title:
+      'Adriano Poderoso concede entrevista à Rádio Bandeirantes após debate deserto e provoca: “Acho que ele deve tá mais ocupado com tigrinho do que com o bem-estar do eleitor!”',
+    subtitle:
+      'Concorrendo ao seu primeiro mandato, candidato agradeceu a recepção, afirmou que veio para ficar e garantiu não ter medo de nenhum adversário em Monteiro.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T01:35:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de transmissão ao vivo',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/debate-pulpitos-vazios.jpg',
+    imageCaption:
+      'Adriano Poderoso no registro feito durante o debate, único concorrente a comparecer diante dos púlpitos vazios.',
+    gallery: [
+      {
+        src: '/images/adriano-poderoso.jpg',
+        caption:
+          'Adriano Poderoso concorre ao seu primeiro mandato e falou com exclusividade à Rádio Bandeirantes — Foto: Divulgação / O Papoco',
+        portrait: true,
+      },
+    ],
+    featured: 'hero',
+    breaking: true,
+    views: 7105,
+    content: [
+      'Ainda repercutindo a cena inusitada do debate em que apareceu sozinho entre púlpitos vazios, o candidato Adriano Poderoso — que concorre ao seu primeiro mandato — concedeu entrevista à Rádio Bandeirantes para comentar o episódio e mandar recado direto aos adversários.',
+      'Com seu tradicional chapéu branco e sorriso tranquilo no estúdio, Adriano começou agradecendo o espaço na emissora e destacou que sua presença no debate foi uma demonstração de respeito a quem acompanha a campanha:',
+      '“Estou contente por ter vindo e grato pela recepção, agradeço ao convite agora o eleitor sabe que vim p ficar e não tenho medo dos meus concorrentes”, declarou Adriano ao microfone.',
+      'Na sequência, ao ser questionado sobre as cadeiras vazias dos rivais, o candidato subiu o tom e não poupou ironias contra os ausentes:',
+      '“O gordo ditador precoce eu sabia que não viria, porém foi uma surpresa p mim o meu príncipal concorrente não aparecer, acho q ele deve ta mais ocupado com tigrinho do que com o bem estar do eleitor!”, finalizou Adriano, deixando a bancada da rádio em silêncio absoluto por três segundos antes do comercial de farmácia.',
+    ],
+    editorNote:
+      'A Rádio Bandeirantes informou que o nível de audiência subiu tanto durante a frase do tigrinho que até o transmissor deu uma piscada.',
+    comments: [
+      {
+        id: 'c10-1',
+        author: 'Chico da Praça',
+        bairro: 'Centro',
+        timeAgo: 'há 3 min',
+        text: 'O homem foi sozinho pro debate, tirou foto nos dois púlpitos e ainda foi pra Rádio Bandeirantes! Brabo demais.',
+        likes: 94,
+      },
+      {
+        id: 'c10-2',
+        author: 'Dona Rita',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Essa briga de tigrinho vs debate tá melhor que novela das nove!',
+        likes: 51,
+      },
+    ],
+  },
+  {
     id: '9',
     slug: 'geovanne-jr-falta-a-debate-decisivo-e-dispara-moi-de-canco',
     title:
@@ -37,22 +94,21 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T01:31:00-03:00',
-    displayDate: 'Agora há pouco',
+    displayDate: 'Hoje, às 01:31',
     readTime: '2 min de climão político',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
-    image: '/images/debate-pulpitos-vazios.jpg',
+    image: '/images/geovanne-jr.jpg',
     imageCaption:
-      'Registro do estúdio momentos antes do início do debate: apenas o candidato Adriano o Poderoso apareceu entre os púlpitos vazios.',
+      'Candidato Geovanne Jr afirmou em entrevista relâmpago que preferiu ficar longe do estúdio.',
     gallery: [
       {
-        src: '/images/geovanne-jr.jpg',
+        src: '/images/debate-pulpitos-vazios.jpg',
         caption:
-          'Candidato Geovanne Jr afirmou em entrevista relâmpago que preferiu ficar longe do estúdio — Foto: Divulgação / O Papoco',
-        portrait: true,
+          'Registro do estúdio momentos antes do início do debate: apenas o candidato Adriano o Poderoso apareceu entre os púlpitos vazios — Foto: Arquivo Imaginário / O Papoco',
       },
     ],
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 6420,
     content: [
@@ -150,7 +206,6 @@ export const ARTICLES: Article[] = [
     image: '/images/pomba-banco.jpg',
     imageCaption:
       'Suspeita posou para foto após ser barrada pelo detector de metais por carregar duas tampinhas de refrigerante no bico.',
-    featured: 'secondary',
     breaking: true,
     views: 4812,
     content: [
