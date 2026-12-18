@@ -163,14 +163,28 @@ export const ArticleDetail: React.FC<ArticleDetailProps> = ({
 
           {/* Feature Photo */}
           <figure className="my-6">
-            <div className="rounded-lg overflow-hidden border border-gray-200 bg-gray-100 aspect-16/9">
+            <div
+              className={
+                article.imagePortrait
+                  ? 'max-w-sm mx-auto rounded-lg overflow-hidden border border-gray-200 bg-gray-100'
+                  : 'rounded-lg overflow-hidden border border-gray-200 bg-gray-100 aspect-16/9'
+              }
+            >
               <img
                 src={article.image}
                 alt={article.title}
-                className="w-full h-full object-cover object-top"
+                className={
+                  article.imagePortrait
+                    ? 'w-full h-auto object-cover'
+                    : 'w-full h-full object-cover object-top'
+                }
               />
             </div>
-            <figcaption className="mt-2 text-xs text-gray-500 italic">
+            <figcaption
+              className={`mt-2 text-xs text-gray-500 italic ${
+                article.imagePortrait ? 'text-center' : ''
+              }`}
+            >
               {article.imageCaption} — Foto: Arquivo Imaginário / O Papoco
             </figcaption>
           </figure>

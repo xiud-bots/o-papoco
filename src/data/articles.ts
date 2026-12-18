@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '11',
+    slug: 'arthur-pressao-atende-ligacao-sonolento-e-justifica-falta-ao-debate',
+    title:
+      'Em ligação com a Globo, Arthur Pressão atende com voz sonolenta e dispara: “Nem sabia que precisava de debate até porque meus candidatos são muito fracos!”',
+    subtitle:
+      'Candidato explicou ausência no encontro de hoje e encerrou entrevista com promessa polêmica censurada pela produção: “Fala pesada demais até para o horário do almoço”.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T01:44:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min com piííí da censura',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/arthur-pressao.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Candidato Arthur Pressão atendeu a ligação diretamente do travesseiro antes de justificar a falta no debate.',
+    featured: 'hero',
+    breaking: true,
+    views: 7840,
+    content: [
+      'A novela da ausência no debate eleitoral de Monteiro ganhou mais um capítulo sonolento. Em ligação telefônica com a equipe da Globo, o concorrente Arthur Pressão atendeu com a voz claramente rouca de quem havia acabado de virar para o outro lado do colchão e explicou por que não deu as caras no estúdio hoje.',
+      'Sem demonstrar qualquer arrependimento pelo púlpito vazio, Arthur resumiu sua estratégia de campanha em uma frase direta:',
+      '“Nem sabia que precisava de debate até porque meus candidatos são muito fracos!”, afirmou em entrevista, antes de bocejar audivelmente do outro lado da linha.',
+      'Na sequência, o candidato emendou uma promessa tão exagerada contra os adversários que a mesa de som precisou acionar a censura cômica de emergência em pleno ar:',
+      '“Quando eu ganhar a eleição farei questão de [ÁUDIO CENSURADO PELA PRODUÇÃO — SUBSTITUÍDO POR DOIS MINUTOS DE MODA DE VIOLA] na farmácia do Adriano, mandar distribuir chá de camomila grátis para acalmar a oposição, e para o outro concorrente eu vou [PIÍÍÍ — TRECHO EDITADO PARA NÃO ASSUSTAR O PATRICK] em rede nacional!”, prometeu Arthur antes de voltar a dormir.',
+    ],
+    editorNote:
+      'A produção informou que o botão de “PIÍÍÍ” esquentou durante a entrevista e precisou ser resfriado com um copo de água gelada. Nenhuma farmácia nem nenhum Patrick foram envolvidos na gravação.',
+    comments: [
+      {
+        id: 'c11-1',
+        author: 'Nego Véi do Centro',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Atendeu a Globo com voz de quem tava no oitavo sono e ainda tomou piííí ao vivo! Essa eleição tá impagável.',
+        likes: 112,
+      },
+      {
+        id: 'c11-2',
+        author: 'Luan da Vila Nova',
+        bairro: 'Vila Nova',
+        timeAgo: 'há 1 min',
+        text: 'Quero saber o que o Patrick tem a ver com essa história toda kkkkk',
+        likes: 67,
+      },
+    ],
+  },
+  {
     id: '10',
     slug: 'adriano-poderoso-concede-entrevista-a-radio-bandeirantes-e-provoca-adversarios',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T01:35:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 01:35',
     readTime: '2 min de transmissão ao vivo',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -52,7 +102,7 @@ export const ARTICLES: Article[] = [
         portrait: true,
       },
     ],
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 7105,
     content: [
@@ -157,7 +207,6 @@ export const ARTICLES: Article[] = [
     image: '/images/futebol-galo-briga.jpg',
     imageCaption:
       'Treino de reconhecimento do gramado batido antes da abertura da fase de grupos; artilheiro Carijó testou três dribles de asa.',
-    featured: 'secondary',
     breaking: true,
     views: 5190,
     content: [
