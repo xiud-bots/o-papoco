@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '21',
+    slug: 'arthur-pressao-cobra-investigacoes-sobre-lavagem-e-desvio-de-santinhos-e-ameaca-tse',
+    title:
+      'Arthur Pressão, aliado de Geovane Jr, cobra investigações sobre lavagem de dinheiro atribuída a Poderoso e desvio de santinhos, e promete levar caso ao TSE',
+    subtitle:
+      'Após assumir apoio e lançar jingle para o atual governador, candidato exigiu explicações públicas sobre a verba de divulgação da chapa e deu ultimato eleitoral.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T19:53:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de tribunal de calçada',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/arthur-pressao.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Arthur Pressão endureceu o discurso como aliado de Geovane Jr e prometeu acionar o TSE caso não receba respostas.',
+    featured: 'hero',
+    breaking: true,
+    views: 18940,
+    content: [
+      'A aliança recém-anunciada entre Arthur Pressão e Geovane Jr já começou em ritmo de artilharia pesada nos bastidores de Monteiro. Nesta noite, o candidato Arthur Pressão — agora aliado declarado do atual governador e autor do hit “O Imenso Disparou” — veio a público cobrar investigações sobre a suposta lavagem de dinheiro atribuída a Adriano O Poderoso.',
+      'Além das suspeitas que circulam em torno da farmácia, Arthur também levantou um novo ponto polêmico na prestação de contas informal da campanha: um possível desvio do dinheiro destinado aos santinhos para divulgação da chapa.',
+      'Segundo Arthur, o volume de panfletos vistos nas calçadas do Centro não estaria batendo com o orçamento declarado nos grupos de WhatsApp, alimentando questionamentos sobre para onde teria ido o papel couché colorido da eleição.',
+      'Em tom firme, o aliado de Geovane Jr afirmou que espera esclarecimentos imediatos e deixou um ultimato público: caso não obtenha respostas convincentes, promete levar toda a documentação — incluindo prints de grupos e áudios vazados — diretamente para o Tribunal Superior Eleitoral (TSE).',
+      'Enquanto isso, eleitores da Praça João Pessoa já fazem apostas para saber se o TSE vai aceitar santinho amassado como prova ou se o próximo capítulo da disputa será julgado na fila da padaria.',
+    ],
+    editorNote:
+      'A redação entrou em contato com o protocolo imaginário do TSE, que pediu para enviar o processo em PDF acompanhado de duas cópias do jingle “O Gordo Disparou”.',
+    comments: [
+      {
+        id: 'c21-1',
+        author: 'Chico da Praça',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Agora a briga foi parar até no TSE! Falta só saber quem vai pagar o advogado dos santinhos.',
+        likes: 145,
+      },
+      {
+        id: 'c21-2',
+        author: 'Dona Rita',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Cada noite dessa eleição em Monteiro tem uma temporada inteira de série!',
+        likes: 83,
+      },
+    ],
+  },
+  {
     id: '20',
     slug: 'escandalo-adriano-e-flagrado-em-noitada-boemia-sob-suspeita-de-empresa-de-fachada',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T15:39:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 15:39',
     readTime: '2 min de plantão noturno',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno que circula nos grupos de Monteiro mostra o candidato na moto durante a suposta noitada boêmia.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 17850,
     content: [
@@ -174,7 +224,6 @@ export const ARTICLES: Article[] = [
       mp3Src: '/audio/audio-arthur-apoio-geovane.mp3',
       transcript: 'Escuta a música toda aí, que eu tô declarando meu apoio a Geovane, tá bom?',
     },
-    featured: 'secondary',
     breaking: true,
     views: 14820,
     content: [
