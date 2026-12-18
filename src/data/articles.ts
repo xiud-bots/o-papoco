@@ -27,6 +27,55 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '15',
+    slug: 'em-entrevista-a-cazetv-adriano-ataca-arthur-pressao-e-cita-pousada',
+    title:
+      'Em entrevista exclusiva à CazéTV, Adriano dispara contra Arthur Pressão e acusa rival de desvio de dinheiro: “Ele não foi pro debate porque tava se embriagando e desviando dinheiro da pousada!”',
+    subtitle:
+      'Com voz de autoridade e um sorriso leve na transmissão, candidato respondeu às menções sobre a farmácia e mandou recado direto ao adversário.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T02:14:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de transmissão ao vivo',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/debate-pulpitos-vazios.jpg',
+    imageCaption:
+      'Adriano Poderoso durante participação na cobertura eleitoral; candidato concedeu entrevista exclusiva à CazéTV comentando as trocas de farpas.',
+    featured: 'hero',
+    breaking: true,
+    views: 11240,
+    content: [
+      'A troca de acusações entre os candidatos de Monteiro ganhou mais uma edição ao vivo nesta madrugada. Em entrevista exclusiva concedida à CazéTV, Adriano Poderoso subiu o tom contra Arthur Pressão e resolveu devolver na mesma moeda as provocações sobre a farmácia.',
+      'Olhando diretamente para a câmera e adotando voz de autoridade, Adriano questionou a situação do atual trabalho do concorrente e lançou uma acusação inesperada no meio da live:',
+      '“Aquilo é um coitado, ele falou da farmácia? Pergunta a ele do desvio de dinheiro da pousada que a PRF tá investigando no nome daquele liso e morto de fome”, disparou Adriano diante da bancada.',
+      'Sem perder a compostura e exibindo um sorriso leve antes de encerrar a participação, o candidato ainda cravou uma nova explicação para o púlpito vazio do rival no primeiro debate:',
+      '“Ele não foi pro debate porque tava ocupado se embriagando e desviando dinheiro da pousada”, afirmou Adriano, deixando o chat da transmissão em polvorosa com centenas de mensagens por segundo.',
+    ],
+    editorNote:
+      'O Papoco entrou em contato com a PRF imaginária do Cariri para saber desde quando a Polícia Rodoviária Federal fiscaliza pousada, mas o telefone só deu caixa postal.',
+    comments: [
+      {
+        id: 'c15-1',
+        author: 'Cicinho do Som',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 2 min',
+        text: 'A PRF investigando desvio de pousada foi o auge dessa campanha em Monteiro kkkkk',
+        likes: 142,
+      },
+      {
+        id: 'c15-2',
+        author: 'Lurdinha da Feira',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Daqui a pouco vai ter debate até na fila do cuscuz, ninguém tá se aguentando!',
+        likes: 76,
+      },
+    ],
+  },
+  {
     id: '14',
     slug: 'adriano-e-visto-chorando-na-calcada-apos-vexame-do-debate-e-ataca-rivais',
     title:
@@ -37,7 +86,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T02:11:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 02:11',
     readTime: '2 min com lenço na calçada',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +94,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano Poderoso concedeu entrevista emocionada na calçada em frente a um restaurante chique após a repercussão do 1º debate.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 10180,
     content: [
@@ -101,7 +150,6 @@ export const ARTICLES: Article[] = [
       transcript:
         'O negócio é o seguinte: se vier baixar o nível para falar da farmácia, aí o negócio vai ter outro tom aqui.',
     },
-    featured: 'secondary',
     breaking: true,
     views: 9310,
     content: [
