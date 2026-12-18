@@ -27,6 +27,63 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '9',
+    slug: 'geovanne-jr-falta-a-debate-decisivo-e-dispara-moi-de-canco',
+    title:
+      'Geovanne Jr falta a debate que decidirá seu mandato e dispara: “Não me misturo com corrupto e muito menos com quem é viciado em tigrinho! Moi de canço!”',
+    subtitle:
+      'Com púlpitos vazios no estúdio, apenas o candidato Adriano o Poderoso compareceu ao encontro decisivo; ausência gerou climão e memes nos grupos do Centro.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T01:31:00-03:00',
+    displayDate: 'Agora há pouco',
+    readTime: '2 min de climão político',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/debate-pulpitos-vazios.jpg',
+    imageCaption:
+      'Registro do estúdio momentos antes do início do debate: apenas o candidato Adriano o Poderoso apareceu entre os púlpitos vazios.',
+    gallery: [
+      {
+        src: '/images/geovanne-jr.jpg',
+        caption:
+          'Candidato Geovanne Jr afirmou em entrevista relâmpago que preferiu ficar longe do estúdio — Foto: Divulgação / O Papoco',
+        portrait: true,
+      },
+    ],
+    featured: 'hero',
+    breaking: true,
+    views: 6420,
+    content: [
+      'Nas últimas horas, o cenário político de Monteiro ganhou mais um capítulo altamente questionável. O candidato Geovanne Jr não compareceu ao debate decisivo que determinará se seu mandato continuará ou se será encerrado antes mesmo do próximo café da tarde.',
+      'No momento em que as câmeras foram ligadas, a imagem que viralizou mostrava um estúdio esvaziado e púlpitos abandonados: apenas o concorrente Adriano o Poderoso deu as caras no palco, posando de braços abertos diante das bancadas desertas como quem perguntava onde foi parar o restante da chapa.',
+      'Procurado na saída de uma lanchonete por nossa equipe sem credencial, Geovanne Jr não economizou na sinceridade e justificou a ausência com uma declaração fulminante:',
+      '“Não fui e nem vou, não me misturo com corrupto e muito menos com quem é viciado em tigrinho! Moi de canço!”, disparou o candidato antes de ajustar os óculos e encerrar a entrevista sem aceitar perguntas sobre propostas concretas.',
+      'Do outro lado, Adriano o Poderoso aproveitou o tempo inteiro de TV para si mesmo, debateu com o copo d’água do púlpito vizinho, venceu todas as réplicas por W.O. e prometeu voltar ainda mais poderoso caso haja segundo turno de calçada.',
+    ],
+    editorNote:
+      'A comissão organizadora do debate informou que o copo d’água do púlpito vazio foi declarado o candidato mais equilibrado da noite.',
+    comments: [
+      {
+        id: 'c9-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 5 min',
+        text: 'Adriano o Poderoso de chapéu branco no meio dos púlpitos vazios já é a melhor imagem política de 2026!',
+        likes: 88,
+      },
+      {
+        id: 'c9-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'há 2 min',
+        text: '“Moi de canço” tinha que virar slogan oficial da campanha!',
+        likes: 41,
+      },
+    ],
+  },
+  {
     id: '8',
     slug: '21-campeonato-rural-de-futebol-de-galo-de-briga-inicia-fase-de-grupos-em-janeiro-de-2027',
     title:
@@ -44,7 +101,7 @@ export const ARTICLES: Article[] = [
     image: '/images/futebol-galo-briga.jpg',
     imageCaption:
       'Treino de reconhecimento do gramado batido antes da abertura da fase de grupos; artilheiro Carijó testou três dribles de asa.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 5190,
     content: [
@@ -142,7 +199,6 @@ export const ARTICLES: Article[] = [
     image: '/images/caramelo-fiscal.jpg',
     imageCaption:
       'Fiscal “Bolinha” em serviço rigoroso na esquina da padaria; colete foi doado anonimamente por um borracheiro.',
-    featured: 'secondary',
     breaking: true,
     views: 3920,
     content: [

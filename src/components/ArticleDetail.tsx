@@ -167,7 +167,7 @@ export const ArticleDetail: React.FC<ArticleDetailProps> = ({
               <img
                 src={article.image}
                 alt={article.title}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
             </div>
             <figcaption className="mt-2 text-xs text-gray-500 italic">
@@ -178,7 +178,34 @@ export const ArticleDetail: React.FC<ArticleDetailProps> = ({
           {/* Article Body */}
           <div className="space-y-4 text-gray-800 text-base sm:text-[17px] leading-relaxed font-editorial">
             {article.content.map((para, index) => (
-              <p key={index}>{para}</p>
+              <React.Fragment key={index}>
+                <p>{para}</p>
+                {index === 1 && article.gallery && article.gallery.length > 0 && (
+                  <div className="my-6 space-y-5 not-italic">
+                    {article.gallery.map((item, gIdx) => (
+                      <figure
+                        key={gIdx}
+                        className={
+                          item.portrait
+                            ? 'max-w-xs mx-auto bg-gray-50 p-3 rounded-lg border border-gray-200 shadow-xs'
+                            : 'bg-gray-50 p-3 rounded-lg border border-gray-200 shadow-xs'
+                        }
+                      >
+                        <div className="rounded overflow-hidden bg-gray-100">
+                          <img
+                            src={item.src}
+                            alt={item.caption}
+                            className="w-full h-auto object-cover"
+                          />
+                        </div>
+                        <figcaption className="mt-2 text-xs text-gray-600 italic font-sans leading-snug">
+                          {item.caption}
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                )}
+              </React.Fragment>
             ))}
           </div>
 

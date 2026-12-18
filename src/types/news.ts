@@ -41,6 +41,7 @@ export interface Article {
   authorRole: string;
   image: string;
   imageCaption: string;
+  gallery?: { src: string; caption: string; portrait?: boolean }[];
   featured?: 'hero' | 'secondary';
   breaking?: boolean;
   views: number;
