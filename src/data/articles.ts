@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '14',
+    slug: 'adriano-e-visto-chorando-na-calcada-apos-vexame-do-debate-e-ataca-rivais',
+    title:
+      'ÚLTIMAS HORAS: Adriano é visto chorando na calçada após vexame do 1º debate, declara amor ao povo e ataca Arthur e Geovanne Jr',
+    subtitle:
+      'Visivelmente abalado em frente a restaurante chique no Centro, candidato afirmou que só quer dar alegria ao eleitor, chamou Arthur de “recepcionista barato” e disse que Geovanne Jr é “carta fora do baralho”.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T02:11:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min com lenço na calçada',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-poderoso.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano Poderoso concedeu entrevista emocionada na calçada em frente a um restaurante chique após a repercussão do 1º debate.',
+    featured: 'hero',
+    breaking: true,
+    views: 10180,
+    content: [
+      'A madrugada política de Monteiro ganhou contornos dramáticos nas últimas horas. Ainda sob o impacto do vexame do 1º debate — marcado pela ausência dos principais rivais —, o candidato Adriano Poderoso foi visto sentado na calçada em frente a um restaurante chique do Centro, chorando copiosamente e visivelmente bêbado após uma sequência de brindes melancólicos.',
+      'Abordado por repórteres que passavam pelo local com celular na mão, Adriano enxugou o rosto com a aba do chapéu branco e, com a voz embargada pelo choro, fez um desabafo direto ao eleitorado:',
+      '“Só quero dar alegria pro meu povo!”, afirmou o candidato, antes de respirar fundo e mirar sua artilharia verbal diretamente nos dois concorrentes que faltaram ao encontro.',
+      'Primeiro, rebateu as falas recentes de Arthur Pressão sem medir palavras: “Arthur não passa de um recepcionista barato, viciado em tigrinho e em vape, tenho certeza que tava bêbo quando deu a entrevista”.',
+      'Em seguida, Adriano voltou-se contra o mandato de Geovanne Jr, cravando que o adversário já perdeu espaço na disputa eleitoral: “Geovanne Jr? Geovanni Jr é carta fora do baralho, o tempo do gordo tá contado, o melhor pra ele é voltar a vender as freezer e os ar-condicionado queimado que ele vende naquela budega véia”, concluiu Adriano antes de pedir mais um copo de água com gás na portaria do restaurante.',
+    ],
+    editorNote:
+      'Garçons do restaurante informaram que nenhum freezer ou aparelho de ar-condicionado estava à venda na calçada durante a entrevista.',
+    comments: [
+      {
+        id: 'c14-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Essa eleição já passou de debate político para drama mexicano na calçada do restaurante!',
+        likes: 134,
+      },
+      {
+        id: 'c14-2',
+        author: 'Dona Socorro',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: '“Só quero dar alegria pro meu povo” chorando no meio-fio é patrimônio cultural de Monteiro.',
+        likes: 79,
+      },
+    ],
+  },
+  {
     id: '13',
     slug: 'fontes-internas-vazam-audio-de-adriano-subindo-o-tom-sobre-farmacia-e-chamando-rivais-de-fracos',
     title:
@@ -37,12 +87,11 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T01:57:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 01:57',
     readTime: '3 min + áudio vazado',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
-    image: '/images/adriano-poderoso.jpg',
-    imagePortrait: true,
+    image: '/images/debate-pulpitos-vazios.jpg',
     imageCaption:
       'Adriano Poderoso teria reagido nos bastidores da campanha após novas menções à farmácia circularem nos grupos da cidade.',
     audio: {
@@ -52,7 +101,7 @@ export const ARTICLES: Article[] = [
       transcript:
         'O negócio é o seguinte: se vier baixar o nível para falar da farmácia, aí o negócio vai ter outro tom aqui.',
     },
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 9310,
     content: [
@@ -265,7 +314,6 @@ export const ARTICLES: Article[] = [
           'Registro do estúdio momentos antes do início do debate: apenas o candidato Adriano o Poderoso apareceu entre os púlpitos vazios — Foto: Arquivo Imaginário / O Papoco',
       },
     ],
-    featured: 'secondary',
     breaking: true,
     views: 6420,
     content: [
