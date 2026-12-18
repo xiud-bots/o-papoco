@@ -27,6 +27,57 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '12',
+    slug: 'arthur-pressao-da-entrevista-na-saida-do-hotel-e-sai-de-carro-blindado',
+    title:
+      'Arthur Pressão dá entrevista na saída do hotel, provoca Geovanne Jr e dispara contra Adriano: “Manda ele voltar a vender os tadala falso dele que ele ganha mais!”',
+    subtitle:
+      'Candidato saiu vazado no banco de trás de um carro blindado após falar com repórteres, que registraram o forte aroma de cachaça na calçada.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T01:48:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min na porta do hotel',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/arthur-pressao.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Arthur Pressão falou rapidamente na calçada do hotel antes de embarcar no carro blindado.',
+    featured: 'hero',
+    breaking: true,
+    views: 8420,
+    content: [
+      'A madrugada política em Monteiro ganhou mais um capítulo turbulento nas últimas horas. Interceptado por repórteres na saída de um hotel no Centro, o candidato Arthur Pressão resolveu falar sem freio e jogou ventilador, microfone e campanha inteira para o alto antes de desaparecer pela rua principal.',
+      'Questionado logo na porta sobre o motivo de o atual governador e rival direto não ter comparecido ao debate, Arthur não perdoou e lançou a primeira provocação:',
+      '“Meu concorrente é Geovanne Jr, o atual governador, mas não durará muito tempo, ele deve tá tocando serenata pra galega por isso faltou”, disparou entre um sorriso torto e um aceno apressado.',
+      'Quando os jornalistas citaram o nome do outro adversário que apareceu sozinho no estúdio, Arthur ergueu a sobrancelha e devolveu sem pensar duas vezes:',
+      '“Adriano?? Não sei nem quem é! Manda ele voltar a vender os tadala falso dele que ele ganha mais!”, completou.',
+      'Logo após a última frase, Arthur saiu vazado no banco de trás de um carro blindado com vidros fechados conduzido por motorista, deixando para trás apenas o eco da porta batendo e os repórteres comentando unanimemente o inconfundível cheiro de cachaça que tomou conta da calçada do hotel.',
+    ],
+    editorNote:
+      'Nossa equipe tentou confirmar se o motorista também sentiu o aroma festivo ou se era apenas perfume artesanal de alambique do Cariri, mas o vidro fumê subiu rápido demais.',
+    comments: [
+      {
+        id: 'c12-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 3 min',
+        text: 'Essa campanha tá parecendo final de vaquejada: carro blindado, serenata pra galega e cheiro de cana na porta do hotel!',
+        likes: 105,
+      },
+      {
+        id: 'c12-2',
+        author: 'Marilene da Vila Popular',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'O Papoco tá melhor que transmissão de copa do mundo hoje!',
+        likes: 58,
+      },
+    ],
+  },
+  {
     id: '11',
     slug: 'arthur-pressao-atende-ligacao-sonolento-e-justifica-falta-ao-debate',
     title:
@@ -37,7 +88,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T01:44:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 01:44',
     readTime: '2 min com piííí da censura',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +96,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Candidato Arthur Pressão atendeu a ligação diretamente do travesseiro antes de justificar a falta no debate.',
-    featured: 'hero',
     breaking: true,
     views: 7840,
     content: [
