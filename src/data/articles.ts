@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '28',
+    slug: 'candidatura-de-geovane-prepara-alteracao-no-cardapio-da-chapa-quente-com-novos-petiscos',
+    title:
+      'Candidatura de Geovane já prepara alteração no cardápio da Chapa Quente e propõe petiscos para diversificar o menu da culinária monteirense',
+    subtitle:
+      'Em resposta rápida à cobrança dos eleitores, chapa Renovação e Transparência apresenta protótipo crocante na cumbuca vermelha enquanto promete solução para o estoque de Coca-Cola e ovo de codorna.',
+    category: 'monteiro',
+    categoryLabel: 'Monteiro',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T22:07:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min crocantes na cumbuca',
+    author: 'Padeiro Infiltrado',
+    authorRole: 'Setorista de Balcão & Merenda',
+    image: '/images/chapa-quente-petiscos-geovane.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Primeiro lote experimental dos novos petiscos propostos pela candidatura de Geovane para o cardápio da Chapa Quente.',
+    featured: 'hero',
+    breaking: true,
+    views: 27940,
+    content: [
+      'A cobrança dos frequentadores da Chapa Quente não demorou para surtir efeito nos bastidores eleitorais. Poucos minutos após os eleitores exigirem propostas concretas para o cardápio desfalcado da lanchonete, a candidatura de Geovane Júnior já se adiantou e apresentou os primeiros testes de alteração no menu.',
+      'Segundo aliados da chapa Renovação e Transparência, a ideia é diversificar as opções do balcão com uma linha exclusiva de petiscos crocantes servidos na cumbuca vermelha, trazendo novidades inéditas à culinária noturna monteirense.',
+      'De acordo com a equipe de degustação improvisada na mesa de plástico, as tiras douradas de massa frita foram pensadas exatamente para acompanhar a resenha política da cidade enquanto a campanha negocia a normalização definitiva dos itens clássicos.',
+      'Nos grupos de WhatsApp do Centro, eleitores elogiaram a agilidade gastronômica de Geovane, mas lembraram que a oposição ainda observa de perto se o combo completo vai incluir ketchup destampado, copo americano cheio e o retorno triunfal do ovo de codorna com Coca-Cola gelada.',
+      'Agora, a expectativa gira em torno da resposta de Adriano O Poderoso: será que ele vai contra-atacar com pastel de vento turbinado ou propor um vale-petisco semanal no mesmo balcão?',
+    ],
+    editorNote:
+      'A redação testou a crocância do petisco da foto pelo método visual e aprovou com nota 10 em barulho de mastigação.',
+    comments: [
+      {
+        id: 'c28-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Essa eleição finalmente começou a dar resultado prático: já tem petisco novo na cumbuca vermelha!',
+        likes: 194,
+      },
+      {
+        id: 'c28-2',
+        author: 'Cicinho do Som',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Só falta confirmar se vem com Coca-Cola gelada e ovo de codorna pra acompanhar kkkkk',
+        likes: 118,
+      },
+    ],
+  },
+  {
     id: '27',
     slug: 'eleitores-cobram-propostas-para-chapa-quente-e-falta-de-coca-cola-e-ovo-de-codorna',
     title:
@@ -37,14 +87,14 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Monteiro',
     bairro: 'Centro',
     publishedAt: '2026-12-18T21:54:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 21:54',
     readTime: '2 min sem refri nem codorna',
     author: 'Padeiro Infiltrado',
     authorRole: 'Setorista de Balcão & Merenda',
     image: '/images/chapa-quente-lanchonete.jpg',
     imageCaption:
       'Clima de desolação no balcão da Chapa Quente diante do expositor sem Coca-Cola e do pote vazio de ovo de codorna.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 26890,
     content: [
@@ -144,7 +194,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro no balcão mostra Adriano Poderoso ao lado de empresário da cidade durante a suposta conversa de apoio político.',
-    featured: 'secondary',
     breaking: true,
     views: 24150,
     content: [
