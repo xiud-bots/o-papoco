@@ -27,6 +27,64 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '30',
+    slug: 'atentado-canino-cachorro-tenta-derrubar-adriano-em-frente-a-lanchonete-chapa-quente',
+    title:
+      'ATENTADO CANINO: Cachorro tenta derrubar candidato Adriano de seu veículo em frente à lanchonete Chapa Quente',
+    subtitle:
+      'Procurado, candidato afirmou que passa bem, fez exames de rotina e receberá alta em breve, mas acusou a oposição de enviar o animal para persegui-lo.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T22:38:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de perseguição de quatro patas',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/cachorro-atentado-adriano.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Principal suspeito do suposto atentado canino flagrado ao lado das cadeiras plásticas, mantendo pose discreta após a confusão.',
+    gallery: [
+      {
+        src: '/images/fachada-chapa-quente.jpg',
+        caption:
+          'Fachada da Lanchonete Chapa Quente, local onde o cachorro teria tentado interceptar o veículo do candidato — Foto: Plantão Noturno / O Papoco',
+        portrait: true,
+      },
+    ],
+    featured: 'hero',
+    breaking: true,
+    views: 31280,
+    content: [
+      'A noite desta sexta-feira reservou mais um episódio insólito em frente à Lanchonete Chapa Quente. Segundo testemunhas que ocupavam as cadeiras brancas da calçada, um cachorro de porte médio protagonizou o que já está sendo chamado nos grupos da cidade de “atentado canino” ao avançar na direção do veículo de Adriano O Poderoso e tentar derrubar o candidato.',
+      'A cena durou poucos segundos, mas foi suficiente para gerar correria entre clientes que ainda lamentavam a falta de Coca-Cola e ovo de codorna no balcão. O cão teria latido na altura do pneu dianteiro, forçando uma manobra de emergência antes de voltar tranquilamente para perto das mesas como se nada tivesse acontecido.',
+      'Procurado pela equipe de O Papoco logo após o susto, Adriano tranquilizou os eleitores: informou que passa bem, realizou exames de rotina por precaução e garantiu que receberá alta em breve para retomar a agenda de campanha.',
+      'Mesmo recuperado, o candidato não perdeu a oportunidade de atribuir motivação política ao episódio e declarou que o cachorro foi enviado pela oposição especificamente para o perseguir e tentar provocar um acidente.',
+      'Até o fechamento desta edição sem nenhuma credibilidade, o cão suspeito não apresentou defesa formal nem revelou se recebeu cachê em ração ou em petisco frito da Chapa Quente.',
+    ],
+    editorNote:
+      'A redação tentou ouvir o cachorro na porta da lanchonete, mas ele apenas abanou o rabo, cheirou uma cadeira plástica e recusou entrevista sem advogado.',
+    comments: [
+      {
+        id: 'c30-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 2 min',
+        text: 'Será que esse cachorro é parente do caramelo fiscal de mototáxi?! Essa eleição tem até esquadrão canino!',
+        likes: 218,
+      },
+      {
+        id: 'c30-2',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Ainda bem que Adriano passa bem e foi só susto! Mas a oposição contratar cachorro foi demais kkkkk',
+        likes: 147,
+      },
+    ],
+  },
+  {
     id: '29',
     slug: 'fontes-apontam-suposto-relacionamento-secreto-entre-geovane-e-cabo-eleitoral-guilherme',
     title:
@@ -37,7 +95,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T22:31:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 22:31',
     readTime: '2 min de novela de calçada',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -53,7 +111,7 @@ export const ARTICLES: Article[] = [
         portrait: true,
       },
     ],
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 29410,
     content: [
@@ -152,7 +210,6 @@ export const ARTICLES: Article[] = [
     image: '/images/chapa-quente-lanchonete.jpg',
     imageCaption:
       'Clima de desolação no balcão da Chapa Quente diante do expositor sem Coca-Cola e do pote vazio de ovo de codorna.',
-    featured: 'secondary',
     breaking: true,
     views: 26890,
     content: [
