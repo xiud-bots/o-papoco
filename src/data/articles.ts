@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '37',
+    slug: 'ta-vazio-porque-nao-entrou-dinheiro-adriano-justifica-caixa-zerado-na-farmacia',
+    title:
+      '“Tá vazio porque não entrou dinheiro hoje!”: Candidato Adriano nega faturamento na farmácia após flagrante de caixa zerado',
+    subtitle:
+      'Enquanto o postulante insiste que o movimento fraco explica a gaveta vazia, fontes apontam entra e sai intenso de clientes e a redação questiona o destino da verba a menos de 24 horas da votação.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T17:50:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de auditoria de balcão',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-caixa-vazio-farmacia.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Registro feito atrás do balcão mostra Adriano conferindo minuciosamente a gaveta vazia da farmácia ao lado do caderninho de anotações e do cofrinho azul.',
+    featured: 'hero',
+    breaking: true,
+    views: 51240,
+    content: [
+      'A menos de um dia da abertura das urnas em Monteiro, o mistério financeiro da farmácia voltou ao centro da campanha eleitoral. Neste fim de tarde de sábado, o candidato Adriano O Poderoso foi flagrado atrás do balcão — de camisa vermelha promocional de Natal e olhar atento — vasculhando a gaveta completamente vazia do caixa.',
+      'Questionado por curiosos sobre o sumiço das cédulas, o candidato foi direto ao ponto e apresentou a explicação oficial da vez: “Tá vazio porque não entrou dinheiro hoje!”, garantiu Adriano, alegando que a farmácia simplesmente não registrou faturamento durante o expediente.',
+      'A versão, porém, esbarra nos relatos de fontes de calçada que passaram em frente ao ponto ao longo do dia e afirmam ter visto alta movimentação de clientes entrando e saindo com sacolinhas e olhando até as prateleiras de doces atrás do caixa.',
+      'Com o caderno espiral praticamente em branco sobre o balcão e o pequeno cofrinho azul no canto da mesa sem dar pistas do conteúdo, a redação sem credibilidade de O Papoco se pergunta para onde teria ido todo esse dinheiro — justamente no momento em que a campanha e as suspeitas de compra de votos se intensificam na cidade.',
+      'Nos grupos de WhatsApp, eleitores já ligam os pontos entre o caixa zerado, os almoços suspeitos no restaurante Sabor de Casa, a noitada boêmia na moto com a moça de cabelo rosa, o orçamento do novo busto de chapéu de palha e até o giro de fim de tarde perto do centro espírita e do cabaré.',
+    ],
+    editorNote:
+      'O Papoco tentou verificar se ao menos o ventilador de mesa ou os pacotes de marshmallow do fundo faturaram alguma coisa hoje, mas o balcão permanece em silêncio contábil absoluto.',
+    comments: [
+      {
+        id: 'c37-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'A gaveta tão limpa que dá pra espelhar o voto! O dinheiro foi pagar a comanda do Sabor de Casa ou o busto da praça? kkkkk',
+        likes: 384,
+      },
+      {
+        id: 'c37-2',
+        author: 'Beto do Espetinho',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Olhando dentro do caixa com lupa como quem procura o troco do domingo! Essa farmácia rende mais episódio que novela!',
+        likes: 259,
+      },
+    ],
+  },
+  {
     id: '36',
     slug: 'ajuda-do-outro-mundo-adriano-visto-nas-imediacoes-de-centro-espirita-e-cabare',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T17:01:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 17:01',
     readTime: '2 min entre o além e a boemia',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante mostra Adriano de moto, moletom azul, bermuda branca e chinelo passando em frente à Associação Espírita Seareiros do Bem neste sábado.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 47380,
     content: [
@@ -151,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro feito logo após o suposto ataque mostra o candidato não identificado estendido na cerâmica, coberto por um pano de crochê com florzinhas ao lado do celular e das chaves.',
-    featured: 'secondary',
     breaking: true,
     views: 41890,
     content: [
