@@ -27,6 +27,55 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '27',
+    slug: 'eleitores-cobram-propostas-para-chapa-quente-e-falta-de-coca-cola-e-ovo-de-codorna',
+    title:
+      'Eleitores cobram dos candidatos propostas para a lanchonete Chapa Quente após sumiço recorrente de Coca-Cola e ovo de codorna',
+    subtitle:
+      'Frequentadores reclamam que o cardápio vive desfalcado justamente na hora da resenha noturna; nenhuma chapa apresentou plano emergencial de reabastecimento até agora.',
+    category: 'monteiro',
+    categoryLabel: 'Monteiro',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T21:54:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min sem refri nem codorna',
+    author: 'Padeiro Infiltrado',
+    authorRole: 'Setorista de Balcão & Merenda',
+    image: '/images/chapa-quente-lanchonete.jpg',
+    imageCaption:
+      'Clima de desolação no balcão da Chapa Quente diante do expositor sem Coca-Cola e do pote vazio de ovo de codorna.',
+    featured: 'hero',
+    breaking: true,
+    views: 26890,
+    content: [
+      'Enquanto os candidatos de Monteiro gastam horas trocando áudios vazados, discutindo sobre cabos eleitorais e prometendo até ida ao TSE, o eleitor comum decidiu cobrar o que realmente interessa na cidade: a situação crítica do estoque da lanchonete Chapa Quente.',
+      'Frequentadores assíduos do ponto relataram à redação sem credibilidade de O Papoco que o estabelecimento está constantemente com itens fundamentais em falta — com destaque dramático para o desaparecimento sincronizado da Coca-Cola gelada e do tradicional ovo de codorna no pote de vidro.',
+      '“A gente chega lá depois de acompanhar três capítulos da briga política, pede um salgado, abre a geladeira e dá de cara com o vazio. Vai pedir ovo de codorna com palitinho e só tem o caldo olhando pra você”, desabafou um cliente inconformado de chinelo de dedo.',
+      'O que mais revolta o eleitorado é o silêncio absoluto das campanhas sobre o tema. Até o momento, nem a chapa Renovação e Transparência (Geovane Júnior e Arthur Pressão) nem Adriano O Poderoso apresentaram qualquer proposta concreta no plano de governo para normalizar o abastecimento da Chapa Quente.',
+      'Moradores já avisam que, sem garantia de Coca-Cola trincando e reposição diária de ovo de codorna no balcão, o voto de protesto na urna de papelão pode ser inevitável.',
+    ],
+    editorNote:
+      'A redação tentou ouvir o pote de ovo de codorna vazio, mas ele apenas ecoou o jingle “O Imenso Disparou” em volume baixo.',
+    comments: [
+      {
+        id: 'c27-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Finalmente uma pauta que interessa ao povo! Chega de áudio de campanha, queremos Coca gelada e ovo de codorna na Chapa Quente!',
+        likes: 215,
+      },
+      {
+        id: 'c27-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'O candidato que prometer estoque infinito de ovo de codorna leva meu voto no primeiro turno!',
+        likes: 129,
+      },
+    ],
+  },
+  {
     id: '26',
     slug: 'guilherme-conversa-com-geovane-junior-e-chapa-renovacao-e-transparencia-acusa-missao-de-adriano',
     title:
@@ -37,7 +86,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T21:17:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 21:17',
     readTime: '2 min de contraespionagem de calçada',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +94,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro do encontro reservado mostra Guilherme sentado de frente para Geovane Júnior durante a conversa que gerou o novo capítulo da disputa.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 25640,
     content: [
@@ -151,7 +200,6 @@ export const ARTICLES: Article[] = [
       mp3Src: '/audio/audio-adriano-quem-nao-ta-comigo.mp3',
       transcript: 'Porque eu digo logo: quem não tá comigo, tá contra mim.',
     },
-    featured: 'secondary',
     breaking: true,
     views: 22980,
     content: [
