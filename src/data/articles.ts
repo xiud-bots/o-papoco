@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '25',
+    slug: 'flagra-adriano-e-visto-negociando-apoio-com-empresario-e-especialistas-falam-em-medicacao-semanal',
+    title:
+      'FLAGRA: Candidato Adriano é visto em suposta tentativa de compra de votos e apoio político com empresário; especialistas falam em medicação gratuita semanal',
+    subtitle:
+      'Registro feito no balcão mostra os dois fazendo sinal de vitória; detalhes da negociação ainda não foram descobertos, mas bastidores apontam acordo de saúde de calçada.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T20:58:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de negociação de balcão',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-reuniao-empresario.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Registro no balcão mostra Adriano Poderoso ao lado de empresário da cidade durante a suposta conversa de apoio político.',
+    featured: 'hero',
+    breaking: true,
+    views: 24150,
+    content: [
+      'Um novo registro fotográfico movimentou os grupos políticos de Monteiro na noite desta sexta-feira. O candidato Adriano O Poderoso foi flagrado em um encontro reservado ao lado de um empresário da cidade, posando sorridente atrás do balcão com o tradicional sinal de “V” da vitória.',
+      'Segundo relatos de observadores de calçada que analisaram a foto em zoom máximo, a reunião teria sido marcada às pressas para selar apoio político e consolidar votos na reta decisiva da disputa.',
+      'Os detalhes exatos da negociação ainda não foram descobertos nem confirmados por nenhuma das partes. No entanto, especialistas sem formação nenhuma consultados por O Papoco já apontam para uma possível promessa de medicação gratuita semanal como moeda principal do acordo.',
+      'Nas redes sociais, eleitores já especulam se o pacote negociado inclui vitamina C efervescente, dorflex de segunda a sexta ou um vale-curativo vitalício para quem participar da próxima caminhada da chapa.',
+      'Enquanto a oposição cobra transparência sobre o que foi combinado entre o computador do caixa e as prateleiras ao fundo, o empresário envolvido preferiu manter o mistério e continuar segurando o celular sobre o balcão.',
+    ],
+    editorNote:
+      'A redação tentou verificar se a medicação gratuita semanal cobriria ressaca pós-debate, mas o sistema do caixa estava fora do ar.',
+    comments: [
+      {
+        id: 'c25-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Se tiver vitamina e remédio de dor de cabeça toda semana de graça, essa negociação vai dar o que falar!',
+        likes: 176,
+      },
+      {
+        id: 'c25-2',
+        author: 'Lurdinha da Feira',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'O povo de Monteiro não perde uma foto de balcão kkkkk',
+        likes: 88,
+      },
+    ],
+  },
+  {
     id: '24',
     slug: 'adriano-cobra-apoiadores-em-grupo-e-dispara-quem-nao-ta-comigo-ta-contra-mim',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T20:35:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:35',
     readTime: '2 min + áudio vazado',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -51,7 +101,7 @@ export const ARTICLES: Article[] = [
       mp3Src: '/audio/audio-adriano-quem-nao-ta-comigo.mp3',
       transcript: 'Porque eu digo logo: quem não tá comigo, tá contra mim.',
     },
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 22980,
     content: [
@@ -151,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro noturno mostra o candidato Geovane Jr caminhando pelas ruas do bairro carregando uma misteriosa “mochila” em formato de violão.',
-    featured: 'secondary',
     breaking: true,
     views: 20120,
     content: [
