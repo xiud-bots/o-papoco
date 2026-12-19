@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '26',
+    slug: 'guilherme-conversa-com-geovane-junior-e-chapa-renovacao-e-transparencia-acusa-missao-de-adriano',
+    title:
+      'Guilherme, apoiador de Adriano O Poderoso, conversa com Geovane Júnior e pede propina; chapa Renovação e Transparência diz que ação era “missão infiltrada”',
+    subtitle:
+      'Segundo nota atribuída a Arthur e Geovane da Renovação e Transparência, articulador teria ido a mando do rival para tentar descobrir supostos esquemas de compra de votos da oposição.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T21:17:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de contraespionagem de calçada',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/guilherme-geovane-conversa.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Registro do encontro reservado mostra Guilherme sentado de frente para Geovane Júnior durante a conversa que gerou o novo capítulo da disputa.',
+    featured: 'hero',
+    breaking: true,
+    views: 25640,
+    content: [
+      'A disputa entre as campanhas de Monteiro ganhou ares de filme de espionagem de calçada na noite desta sexta-feira. Depois da briga acalorada pela conquista de seu apoio, o cabo eleitoral Guilherme — ligado a Adriano O Poderoso — apareceu em uma conversa reservada frente a frente com Geovane Júnior.',
+      'De acordo com relatos que chegaram à chapa Renovação e Transparência, durante o encontro Guilherme teria solicitado propina ao candidato. No entanto, a tentativa de abordagem não pegou a aliança de surpresa.',
+      'Em manifestação atribuída a Arthur Pressão e Geovane Júnior, representantes da Renovação e Transparência garantiram que já sabiam da jogada nos bastidores: “Nós, Arthur e Geovane da Renovação e Transparência, sabemos que ele está a mando de Adriano, na tentativa de descobrir os esquemas de compra de voto da oposição”, afirmaram.',
+      'Na leitura da chapa, o episódio explicaria por que Guilherme, após ser disputado quase às vias de fato na esquina, sentou-se tranquilamente de banco vermelho diante de Geovane Júnior fazendo perguntas estratégicas.',
+      'Enquanto os dois lados trocam acusações de infiltração e contraespionagem política no Centro, eleitores agora se perguntam quem vai conseguir manter algum cabo eleitoral sem desconfiança até o fim da semana.',
+    ],
+    editorNote:
+      'O Papoco informa que, para uma suposta operação secreta de espionagem, os dois participantes posaram com iluminação perfeita para a câmera.',
+    comments: [
+      {
+        id: 'c26-1',
+        author: 'Chico da Praça',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Virou 007 em Monteiro! Banco vermelho, camiseta de anime e missão infiltrada no mesmo dia!',
+        likes: 182,
+      },
+      {
+        id: 'c26-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'há 1 min',
+        text: 'Renovação e Transparência não caiu no bait do cabo eleitoral kkkkk',
+        likes: 109,
+      },
+    ],
+  },
+  {
     id: '25',
     slug: 'flagra-adriano-e-visto-negociando-apoio-com-empresario-e-especialistas-falam-em-medicacao-semanal',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T20:58:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:58',
     readTime: '2 min de negociação de balcão',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro no balcão mostra Adriano Poderoso ao lado de empresário da cidade durante a suposta conversa de apoio político.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 24150,
     content: [
@@ -151,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Cabo eleitoral Guilherme, disputado voto a voto e figurinha a figurinha pelas campanhas de Geovanne Jr e Adriano Poderoso.',
-    featured: 'secondary',
     breaking: true,
     views: 21430,
     content: [
