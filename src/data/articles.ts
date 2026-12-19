@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '32',
+    slug: 'adriano-flagrado-fugindo-do-local-de-campanha-boatos-apontam-moca-de-cabelo-rosa',
+    title:
+      'Candidato Adriano é flagrado fugindo às pressas do local de campanha e boatos apontam busca por misteriosa moça de cabelo rosa',
+    subtitle:
+      'De moletom azul, bermuda branca e chinelo, candidato deixou a confusão na praça para trás em cima da moto; eleitores juram que a arrancada noturna teve destino certo já visto em sua garupa.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T23:01:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de arrancada noturna',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/adriano-fuga-moto-cabelo-rosa.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante em movimento mostra Adriano deixando o local de campanha de moto, moletom azul e chinelo na noite desta sexta-feira.',
+    featured: 'hero',
+    breaking: true,
+    views: 35420,
+    content: [
+      'Mal a poeira do entrevero com Geovane Júnior e o violão “Patrick” havia baixado na praça, uma nova cena de cinema policial de calçada sacudiu a noite eleitoral de Monteiro. O candidato Adriano O Poderoso foi flagrado fugindo às pressas do local de campanha sem dar satisfação nem para os cabos eleitorais de plantão.',
+      'No registro feito sob a luz do poste na rua calçada, o postulante aparece longe de qualquer palanque formal: vestindo moletom azul, bermuda branca e chinelo de dedo, Adriano montou rapidamente em sua motocicleta e arrancou em velocidade suficiente para borrar até a lanterna traseira na foto.',
+      'Bastou a imagem cair nos grupos de WhatsApp da cidade para os boatos tomarem conta das rodas de conversa. Segundo eleitores que acompanhavam a movimentação entre o Centro e a saída da praça, a fuga repentina teria motivação sentimental: Adriano teria saído atrás de uma misteriosa moça de cabelo rosa já vista em sua garupa em outros episódios da campanha.',
+      'Frequentadores da Lanchonete Chapa Quente e moradores da Vila Popular logo resgataram a memória do flagrante anterior da noitada boêmia na moto, especulando se a saída estratégica foi para escapar de novas perguntas sobre a farmácia ou para reencontrar a famosa passageira de fios cor-de-rosa antes da meia-noite.',
+      'Procurada pela redação sem credibilidade de O Papoco, a coordenação de campanha de Adriano não respondeu às mensagens e não confirmou se a moto seguiu rumo ao romance ou apenas deu a volta no quarteirão para despistar os adversários.',
+    ],
+    editorNote:
+      'Nossa equipe tentou seguir a motocicleta a pé para verificar se havia uma peruca ou capacete reserva esperando na esquina, mas o repórter perdeu o fôlego antes da segunda lombada.',
+    comments: [
+      {
+        id: 'c32-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Essa moto já conhece o caminho da garupa cor-de-rosa de olho fechado! E o homem foi de chinelo mesmo pra não perder tempo kkkkk',
+        likes: 267,
+      },
+      {
+        id: 'c32-2',
+        author: 'Dona Socorro',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'Primeiro briga na praça por causa de violão, agora fuga de moletom atrás da moça do cabelo rosa! Monteiro não dorme hoje!',
+        likes: 179,
+      },
+    ],
+  },
+  {
     id: '31',
     slug: 'adriano-e-geovane-vao-as-vias-de-fato-e-violao-patrick-entra-na-confusao',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-18T22:57:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 22:57',
     readTime: '2 min de confusão na praça',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante na praça registra o momento em que Adriano e Geovane entram em confronto e até o violão “Patrick” é segurado no meio da confusão.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 33190,
     content: [
@@ -161,7 +211,6 @@ export const ARTICLES: Article[] = [
         portrait: true,
       },
     ],
-    featured: 'secondary',
     breaking: true,
     views: 29410,
     content: [
