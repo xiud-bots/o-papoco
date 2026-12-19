@@ -27,6 +27,64 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '29',
+    slug: 'fontes-apontam-suposto-relacionamento-secreto-entre-geovane-e-cabo-eleitoral-guilherme',
+    title:
+      'Fontes levantam suspeita de relacionamento conjugal secreto entre candidato Geovane e cabo eleitoral Guilherme; envolvidos ainda não se pronunciaram',
+    subtitle:
+      'Boatos de bastidores ganharam força após encontros reservados e trocas de olhares em banco vermelho; silêncio dos dois alimenta teorias nos grupos de Monteiro.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T22:31:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de novela de calçada',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/guilherme-geovane-conversa.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Encontro reservado entre Geovane Júnior e o cabo eleitoral Guilherme reacendeu comentários sobre o suposto relacionamento secreto.',
+    gallery: [
+      {
+        src: '/images/cabo-eleitoral-guilherme.jpg',
+        caption:
+          'Cabo eleitoral Guilherme segue em silêncio absoluto sobre os rumores — Foto: Arquivo Imaginário / O Papoco',
+        portrait: true,
+      },
+    ],
+    featured: 'hero',
+    breaking: true,
+    views: 29410,
+    content: [
+      'Quando parecia que a campanha eleitoral de Monteiro não tinha mais espaço para reviravoltas, fontes sem nenhum compromisso com a checagem de fatos levantaram nesta noite uma nova bomba de bastidores: o candidato Geovane Júnior e o cabo eleitoral Guilherme estariam envolvidos em um suposto relacionamento conjugal secreto.',
+      'De acordo com os fuxiqueiros de plantão na Praça João Pessoa, a aproximação entre os dois explicaria por que a disputa pelo apoio de Guilherme gerou tanta tensão nas últimas horas — e por que o encontro reservado no banco vermelho teve clima de conversa particular além da pauta de santinhos.',
+      'Enquanto aliados da chapa Renovação e Transparência sustentavam a tese de “missão infiltrada”, observadores mais românticos da calçada passaram a defender que a caminhada noturna com capa de violão e a mudança no cardápio da Chapa Quente fariam parte da mesma trama sentimental.',
+      'A redação de O Papoco tentou contato com Geovane Júnior e com Guilherme para esclarecer se há união estável de campanha ou apenas troca de figurinhas políticas, mas nenhum dos dois envolvidos se pronunciou até o fechamento desta edição.',
+      'Nos grupos da cidade, eleitores já aguardam o próximo capítulo para saber se o silêncio vai virar nota oficial conjunta ou serenata ao vivo na porta da lanchonete.',
+    ],
+    editorNote:
+      'O Papoco reforça que não checou certidão, aliança nem status de relacionamento de ninguém, mantendo fielmente seu índice de 0,0% de credibilidade.',
+    comments: [
+      {
+        id: 'c29-1',
+        author: 'Dona Socorro',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'Eu já desconfiava desde aquela foto no banco vermelho! Essa novela de Monteiro tá melhor que horário nobre!',
+        likes: 204,
+      },
+      {
+        id: 'c29-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Primeiro a briga na esquina, depois o pedido de propina, agora romance secreto! Quero o episódio de amanhã logo!',
+        likes: 131,
+      },
+    ],
+  },
+  {
     id: '28',
     slug: 'candidatura-de-geovane-prepara-alteracao-no-cardapio-da-chapa-quente-com-novos-petiscos',
     title:
@@ -37,7 +95,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Monteiro',
     bairro: 'Centro',
     publishedAt: '2026-12-18T22:07:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 22:07',
     readTime: '2 min crocantes na cumbuca',
     author: 'Padeiro Infiltrado',
     authorRole: 'Setorista de Balcão & Merenda',
@@ -45,7 +103,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Primeiro lote experimental dos novos petiscos propostos pela candidatura de Geovane para o cardápio da Chapa Quente.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 27940,
     content: [
@@ -144,7 +202,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro do encontro reservado mostra Guilherme sentado de frente para Geovane Júnior durante a conversa que gerou o novo capítulo da disputa.',
-    featured: 'secondary',
     breaking: true,
     views: 25640,
     content: [
