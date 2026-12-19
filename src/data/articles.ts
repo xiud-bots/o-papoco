@@ -27,6 +27,62 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '35',
+    slug: 'adriano-propoe-substituir-busto-da-praca-pelo-proprio-e-dispara-audio-polemico',
+    title:
+      'PROPOSTA POLÊMICA: Candidato Adriano propõe substituir busto da praça pelo próprio rosto e dispara áudio suspeito',
+    subtitle:
+      'Em gravação com voz aparentemente embriagada, postulante afirmou “eu não esqueço dela, e ela vai lembrar sempre de mim” e atacou o monumento atual: “Isso é uma praça e não um sutiã!”',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T16:30:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min + áudio vazado',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/adriano-proposta-busto-praca.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Projeção feita diretamente no print do Street View exibe o suposto novo busto de “Presidente Adriano O Poderoso”, com chapéu de palha e óculos, na praça do Centro.',
+    audio: {
+      title: 'Áudio atribuído a Adriano sobre o novo busto da praça',
+      oggSrc: '/audio/audio-adriano-busto-praca.ogg',
+      mp3Src: '/audio/audio-adriano-busto-praca.mp3',
+      transcript: 'Eu não esqueço dela, e ela vai lembrar sempre de mim.',
+    },
+    featured: 'hero',
+    breaking: true,
+    views: 44720,
+    content: [
+      'A reta final da campanha de Monteiro não conhece limites — nem para o patrimônio histórico imaginário da cidade. Na tarde deste sábado, o candidato Adriano O Poderoso apresentou uma de suas propostas mais polêmicas até agora: substituir o busto atual instalado na praça por uma escultura com o seu próprio rosto.',
+      'A prévia do projeto circulou nos grupos de WhatsApp em formato de captura de tela do Street View, exibindo um pedestal escuro com placa dourada já anunciando o título de “Presidente Adriano O Poderoso”, completo com chapéu de palha, óculos e sorriso de urna eletrônica.',
+      'Perguntado sobre a motivação da troca radical, Adriano teria enviado um áudio com a voz aparentemente embriagada, deixando o tom sentimental falar mais alto do que o plano de governo: “Eu não esqueço dela, e ela vai lembrar sempre de mim”, declarou a gravação que rapidamente viralizou na cidade.',
+      'A polêmica ficou ainda maior quando repórteres de calçada questionaram o candidato sobre a mulher homenageada pelo busto que ocupa atualmente o espaço público. Sem papas na língua, Adriano disparou: “Sei nem quem era” e completou com a frase que já virou meme oficial da véspera eleitoral: “Para que um busto de uma mulher aqui? Isso é uma praça e não um sutiã!”',
+      'Nos grupos da cidade, eleitores agora debatem se a declaração misteriosa sobre “ela” tem ligação com a famosa moça de cabelo rosa da garupa da moto ou com o trauma do atentado canino em frente à Chapa Quente. Até o fechamento desta edição sem nenhuma credibilidade, o pedestal original seguia firme — e sem responder provocações.',
+    ],
+    editorNote:
+      'A redação tentou confirmar se o orçamento do novo busto de chapéu de palha sairia da farmácia ou do troco do Sabor de Casa, mas o áudio só repetia o recado romântico.',
+    comments: [
+      {
+        id: 'c35-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: '“Isso é uma praça e não um sutiã!” kkkkkkkk podem encerrar a campanha e entregar o troféu de melhor frase do ano!',
+        likes: 341,
+      },
+      {
+        id: 'c35-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Busto já com a placa de PRESIDENTE e o print do Street View com 18% de bateria. Arte pura!',
+        likes: 228,
+      },
+    ],
+  },
+  {
     id: '34',
     slug: 'candidato-nao-identificado-encontrado-inconsciente-sob-forro-de-croche-suspeita-de-ataque',
     title:
@@ -37,7 +93,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-19T14:58:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 14:58',
     readTime: '2 min de plantão policial duvidoso',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +101,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro feito logo após o suposto ataque mostra o candidato não identificado estendido na cerâmica, coberto por um pano de crochê com florzinhas ao lado do celular e das chaves.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 41890,
     content: [
@@ -145,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante em movimento mostra Adriano deixando o local de campanha de moto, moletom azul e chinelo na noite desta sexta-feira.',
-    featured: 'secondary',
     breaking: true,
     views: 35420,
     content: [
