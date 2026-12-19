@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '36',
+    slug: 'ajuda-do-outro-mundo-adriano-visto-nas-imediacoes-de-centro-espirita-e-cabare',
+    title:
+      'Ajuda do outro mundo? Candidato Adriano é visto nas imediações de centro espírita e cabaré na véspera da eleição',
+    subtitle:
+      'Fontes se perguntam se o postulante buscava reforço espiritual em tentativa desesperada de vencer o pleito ou se o destino real era o cabaré vizinho; procurado, Adriano ainda não se pronunciou.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T17:01:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min entre o além e a boemia',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/adriano-poderoso.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Foto de arquivo de Adriano O Poderoso, que segue em silêncio após ser visto circulando na vizinhança de um centro espírita e de um cabaré neste sábado.',
+    featured: 'hero',
+    breaking: true,
+    views: 47380,
+    content: [
+      'Quando todo mundo achava que a véspera da eleição em Monteiro já tinha esgotado todas as possibilidades de manchete, o candidato Adriano O Poderoso tratou de abrir mais um capítulo misterioso. Neste fim de tarde de sábado, fontes de calçada garantiram ter visto o postulante rondando exatamente as imediações de um centro espírita localizado ao lado de um cabaré.',
+      'A coincidência geográfica imediatamente incendiou as teorias nos grupos de WhatsApp da cidade. Eleitores e analistas de esquina se dividem entre duas hipóteses igualmente plausíveis no enredo desta campanha: ou Adriano resolveu apelar para ajuda do outro mundo em uma tentativa desesperada de virar votos antes do domingo, ou seu destino verdadeiro era o estabelecimento boêmio vizinho ao centro.',
+      'Para os adeptos da tese espiritual, a visita faria sentido depois de uma semana turbulenta envolvendo atentado canino na Chapa Quente, disputa acalorada pelo violão “Patrick”, proposta de busto próprio na praça e o suspeito almoço coletivo no Sabor de Casa.',
+      'Já os veteranos da política de calçada lembram que não é a primeira vez que o nome de Adriano aparece próximo à vida noturna monteirense — especialmente após o episódio da fuga de moto em busca da misteriosa moça de cabelo rosa.',
+      'Procurado pela redação sem credibilidade de O Papoco para esclarecer se entrou para pedir orientação de espíritos eleitorais ou apenas checar o horário de funcionamento do vizinho, o candidato Adriano ainda não se pronunciou até o fechamento desta edição.',
+    ],
+    editorNote:
+      'A equipe de O Papoco tentou consultar tanto os vizinhos quanto uma mesa branca imaginária para apurar o roteiro exato do candidato, mas ninguém quis revelar de qual lado da calçada ele dobrou.',
+    comments: [
+      {
+        id: 'c36-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Se entrar no centro é pra pedir voto do além; se entrar no cabaré é pra reencontrar a moça do cabelo rosa! Em qualquer porta tem pauta kkkkk',
+        likes: 356,
+      },
+      {
+        id: 'c36-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Quem é que coloca um centro espírita colado num cabaré? Só em Monteiro mesmo pra dar essa dúvida eleitoral!',
+        likes: 241,
+      },
+    ],
+  },
+  {
     id: '35',
     slug: 'adriano-propoe-substituir-busto-da-praca-pelo-proprio-e-dispara-audio-polemico',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T16:30:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 16:30',
     readTime: '2 min + áudio vazado',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -51,7 +101,7 @@ export const ARTICLES: Article[] = [
       mp3Src: '/audio/audio-adriano-busto-praca.mp3',
       transcript: 'Eu não esqueço dela, e ela vai lembrar sempre de mim.',
     },
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 44720,
     content: [
@@ -151,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Fachada do restaurante Sabor de Casa, onde diversos eleitores foram flagrados almoçando neste sábado, véspera da votação em Monteiro.',
-    featured: 'secondary',
     breaking: true,
     views: 38150,
     content: [
