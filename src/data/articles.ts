@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '33',
+    slug: 'compra-de-votos-eleitores-almocando-no-restaurante-sabor-de-casa-vespera-eleicao',
+    title:
+      'Compra de votos? Diversos eleitores são vistos almoçando no restaurante Sabor de Casa na véspera da eleição',
+    subtitle:
+      'Redação apura suspeitas de que os almoços teriam sido patrocinados com verba de campanha dos candidatos em uma tentativa descarada de conquistar votos para o pleito de amanhã.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T13:34:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de apuração no prato',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/restaurante-sabor-de-casa.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Fachada do restaurante Sabor de Casa, onde diversos eleitores foram flagrados almoçando neste sábado, véspera da votação em Monteiro.',
+    featured: 'hero',
+    breaking: true,
+    views: 38150,
+    content: [
+      'A menos de 24 horas da abertura das urnas em Monteiro, o clima eleitoral deixou a praça pública e foi parar direto no bufê por quilo. Na tarde deste sábado, diversos eleitores foram flagrados almoçando em peso no restaurante Sabor de Casa, levantando a maior suspeita gastronômica da reta final da campanha.',
+      'Segundo denúncias que já circulam em alta velocidade nos grupos de WhatsApp da cidade, o movimento acima do normal teria cheiro de estratégia de última hora — e não apenas de tempero caseiro. A redação de O Papoco apura suspeitas de que as refeições teriam sido patrocinadas diretamente com verba de campanha dos candidatos.',
+      'Testemunhas de calçada relatam que grupos inteiros entravam pelas portas de vidro com sorriso de boca de urna, comentando o cardápio e as promessas da semana em uma tentativa supostamente descarada de garantir o voto antes do domingo decisivo.',
+      'Até agora, nenhum fiscal eleitoral apareceu para conferir se a comanda foi fechada no CPF do eleitor, no caixa de campanha ou no famoso fiado pós-apuração. Nos bastidores, eleitores já ironizam dizendo que quem não garantiu Coca-Cola e ovo de codorna na Chapa Quente pode ter corrido atrás do prejuízo na sobremesa.',
+      'Procuradas pelo departamento investigativo sem nenhuma credibilidade de O Papoco, as campanhas não confirmaram nem negaram o patrocínio do almoço — mas também ninguém devolveu o guardanapo para esclarecer a origem da conta.',
+    ],
+    editorNote:
+      'O Papoco informa que enviou um repórter infiltrado para averiguar o preço do prato feito no Sabor de Casa; ele ainda não voltou à redação porque pediu repetição antes de redigir a nota.',
+    comments: [
+      {
+        id: 'c33-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Se for compra de voto com comida caseira e sobremesa, já quero saber qual candidato tá assinando a comanda!',
+        likes: 289,
+      },
+      {
+        id: 'c33-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Na Chapa Quente falta Coca-Cola e ovo de codorna, aí o povo partiu pro Sabor de Casa na véspera da eleição kkkkk',
+        likes: 194,
+      },
+    ],
+  },
+  {
     id: '32',
     slug: 'adriano-flagrado-fugindo-do-local-de-campanha-boatos-apontam-moca-de-cabelo-rosa',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-18T23:01:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Ontem, às 23:01',
     readTime: '2 min de arrancada noturna',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante em movimento mostra Adriano deixando o local de campanha de moto, moletom azul e chinelo na noite desta sexta-feira.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 35420,
     content: [
@@ -87,7 +137,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-18T22:57:00-03:00',
-    displayDate: 'Hoje, às 22:57',
+    displayDate: 'Ontem, às 22:57',
     readTime: '2 min de confusão na praça',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -137,7 +187,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-18T22:38:00-03:00',
-    displayDate: 'Hoje, às 22:38',
+    displayDate: 'Ontem, às 22:38',
     readTime: '2 min de perseguição de quatro patas',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -153,7 +203,6 @@ export const ARTICLES: Article[] = [
         portrait: true,
       },
     ],
-    featured: 'secondary',
     breaking: true,
     views: 31280,
     content: [
