@@ -41,10 +41,10 @@ export const ARTICLES: Article[] = [
     readTime: '2 min entre o além e a boemia',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
-    image: '/images/adriano-poderoso.jpg',
+    image: '/images/adriano-centro-espirita.jpg',
     imagePortrait: true,
     imageCaption:
-      'Foto de arquivo de Adriano O Poderoso, que segue em silêncio após ser visto circulando na vizinhança de um centro espírita e de um cabaré neste sábado.',
+      'Flagrante mostra Adriano de moto, moletom azul, bermuda branca e chinelo passando em frente à Associação Espírita Seareiros do Bem neste sábado.',
     featured: 'hero',
     breaking: true,
     views: 47380,
