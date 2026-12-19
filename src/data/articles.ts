@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '34',
+    slug: 'candidato-nao-identificado-encontrado-inconsciente-sob-forro-de-croche-suspeita-de-ataque',
+    title:
+      'URGENTE: Candidato não identificado é encontrado inconsciente coberto por forro de crochê; emergência e IML já foram acionados',
+    subtitle:
+      'Cena registrada na cerâmica branca mobilizou curiosos nesta tarde de véspera eleitoral; redação aguarda identificação do corpo e apura suspeita de ataque orquestrado pela oposição.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T14:58:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de plantão policial duvidoso',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/candidato-inconsciente-croche.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Registro feito logo após o suposto ataque mostra o candidato não identificado estendido na cerâmica, coberto por um pano de crochê com florzinhas ao lado do celular e das chaves.',
+    featured: 'hero',
+    breaking: true,
+    views: 41890,
+    content: [
+      'A véspera da eleição em Monteiro acaba de ganhar seu capítulo mais dramático e misterioso. Na tarde deste sábado, um candidato ainda não identificado foi encontrado inconsciente, estendido de bruços sobre o piso de cerâmica branca, deixando a vizinhança e os grupos de WhatsApp em estado de choque imediato.',
+      'De acordo com as primeiras informações sem nenhuma confirmação oficial, os serviços de emergência e até o IML já foram acionados às pressas para o local. A redação de O Papoco acompanha o caso em tempo real e aguarda a identificação do corpo — dificultada pelo fato de o rosto estar cuidadosamente escondido sob um forro de crochê artesanal com florzinhas.',
+      'Mesmo sem laudo, sem boletim e sem ninguém disposto a levantar o pano de crochê para conferir, a principal linha de especulação das calçadas já aponta suspeita de ataque orquestrado pela oposição para desestabilizar o tabuleiro político horas antes da abertura das urnas.',
+      'Investigadores improvisados que observaram a cena destacam detalhes intrigantes: o candidato estava descalço, de camisa amarela e vermelha e calça azul, com o celular intacto ao lado do braço e segurando firmemente um cordão com chaves — prova, segundo especialistas de boteco, de que a queda teria acontecido de forma totalmente inesperada.',
+      'Enquanto o mistério não é esclarecido, eleitores já se dividem nos comentários entre pedir reforço policial, chamar uma benzedeira ou apenas conferir se a vítima não caiu no sono pesado depois de exagerar no almoço suspeito do restaurante Sabor de Casa.',
+    ],
+    editorNote:
+      'O Papoco esclarece que o suposto IML acionado ainda não chegou porque ficou preso tentando descobrir se o forro de crochê é evidência pericial ou peça de enxoval de vó.',
+    comments: [
+      {
+        id: 'c34-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Cobriram a vítima com o pano de crochê da mesa da sala kkkkkkk essa eleição de Monteiro superou Hollywood!',
+        likes: 312,
+      },
+      {
+        id: 'c34-2',
+        author: 'Dona Socorro',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Não largou a chave nem inconsciente! Certeza que foi a oposição ou um prato cheio no Sabor de Casa!',
+        likes: 205,
+      },
+    ],
+  },
+  {
     id: '33',
     slug: 'compra-de-votos-eleitores-almocando-no-restaurante-sabor-de-casa-vespera-eleicao',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T13:34:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 13:34',
     readTime: '2 min de apuração no prato',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Fachada do restaurante Sabor de Casa, onde diversos eleitores foram flagrados almoçando neste sábado, véspera da votação em Monteiro.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 38150,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante na praça registra o momento em que Adriano e Geovane entram em confronto e até o violão “Patrick” é segurado no meio da confusão.',
-    featured: 'secondary',
     breaking: true,
     views: 33190,
     content: [
