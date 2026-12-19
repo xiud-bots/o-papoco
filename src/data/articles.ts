@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '31',
+    slug: 'adriano-e-geovane-vao-as-vias-de-fato-e-violao-patrick-entra-na-confusao',
+    title:
+      'Candidatos Adriano e Geovane vão às vias de fato após discussão acalorada, e até o violão “Patrick” entra na confusão',
+    subtitle:
+      'Em noite tensa na praça, os dois rivais chegaram às piores consequências diante de testemunhas; instrumento que virou pivô de promessa antiga acabou envolvido no empurra-empurra.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-18T22:57:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de confusão na praça',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-geovane-vias-de-fato.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante na praça registra o momento em que Adriano e Geovane entram em confronto e até o violão “Patrick” é segurado no meio da confusão.',
+    featured: 'hero',
+    breaking: true,
+    views: 33190,
+    content: [
+      'O que todo eleitor de Monteiro já temia finalmente aconteceu nesta sexta-feira à noite. Depois de horas de trocas de áudios vazados, acusações cruzadas sobre a Chapa Quente e até suspeitas de atentado canino, os candidatos Adriano O Poderoso e Geovane Júnior acabaram indo às vias de fato em plena praça pública.',
+      'Segundo relatos de moradores que acompanhavam a conversa no banco vermelho próximo ao busto da praça, a discussão começou acalorada sobre santinhos, petiscos de cumbuca e os últimos boatos da cidade, até evoluir rapidamente para as piores consequências da disputa política.',
+      'No momento mais tenso da confusão, até o famoso violão “Patrick” — o mesmo instrumento já citado em capítulos anteriores da campanha e carregado na capa preta por Geovane — acabou entrando no meio do entrevero, sendo disputado braço a braço diante dos olhares atônitos da vizinhança.',
+      'Apesar do enrosco registrado em foto e da cara fechada no calor do momento, a turma do deixa-disso garantiu que ninguém perdeu os óculos na grama e que o violão Patrick sobreviveu intacto, ainda com todas as seis cordas afinadas.',
+      'Agora, os grupos de WhatsApp aguardam a reação do aliado Arthur Pressão — que já havia prometido envolver Patrick em rede nacional lá no primeiro capítulo da novela eleitoral.',
+    ],
+    editorNote:
+      'O violão Patrick informou através de sua capa acolchoada que não tem filiação partidária e só quer voltar a tocar moda de seresta em paz.',
+    comments: [
+      {
+        id: 'c31-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 2 min',
+        text: 'FINALMENTE REVELARAM QUEM ERA O PATRICK! É o violão na capa preta kkkkkkk',
+        likes: 245,
+      },
+      {
+        id: 'c31-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'há 1 min',
+        text: 'Todo mundo sorrindo no meio das vias de fato, essa eleição de Monteiro é patrimônio mundial!',
+        likes: 152,
+      },
+    ],
+  },
+  {
     id: '30',
     slug: 'atentado-canino-cachorro-tenta-derrubar-adriano-em-frente-a-lanchonete-chapa-quente',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-18T22:38:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 22:38',
     readTime: '2 min de perseguição de quatro patas',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -53,7 +103,7 @@ export const ARTICLES: Article[] = [
         portrait: true,
       },
     ],
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 31280,
     content: [
@@ -161,7 +211,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Primeiro lote experimental dos novos petiscos propostos pela candidatura de Geovane para o cardápio da Chapa Quente.',
-    featured: 'secondary',
     breaking: true,
     views: 27940,
     content: [
