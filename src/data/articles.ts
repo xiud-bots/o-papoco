@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '62',
+    slug: 'quem-botar-caga-fogo-ja-perde-geovane-dispara-resposta-dura-sobre-trapacas',
+    title:
+      '“Quem botar caga-fogo, já perde!”: Geovane dispara resposta dura sobre trapaças no dominó',
+    subtitle:
+      'De volta à mesa branca após avançar com o púlpito para cima da plateia, postulante fechou a questão com tolerância zero — mesmo deixando a própria caneta caída no chão.',
+    category: 'esportes-duvidosos',
+    categoryLabel: 'Esportes Duvidosos',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:09:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de tolerância zero',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/geovane-quem-botar-caga-fogo-ja-perde.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Sentado novamente diante da janela da Chapa Quente com as pernas cruzadas e a caneta caída no piso, Geovane decreta a regra rígida contra o caga-fogo.',
+    featured: 'hero',
+    breaking: true,
+    views: 157630,
+    content: [
+      'Passado o susto da corrida descalça com a mesa branca no alto, Geovane Júnior retomou o assento em frente à janela da Lanchonete Chapa Quente para decretar a regra definitiva contra trapaças no dominó monteirense. Sem qualquer abertura para negociação, o candidato disparou: “Quem botar caga-fogo, já perde!”',
+      'A declaração dura funciona como resposta direta à proposta conciliatória de Adriano O Poderoso, que minutos antes havia defendido a liberação democrática de até 3 caga-fogo por dupla em cada partida.',
+      'No flagrante registrado logo após a sentença, Geovane exibe tranquilidade de juiz supremo: braços apoiados sobre o tampo plástico, pernas cruzadas e olhar distante para a lateral — enquanto a caneta usada para anotar o debate jaz esquecida no chão entre os pés da mesa.',
+      'Nos grupos de WhatsApp da cidade, a polarização desportiva ficou ainda mais nítida: defensores da tolerância zero apoiam o “perdeu na hora” de Geovane, enquanto os adeptos da flexibilidade defendem que uma partida sem pelo menos três caga-fogo perde metade da graça.',
+      'Até o fechamento desta edição, não houve acordo sobre a regulamentação oficial — mas uma coisa é certa: quem tentar jogar na malandragem sob a gestão de Geovane corre risco duplo de derrota imediata e remoção do grupo.',
+    ],
+    editorNote:
+      'O Papoco tentou perguntar se a regra do “quem botar caga-fogo, já perde” vale também para quem deixar a caneta cair no meio do debate, mas preferiu não arriscar mais um “Ban!”.',
+    comments: [
+      {
+        id: 'c62-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'De um lado 3 caga-fogo por dupla, do outro “botou, perdeu!” kkkkkk o eleitor de Monteiro finalmente tem pauta séria pra votar!',
+        likes: 1476,
+      },
+      {
+        id: 'c62-2',
+        author: 'Zeca da Banca',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'A caneta caída ali no chão entre os pés da mesa é o único vestígio do ataque anterior kkkkkk serenidade pura!',
+        likes: 1192,
+      },
+    ],
+  },
+  {
     id: '61',
     slug: 'ele-quer-caga-fogo-porque-nao-e-justo-disse-geovane-antes-de-ameacar-a-plateia',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:08:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:08',
     readTime: '1 min de corrida descalça',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Em flagrante borrado pela correria, Geovane Júnior avança descalço segurando a mesa plástica no alto enquanto Adriano assiste calmo da cadeira vizinha.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 152410,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Presença misteriosa surge na lateral do cenário da Lanchonete Chapa Quente enquanto Geovane e Adriano parecem visivelmente desconcertados nas mesas brancas.',
-    featured: 'secondary',
     breaking: true,
     views: 141280,
     content: [
