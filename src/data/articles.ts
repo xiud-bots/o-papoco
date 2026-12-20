@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '42',
+    slug: 'mediador-do-debate-discute-com-plateia-e-candidatos-inventando-regras-na-hora',
+    title:
+      'CAOS NO DEBATE: Mediador discute com a plateia e os candidatos inventando regras em cima da hora; rivais pedem direito de resposta',
+    subtitle:
+      'De boné preto, chinelo e com três celulares à disposição na mesa branca da Chapa Quente, condutor perdeu o controle do cronômetro e virou o principal alvo da noite.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:29:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de tumulto ao vivo',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/mediador-debate-chapa-quente.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Mediador do debate na Chapa Quente confere as supostas regras no celular enquanto outros dois aparelhos descansam sobre a mesa plástica.',
+    featured: 'hero',
+    breaking: true,
+    views: 72480,
+    content: [
+      'Mal começou o aguardado debate entre Adriano O Poderoso e Geovane Júnior em frente à Lanchonete Chapa Quente e o confronto já ganhou um terceiro protagonista inesperado: o próprio mediador. Em poucos minutos, o condutor entrou em bate-boca tanto com a plateia quanto com os dois candidatos ao começar a inventar regras em cima da hora.',
+      'No flagrante registrado ao lado das cadeiras da calçada, o mediador aparece de boné preto, camisa escura, bermuda branca e chinelo, digitando compulsivamente em um celular enquanto outros dois aparelhos permanecem apoiados sobre a mesa plástica branca — segundo testemunhas, servindo simultaneamente de cronômetro, bloco de pautas e tribunal de recursos.',
+      'De acordo com quem acompanhava ao vivo, o clima esquentou quando surgiram novas cláusulas sem aviso prévio sobre tempo de réplica, tréplica da tréplica e até critério de desempate por quem lembrasse primeiro do violão “Patrick”.',
+      'Inconformados com as mudanças improvisadas no regulamento, Adriano e Geovane se uniram ao menos em um ponto durante a noite: ambos levantaram a mão e exigiram imediatamente direito de resposta contra o próprio mediador.',
+      'A plateia, por sua vez, aproveitou o caos para cobrar respostas pendentes da campanha — desde o destino do caixa vazio da farmácia até o retorno da Coca-Cola gelada com ovo de codorna no balcão — transformando o debate na sessão mais desorganizada e assistida da história fictícia de Monteiro.',
+    ],
+    editorNote:
+      'A redação tentou solicitar uma cópia oficial do regulamento do debate, mas o mediador informou que ainda estava terminando de escrever as regras no bloco de notas do celular.',
+    comments: [
+      {
+        id: 'c42-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Três celulares em cima da mesa e o homem inventando regra igual jogo de truco! Melhor transmissão da história de Monteiro!',
+        likes: 519,
+      },
+      {
+        id: 'c42-2',
+        author: 'Beto do Espetinho',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Fez o milagre de unir Adriano e Geovane: os dois pedindo direito de resposta contra o mediador ao mesmo tempo kkkkk',
+        likes: 376,
+      },
+    ],
+  },
+  {
     id: '41',
     slug: 'urgente-inicia-agora-debate-entre-os-candidatos-adriano-e-geovane-na-chapa-quente',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:25:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:25',
     readTime: '2 min de confronto direto',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior e Adriano O Poderoso posicionados em suas mesas plásticas de campanha em frente à fachada da Lanchonete Chapa Quente no início do debate desta noite.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 68920,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno registra o candidato Adriano apresentando propostas cara a cara para um suposto novo eleitor saxofonista na calçada decorada.',
-    featured: 'secondary',
     breaking: true,
     views: 57910,
     content: [
