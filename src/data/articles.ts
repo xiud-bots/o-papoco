@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '66',
+    slug: 'eleitora-dispara-ele-esta-oprimindo-as-mulheres-sarah-quase-vai-as-vias-de-fato-com-geovane',
+    title:
+      'Eleitora dispara: “Ele está oprimindo as mulheres! Candidato machista!” — Sarah quase vai às vias de fato com Geovane',
+    subtitle:
+      'Em meio ao pós-debate acalorado na Chapa Quente, discussão cara a cara virou tensão pura diante da moderadora geral de braços cruzados.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:19:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de barraco pós-debate',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/sarah-geovane-quase-vias-de-fato.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Sarah ergue o dedo durante o bate-boca com Geovane Júnior em frente à Chapa Quente enquanto a moderadora geral acompanha tudo de braços cruzados ao fundo.',
+    featured: 'hero',
+    breaking: true,
+    views: 181340,
+    content: [
+      'Quem achou que o pós-debate em frente à Lanchonete Chapa Quente serviria apenas para recolher as cadeiras e guardar o violão “Patrick” se enganou redondamente. Minutos após a ameaça de cadeirada contra o opositor, Geovane Júnior se viu envolvido em um novo tumulto — desta vez cara a cara com a eleitora Sarah.',
+      'A mesma voz que já havia ironizado a postura do candidato debaixo da mesa (“Isso lá é pose de gente?”) agora subiu o tom em frente à fachada da lanchonete: “Ele está oprimindo as mulheres! Candidato machista!”, disparou Sarah de dedo erguido e sacola na mão.',
+      'No flagrante registrado pela lente sem credibilidade de O Papoco, os dois aparecem trocando acusações e gestos acalorados bem diante das mesas plásticas vazias, quase chegando às vias de fato antes mesmo de o domingo clarear.',
+      'Geovane — já com o celular e o molho de chaves presos na mão — tentou argumentar gesticulando no meio da calçada, enquanto, logo atrás à esquerda, a moderadora geral observava a cena inteira de braços cruzados, pronta para repetir a bronca histórica caso o confronto saísse do controle.',
+      'Com isso, a noite mais movimentada da campanha de Monteiro fecha mais um capítulo sem nenhum sinal de paz: de disputas por dominó e caga-fogo até cadeirada e barraco na calçada, o eleitorado acorda neste domingo com pauta sobrando para comentar antes de votar.',
+    ],
+    editorNote:
+      'O Papoco tentou ouvir os envolvidos após a discussão, mas preferiu manter distância segura enquanto a moderadora geral ainda vigiava o perímetro de braços cruzados.',
+    comments: [
+      {
+        id: 'c66-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'A moderadora geral lá atrás de braços cruzados só esperando o sinal pra dar outra bronca kkkkkk cinema absoluto!',
+        likes: 1924,
+      },
+      {
+        id: 'c66-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Sarah não perdoou uma desde a pose da perna esticada! Primeiro “isso lá é pose de gente?”, agora colocou Geovane na parede!',
+        likes: 1562,
+      },
+    ],
+  },
+  {
     id: '65',
     slug: 'candidato-geovane-abandona-debate-e-ameaca-cadeirada-no-opositor',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:17:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:17',
     readTime: '1 min de cadeirada histórica',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Com o violão “Patrick” nas costas e a cadeira plástica erguida no ombro, Geovane Júnior avança na direção de Adriano O Poderoso, que arma a guarda sentado à mesa.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 174920,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso cai na gargalhada balançando o chapéu de palha à mesa da Chapa Quente diante da pergunta sobre namorada contra o dominó.',
-    featured: 'secondary',
     breaking: true,
     views: 162940,
     content: [
