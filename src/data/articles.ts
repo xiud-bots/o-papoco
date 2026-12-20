@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '46',
+    slug: 'seu-leso-candidato-adriano-aponta-dedo-e-dispara-contra-geovane-no-debate',
+    title:
+      '“Seu leso!”: Candidato Adriano aponta o dedo e dispara contra Geovane no debate: “Quando ele vai deixar de ser leso?”',
+    subtitle:
+      'Após aguentar ameaça de mesada e respostas monossilábicas em silêncio, postulante perdeu a diplomacia na Chapa Quente e partiu para o dedo em riste.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:41:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de dedo em riste',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-aponta-dedo-seu-leso-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano estica o braço e aponta diretamente para Geovane sobre as mesas plásticas da Lanchonete Chapa Quente durante novo pico de tensão do debate.',
+    featured: 'hero',
+    breaking: true,
+    views: 89320,
+    content: [
+      'Se alguém achou que Adriano O Poderoso passaria ileso pela noite mais caótica da Lanchonete Chapa Quente, enganou-se redondamente. Após manter a pose técnica durante a ameaça de “mesada” no débito e ouvir em silêncio a chuva de “Ban!” e “Se lasque!” do adversário, o candidato resolveu contra-atacar no estilo clássico da calçada.',
+      'No momento eternizado pela câmera sem credibilidade de O Papoco, Adriano esticou o braço inteiro na direção da mesa vizinha, apontou o dedo reto para Geovane Júnior e disparou sem rodeios: “Seu leso!” — completando com a pergunta retórica que já viralizou nos grupos da cidade: “Quando ele vai deixar de ser leso?”',
+      'Do outro lado do palco improvisado, Geovane encarou a ofensiva com sorriso irônico, recostado na cadeira e com o pé parcialmente fora do chinelo, dando toda pinta de que estava prestes a soltar mais um direito de resposta monossilábico.',
+      'Sob o letreiro desbotado da Chapa Quente, a cena imediatamente entrou para a galeria de momentos históricos do debate — lado a lado com o vento da oposição tentando derrubar o chapéu de palha e o mediador de três celulares inventando regras no bloco de notas.',
+      'Até o fechamento desta edição, o pedido de resposta oficial por causa do “seu leso” continuava sob análise improvisada, enquanto os eleitores de Monteiro já tratam a frase como o novo bordão oficial da madrugada eleitoral.',
+    ],
+    editorNote:
+      'O Papoco consultou o regulamento imaginário do debate para saber se chamar o adversário de “leso” gera direito de resposta de 30 segundos ou apenas mais um “Removo do grupo!”.',
+    comments: [
+      {
+        id: 'c46-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'A envergadura do braço de Adriano apontando o dedo quase atravessou a distância entre as duas mesas kkkkkk “Quando ele vai deixar de ser leso?”',
+        likes: 691,
+      },
+      {
+        id: 'c46-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Geovane rindo com o pé fora da sandália enquanto leva um “seu leso” ao vivo! Patrimônio imaterial de Monteiro!',
+        likes: 504,
+      },
+    ],
+  },
+  {
     id: '45',
     slug: 'candidato-monossilabico-geovane-resume-respostas-a-ban-removo-do-grupo-e-se-lasque',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:39:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:39',
     readTime: '1 min (ou menos, igual às respostas)',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior com a mão na testa e caneta em punho na mesa branca da Chapa Quente durante o momento de respostas curtas e diretas.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 84910,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane gesticula em tom animado na mesa branca enquanto Adriano anota detalhes técnicos — e protege o chapéu de palha do chamado “vento da oposição”.',
-    featured: 'secondary',
     breaking: true,
     views: 76340,
     content: [
