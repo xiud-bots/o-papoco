@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '51',
+    slug: 'plateia-ironiza-posicionamento-de-geovane-no-debate-isso-la-e-pose-de-gente-disse-sarah',
+    title:
+      'Plateia ironiza posicionamento de Geovane no debate: “Isso lá é pose de gente?”, disparou Sarah nos bastidores',
+    subtitle:
+      'Curvado sobre a mesa branca e com uma perna esticada quase invadindo o púlpito vizinho, candidato roubou a atenção na Chapa Quente e virou meme instantâneo.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:52:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de postura duvidosa',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/geovane-pose-debate-sarah.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Geovane Júnior anota em ritmo concentrado sobre a mesa plástica com a perna esquerda completamente esticada rumo ao lado de Adriano.',
+    featured: 'hero',
+    breaking: true,
+    views: 107290,
+    content: [
+      'A estética política do debate em frente à Lanchonete Chapa Quente ganhou um capítulo à parte nos minutos finais desta noite de sábado. Antes mesmo da próxima rodada de perguntas, a plateia passou a ironizar o posicionamento — literalmente físico — de Geovane Júnior sentado ao púlpito branco.',
+      'No flagrante registrado diante da janela da lanchonete, o candidato aparece curvado em concentração máxima com a caneta no papel, enquanto a perna esquerda se estica em ângulo quase acrobático na direção da mesa vizinha e o pé direito se equilibra logo abaixo da cadeira.',
+      'A reação mais direta veio dos bastidores: observando a cena sem acreditar no enquadramento, Sarah não segurou o comentário que imediatamente ecoou pelas calçadas de Monteiro: “Isso lá é pose de gente?”',
+      'Nos grupos de WhatsApp, eleitores já batizaram a postura de “alongamento de campanha” e levantaram duas teorias principais: ou Geovane estava marcando território para evitar o avanço de Adriano O Poderoso, ou apenas relaxando depois da bronca da direção geral e da gafe do dominó na terça-feira.',
+      'Procurado pelo departamento sem credibilidade de O Papoco para comentar a crítica ergonômica de Sarah, o candidato ainda não se explicou — e os espectadores aguardam se a próxima postura virá acompanhada de mais um “Ban!” ou de um curso rápido de coluna.',
+    ],
+    editorNote:
+      'O Papoco tentou reproduzir a pose do candidato em uma cadeira de redação para testar o equilíbrio; o repórter pediu afastamento imediato por câimbra preventiva.',
+    comments: [
+      {
+        id: 'c51-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Sarah falou por toda Monteiro: “Isso lá é pose de gente?” kkkkkk o homem fez espacate sentado debaixo da mesa!',
+        likes: 889,
+      },
+      {
+        id: 'c51-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'A perna quase alcançando a mesa de Adriano pra dar rasteira ou pedir cola nas anotações kkkkkk',
+        likes: 694,
+      },
+    ],
+  },
+  {
     id: '50',
     slug: 'o-candidato-nao-sabe-o-dia-que-a-lanchonete-abre-adriano-ironiza-proposta-de-domino',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:49:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:49',
     readTime: '1 min de checagem de expediente',
     author: 'Padeiro Infiltrado',
     authorRole: 'Setorista de Balcão & Merenda',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Foto de arquivo de Geovane Júnior e Adriano O Poderoso em frente à Lanchonete Chapa Quente, cujo calendário de funcionamento virou tema central do debate.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 103420,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior lê mensagens antigas do grupo no celular enquanto gesticula enfaticamente diante da janela da Lanchonete Chapa Quente.',
-    featured: 'secondary',
     breaking: true,
     views: 96410,
     content: [
