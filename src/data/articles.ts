@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '61',
+    slug: 'ele-quer-caga-fogo-porque-nao-e-justo-disse-geovane-antes-de-ameacar-a-plateia',
+    title:
+      '“Ele quer caga-fogo porque não é justo!”: Geovane perde a paciência, ergue a mesa descalço e ameaça a plateia na Chapa Quente',
+    subtitle:
+      'Inconformado com a proposta de cota de trapaças no dominó, candidato deixou até a sandália pelo chão enquanto Adriano acompanhou tudo com as mãos cruzadas.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:08:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de corrida descalça',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-caga-fogo-ameaca-plateia-mesa.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Em flagrante borrado pela correria, Geovane Júnior avança descalço segurando a mesa plástica no alto enquanto Adriano assiste calmo da cadeira vizinha.',
+    featured: 'hero',
+    breaking: true,
+    views: 152410,
+    content: [
+      'A polêmica do caga-fogo no dominó durou menos de um minuto em estado de paz na Lanchonete Chapa Quente. Assim que Adriano O Poderoso defendeu a cota oficial de 3 caga-fogo por dupla, Geovane Júnior explodiu de indignação, disparou contra a regra e partiu para cima da plateia carregando novamente o próprio púlpito.',
+      '“Ele quer caga-fogo porque não é justo!”, esbravejou Geovane antes de levantar a mesa plástica branca por trás do ombro e avançar descalço na direção dos curiosos — deixando uma das sandálias virada para trás bem no meio da calçada.',
+      'O registro em movimento capturou o ápice do contraste da madrugada: de um lado, Geovane em modo ataque total sob o letreiro “Lanchonete Chapa Quente”; do outro, Adriano sentado tranquilamente de chapéu de palha e mãos entrelaçadas, observando como quem apenas assiste a mais uma cena comum da campanha.',
+      'Quem ainda ocupava as cadeiras da calçada depois da debandada anterior tratou de redobrar a distância, temendo que a segunda ameaça de “mesada” da noite finalmente exigisse intervenção direta da direção geral — e desta vez sem opção de passar no débito.',
+      'Até o fechamento desta edição sem nenhuma credibilidade, a sandália seguia abandonada na área técnica de Geovane, enquanto o regulamento oficial do caga-fogo continua sem assinatura e sob forte risco de virar mais um “Ban!” nos grupos da cidade.',
+    ],
+    editorNote:
+      'O Papoco tentou devolver a sandália que ficou caída no palco improvisado, mas o repórter recuou preventivamente ao ver a mesa branca ainda suspensa no ar.',
+    comments: [
+      {
+        id: 'c61-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Perdeu a sandália, pegou a mesa de plástico no ar e partiu pra cima da plateia! E Adriano nem mexeu o chapéu kkkkkk',
+        likes: 1412,
+      },
+      {
+        id: 'c61-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'A foto borrada na correria com a sandália virada no chão é patrimônio mundial do jornalismo de calçada!',
+        likes: 1139,
+      },
+    ],
+  },
+  {
     id: '60',
     slug: 'e-os-caga-fogo-candidatos-tremem-com-pergunta-sobre-trapacas-no-jogo',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Esportes Duvidosos',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:07:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:07',
     readTime: '1 min de regulamento duvidoso',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior e Adriano O Poderoso se encaram com as mãos entrelaçadas sobre as mesas plásticas da Chapa Quente durante o tenso debate sobre os caga-fogo.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 146890,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso segura o chapéu de palha enquanto apresenta sua proposta em frente à Lanchonete Chapa Quente já na madrugada de domingo.',
-    featured: 'secondary',
     breaking: true,
     views: 135820,
     content: [
