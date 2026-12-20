@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '70',
+    slug: 'plantao-boca-de-urna-mudancas-de-ultima-hora-nas-regras-de-votacao-e-candidatura',
+    title:
+      'PLANTÃO BOCA DE URNA: Mudanças de última hora alteram regras da eleição presidencial do grupo “Dominó chapa quente”',
+    subtitle:
+      'Arthur Pressão é removido por faltar ao debate, voto branco e nulo são proibidos e eleitores externos estão liberados até às 20h; urna abre hoje às 8h.',
+    category: 'monteiro',
+    categoryLabel: 'Monteiro',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T03:15:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de plantão eleitoral',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/plantao-boca-de-urna-regras-eleicao.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Painel oficial da eleição “Presidência Dominó chapa quente” confirma apenas Adriano O Poderoso (31) e Geovanni Jr (66) na disputa deste domingo, das 08:00 às 20:00.',
+    featured: 'hero',
+    breaking: true,
+    views: 214590,
+    content: [
+      'A edição histórica de número 70 de O Papoco abre o domingo de votação com um verdadeiro terremoto nos bastidores: mudanças de última hora nas regras de candidatura e votação acabam de causar polêmica na eleição presidencial do grupo de WhatsApp “Dominó chapa quente”.',
+      'A primeira baixa confirmada na cédula é a saída oficial de Arthur Pressão. Segundo a comissão eleitoral, a candidatura foi removida após o postulante não comparecer ao grande debate realizado na calçada da Lanchonete Chapa Quente.',
+      'Com isso, a disputa final ficou oficialmente reduzida ao duelo direto já mostrado no painel: Nº 31, Adriano O Poderoso, pelo MPM (Mudança Para Melhor), com o lema “O povo quer mudança e nós vamos dar!”; e Nº 66, Geovanni Jr, pelo ODL (Ordem Disciplina e Lanche), defendendo que “quem joga junto, come junto — e ninguém mexe na pedra alheia”.',
+      'Outra decisão polêmica mexeu diretamente com a urna: os votos nulo e branco foram proibidos. Em nota dura, a comissão eleitoral justificou a medida afirmando sem rodeios: “Aqui não, a omissão está proibida!”',
+      'Em contrapartida, a pauta mais debatida da madrugada finalmente ganhou desfecho: os eleitores externos foram liberados e podem ser cadastrados para votar até o horário final da votação. As urnas abrem hoje, dia 20/12/2026, às 8h da manhã, e seguem abertas até às 20h, quando os resultados da apuração serão finalmente revelados.',
+    ],
+    editorNote:
+      'O Papoco lembra que os resultados permanecem bloqueados até às 20:00 — tempo suficiente para cadastrar eleitores externos, conferir os PDFs de propostas e torcer para ninguém levar cadeirada antes da apuração.',
+    comments: [
+      {
+        id: 'c70-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: '“ODL — Ordem Disciplina e Lanche” vs “MPM — Mudança Para Melhor” e voto branco proibido! Melhor eleição da década kkkkk',
+        likes: 2384,
+      },
+      {
+        id: 'c70-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Eleitores externos liberados! Corre cadastrar o Papai Noel do saxofone antes das 20h kkkkkk',
+        likes: 1912,
+      },
+    ],
+  },
+  {
     id: '69',
     slug: 'promessa-ao-ze-pilintra-adriano-aparece-com-visual-novo-e-revive-boatos-de-pactos',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T03:02:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 03:02',
     readTime: '1 min de mistério da madrugada',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso segura o chapéu branco de faixa preta em frente à Chapa Quente, visual que reascendeu rumores nos grupos da cidade.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 198640,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sarah concede entrevista improvisada diante da janela da Lanchonete Chapa Quente após anunciar sua pré-candidatura para a próxima eleição.',
-    featured: 'secondary',
     breaking: true,
     views: 187450,
     content: [
