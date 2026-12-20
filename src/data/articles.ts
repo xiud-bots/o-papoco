@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '63',
+    slug: 'se-um-candidato-arrumar-namorada-que-proiba-o-domino-adriano-termina-e-geovane-leva-pra-jogar',
+    title:
+      'Namorada que proíbe o dominó? Adriano garante que termina o namoro na hora; Geovane diz que traz ela pra jogar',
+    subtitle:
+      'Pergunta hipotética mais decisiva da madrugada arrancou gargalhada histórica na Chapa Quente e fez até o chapéu de palha girar no ar.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:11:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de dilema amoroso',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/debate-namorada-proibe-domino.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano O Poderoso cai na gargalhada balançando o chapéu de palha à mesa da Chapa Quente diante da pergunta sobre namorada contra o dominó.',
+    featured: 'hero',
+    breaking: true,
+    views: 162940,
+    content: [
+      'A madrugada de domingo em frente à Lanchonete Chapa Quente finalmente apresentou a pergunta que separa os verdadeiros estadistas de calçada dos meros aventureiros: “E se um candidato arrumar uma namorada que proíba o dominó?”',
+      'Fiel à defesa intransigente das mesas novas, dos equipamentos revolucionários e da cota de três caga-fogo por dupla, Adriano O Poderoso não pensou duas vezes. Entre gargalhadas que fizeram o chapéu de palha girar em velocidade máxima diante do peito, cravou a sentença: se houver veto às pedras, termina o namoro!',
+      'Já Geovane Júnior — que minutos antes havia decretado tolerância zero contra caga-fogo e quase levado a mesa branca embora descalço — apostou na linha diplomática de relacionamento e garantiu que não encerraria nada: traz ela direto para jogar na mesa.',
+      'A resposta dupla imediatamente incendiou os grupos de WhatsApp de Monteiro. Solteiros, casados e jogadores de quarta-feira passaram a debater qual postura merece mais confiança nas urnas: a fidelidade absoluta ao dominó de Adriano ou a tática de conversão de Geovane.',
+      'Procurada pela redação sem credibilidade de O Papoco, a suposta namorada hipotética não se manifestou — mas fontes alertam que, se ela chegar pedindo dominó na terça-feira, a Chapa Quente estará fechada de qualquer jeito.',
+    ],
+    editorNote:
+      'O Papoco consultou especialistas em namoro de calçada e confirmou que ambos os planos só correm risco real se alguém soltar um caga-fogo logo na apresentação oficial para a sogra.',
+    comments: [
+      {
+        id: 'c63-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'A risada de Adriano girando o chapéu borrado na frente do peito é a melhor foto de toda a eleição kkkkkk',
+        likes: 1584,
+      },
+      {
+        id: 'c63-2',
+        author: 'Dona Socorro',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Geovane quer trazer pra jogar, mas se ela botar caga-fogo já perde e leva ban do namoro kkkkkk',
+        likes: 1276,
+      },
+    ],
+  },
+  {
     id: '62',
     slug: 'quem-botar-caga-fogo-ja-perde-geovane-dispara-resposta-dura-sobre-trapacas',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Esportes Duvidosos',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:09:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:09',
     readTime: '1 min de tolerância zero',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sentado novamente diante da janela da Chapa Quente com as pernas cruzadas e a caneta caída no piso, Geovane decreta a regra rígida contra o caga-fogo.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 157630,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior e Adriano O Poderoso se encaram com as mãos entrelaçadas sobre as mesas plásticas da Chapa Quente durante o tenso debate sobre os caga-fogo.',
-    featured: 'secondary',
     breaking: true,
     views: 146890,
     content: [
