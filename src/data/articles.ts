@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '49',
+    slug: 'repreendido-pela-direcao-geovane-recebe-bronca-apos-ameaca-de-agressao-com-o-cenario',
+    title:
+      'Repreendido pela direção! Candidato Geovane recebe bronca ao vivo após ameaçar agressão usando o cenário do debate',
+    subtitle:
+      'Moderadora geral precisou deixar os bastidores da Lanchonete Chapa Quente e intervir diretamente na mesa branca; postulante baixou a cabeça enquanto Adriano acompanhou tudo em silêncio.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:47:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de bronca oficial',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-repreendido-direcao-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Moderadora geral apoia a mão na mesa plástica e aplica bronca em Geovane Júnior, que ouve de cabeça baixa enquanto Adriano observa sob o chapéu de palha.',
+    featured: 'hero',
+    breaking: true,
+    views: 99870,
+    content: [
+      'A bagunça no debate da Lanchonete Chapa Quente finalmente atingiu o limite da paciência institucional — e quem resolveu o impasse não foi nenhum dos três celulares do mediador. Após a ameaça de “mesada” usando a mobília do cenário, a própria direção geral entrou em cena para enquadrar Geovane Júnior.',
+      'No flagrante registrado diante do letreiro da lanchonete, a moderadora geral surgiu de pano no ombro, mão firme apoiada na mesa branca e dedo apontado na direção da saída, aplicando uma bronca de respeito que interrompeu instantaneamente o ímpeto combativo do candidato.',
+      'Acostumado a distribuir “Ban!”, “Removo do grupo!” e “Passa no débito!” durante toda a noite, Geovane mudou de postura em fração de segundos: ficou de pé diante da mesa, ombros baixos e olhos cravados no tampo plástico, sem ousar pedir direito de resposta.',
+      'Ao lado direito do palco, Adriano O Poderoso — sempre protegido pelo chapéu de palha — acompanhou toda a intervenção disciplinar com expressão serena e caneta em mãos, aproveitando o raro silêncio do adversário para respirar aliviado.',
+      'Com a intervenção direta da chefia da Chapa Quente, a direção avisou que qualquer nova tentativa de agressão envolvendo mesas, cadeiras ou guardanapos poderá resultar na suspensão imediata do bloco — e, desta vez, sem chance de recurso no grupo do WhatsApp.',
+    ],
+    editorNote:
+      'A redação de O Papoco tentou entrevistar a moderadora geral logo após a bronca, mas preferiu não interromper quando ela ainda estava com a mão apoiada na mesa.',
+    comments: [
+      {
+        id: 'c49-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Cabou o “Ban!” na mesma hora kkkkk quando a direção entra em campo não tem candidato que sustente!',
+        likes: 814,
+      },
+      {
+        id: 'c49-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Olha a carinha de Geovane olhando pra mesa e Adriano assistindo de camarote de chapéu! Melhor debate da história!',
+        likes: 629,
+      },
+    ],
+  },
+  {
     id: '48',
     slug: 'geovane-ban-ban-ban-propostas-passam-sempre-por-banimento-e-leitura-de-mensagens-antigas',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:45:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:45',
     readTime: '1 min de banimento preventivo',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior lê mensagens antigas do grupo no celular enquanto gesticula enfaticamente diante da janela da Lanchonete Chapa Quente.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 96410,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano estica o braço e aponta diretamente para Geovane sobre as mesas plásticas da Lanchonete Chapa Quente durante novo pico de tensão do debate.',
-    featured: 'secondary',
     breaking: true,
     views: 89320,
     content: [
