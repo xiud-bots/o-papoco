@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '50',
+    slug: 'o-candidato-nao-sabe-o-dia-que-a-lanchonete-abre-adriano-ironiza-proposta-de-domino',
+    title:
+      '“O candidato não sabe o dia que a lanchonete abre!”: Adriano ironiza Geovane após proposta de dominó na terça-feira',
+    subtitle:
+      'Segundo especialistas da própria calçada, a Lanchonete Chapa Quente fecha justamente às terças; gafe de calendário virou munição imediata na reta final do debate.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:49:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de checagem de expediente',
+    author: 'Padeiro Infiltrado',
+    authorRole: 'Setorista de Balcão & Merenda',
+    image: '/images/debate-chapa-quente-adriano-geovane.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Foto de arquivo de Geovane Júnior e Adriano O Poderoso em frente à Lanchonete Chapa Quente, cujo calendário de funcionamento virou tema central do debate.',
+    featured: 'hero',
+    breaking: true,
+    views: 103420,
+    content: [
+      'A edição número 50 do plantão sem credibilidade de O Papoco registra mais uma rasteira de calendário na campanha de Monteiro. Durante o debate em frente à Lanchonete Chapa Quente, Geovane Júnior resolveu propor uma rodada oficial de dominó para a terça-feira — mas acabou virando alvo imediato da ironia de Adriano O Poderoso.',
+      'Sem perder a oportunidade de ouro diante da plateia, Adriano não perdoou a falha no horário de funcionamento e disparou: “O candidato não sabe o dia que a lanchonete abre!” — arrancando risadas até de quem ainda se recuperava da bronca da direção geral.',
+      'A redação consultou especialistas em mesa de plástico e fregueses mais antigos da praça, e o parecer técnico foi unânime: a Lanchonete Chapa Quente fecha exatamente às terças-feiras, o que deixaria os jogadores de dominó batendo pedra sozinhos na calçada escura.',
+      'Para os analistas de esquina, o deslize compromete diretamente a credibilidade gastronômica construída por Geovane com as promessas de novos petiscos na cumbuca vermelha e a contratação de garçom com bloquinho.',
+      'Enquanto isso, os grupos de WhatsApp já cobram que o vencedor da eleição de domingo publique como primeiro decreto um cartaz bem grande na porta com os dias certos de funcionamento, o estoque de Coca-Cola e o horário oficial do dominó.',
+    ],
+    editorNote:
+      'O Papoco tentou verificar se há alguma regra permitindo dominó de terça-feira na calçada com a porta fechada, mas os especialistas em petisco não recomendaram jogar sem ovo de codorna por perto.',
+    comments: [
+      {
+        id: 'c50-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Prometeu novo cardápio, garçom e dominó... logo no único dia que a Chapa Quente tá de porta fechada kkkkkk',
+        likes: 842,
+      },
+      {
+        id: 'c50-2',
+        author: 'Zeca da Banca',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Matéria 50 do portal e o nível da eleição só sobe! Agora quero ver o dominó na quarta com a porta aberta!',
+        likes: 651,
+      },
+    ],
+  },
+  {
     id: '49',
     slug: 'repreendido-pela-direcao-geovane-recebe-bronca-apos-ameaca-de-agressao-com-o-cenario',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:47:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:47',
     readTime: '1 min de bronca oficial',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Moderadora geral apoia a mão na mesa plástica e aplica bronca em Geovane Júnior, que ouve de cabeça baixa enquanto Adriano observa sob o chapéu de palha.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 99870,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sorrindo e com a mão estendida diante dos três celulares sobre a mesa plástica, mediador resume o impasse com Geovane Júnior na Lanchonete Chapa Quente.',
-    featured: 'secondary',
     breaking: true,
     views: 92840,
     content: [
