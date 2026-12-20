@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '43',
+    slug: 'debate-eleitores-externos-mensagens-apagadas-vento-da-oposicao-e-quase-briga-com-mediador',
+    title:
+      'Debate esquenta com pauta de eleitores externos e mensagens apagadas; vento tenta levar chapéu de Adriano e Geovane quase briga com mediador',
+    subtitle:
+      'Geovane rejeitou novos eleitores e condicionou interesse nas mensagens apagadas a tê-las visto; Adriano defendeu análise técnica — e a noite ainda teve atentado eólico contra o chapéu.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:35:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de réplica e ventania',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/debate-eleitores-externos-mensagens-apagadas.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Geovane gesticula em tom animado na mesa branca enquanto Adriano anota detalhes técnicos — e protege o chapéu de palha do chamado “vento da oposição”.',
+    featured: 'hero',
+    breaking: true,
+    views: 76340,
+    content: [
+      'O debate realizado em frente à Lanchonete Chapa Quente entrou em seu bloco mais quente — e ventoso — nesta noite de sábado. Em meio às regras improvisadas do mediador, os candidatos Adriano O Poderoso e Geovane Júnior bateram cabeça sobre duas das pautas mais espinhosas da reta final: a participação de eleitores externos e o mistério das mensagens apagadas.',
+      'Mantendo postura dura sobre o colégio eleitoral da cidade, Geovane Júnior votou contra a inclusão de novos eleitores no pleito. Questionado sobre o tema das mensagens apagadas nos grupos da campanha, o candidato foi sincero sem meias palavras: afirmou que as mensagens apagadas só interessam se ele ainda não tiver visto o conteúdo.',
+      'Do outro lado da calçada, Adriano O Poderoso adotou discurso institucional e se colocou a favor da democracia, defendendo a votação de eleitores externos — coerente com sua abordagem de corpo a corpo realizada mais cedo diante do Papai Noel saxofonista. Sobre as mensagens apagadas, garantiu que vai “analisar a questão tecnicamente”, enquanto anotava pontos no papel sobre a mesa plástica.',
+      'A tensão, porém, não ficou apenas no campo das ideias. Em dado momento do bloco, uma rajada suspeita — imediatamente batizada pela plateia de “vento da oposição” — quase arrancou o chapéu de palha da cabeça de Adriano, obrigando o candidato a redobrar a atenção sobre o acessório oficial do futuro busto da praça.',
+      'Logo em seguida, os ânimos voltaram a ferver do lado esquerdo: inconformado com as intervenções do condutor de três celulares, Geovane quase foi às vias de fato com o próprio mediador, exigindo calma da turma do deixa-disso para que o debate chegasse intacto ao próximo bloco.',
+    ],
+    editorNote:
+      'O Papoco tentou ouvir o vento que passou em frente à Chapa Quente para saber se possui filiação partidária, mas ele apenas derrubou um guardanapo e seguiu rumo à esquina.',
+    comments: [
+      {
+        id: 'c43-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: '“Vento da oposição” tentando derrubar o chapéu de Adriano kkkkkk primeiro o cachorro, agora a meteorologia!',
+        likes: 564,
+      },
+      {
+        id: 'c43-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Geovane resumiu o espírito do brasileiro: mensagem apagada só importa se a gente não leu antes kkkkk',
+        likes: 418,
+      },
+    ],
+  },
+  {
     id: '42',
     slug: 'mediador-do-debate-discute-com-plateia-e-candidatos-inventando-regras-na-hora',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:29:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:29',
     readTime: '2 min de tumulto ao vivo',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Mediador do debate na Chapa Quente confere as supostas regras no celular enquanto outros dois aparelhos descansam sobre a mesa plástica.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 72480,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno registra Adriano de bag de entregador nas costas e diversas sacolas de lanches nas mãos ao lado das motocicletas.',
-    featured: 'secondary',
     breaking: true,
     views: 61450,
     content: [
