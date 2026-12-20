@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '52',
+    slug: 'lista-lista-e-listas-propostas-do-candidato-adriano-se-resumem-a-combinar-democraticamente',
+    title:
+      'Lista, lista e listas! Propostas do candidato Adriano se resumem a criar listas e combinar tudo democraticamente',
+    subtitle:
+      'De dedo erguido sob o chapéu de palha na Chapa Quente, postulante apostou no contraste direto contra a febre de banimentos do rival e virou rei do consenso de calçada.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:53:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de lista democrática',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/adriano-lista-lista-listas-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano O Poderoso levanta o dedo indicador sob o letreiro da Chapa Quente enquanto enumera mais um item de suas listas democráticas.',
+    featured: 'hero',
+    breaking: true,
+    views: 110850,
+    content: [
+      'Enquanto Geovane Júnior virou manchete repetindo “Ban!”, “Removo do grupo!” e “Se lasque!”, o adversário Adriano O Poderoso apresentou a antítese exata no debate da Lanchonete Chapa Quente: um plano de governo resumido a criar lista, lista e mais listas para combinar tudo democraticamente.',
+      'No flagrante registrado diante do letreiro da lanchonete, Adriano aparece de chapéu de palha, pernas cruzadas e postura serena, erguendo o indicador no ar como quem anuncia o tópico número um de uma ata que nunca termina.',
+      'Segundo eleitores que acompanharam os blocos sem cronômetro, qualquer problema levantado pela plateia — desde os horários certos de funcionamento da Chapa Quente até o destino das mensagens apagadas e o retorno da Coca-Cola com ovo de codorna — recebia a mesma receita institucional: “vamos fazer uma lista e combinar democraticamente”.',
+      'A estratégia virou imediatamente piada pronta nos grupos de WhatsApp da cidade. Afinal, quem acompanhou a noite percebeu o contraste perfeito: de um lado, o candidato que resolve tudo na base do banimento; do outro, o postulante que prefere encher uma planilha democrática antes de decidir qualquer coisa.',
+      'Procurada pela redação sem credibilidade de O Papoco, a coordenação de Adriano informou que ainda está elaborando uma lista para votar democraticamente se vai responder à imprensa hoje ou só depois da eleição de domingo.',
+    ],
+    editorNote:
+      'O Papoco abriu uma lista interna para decidir se inclui mais adjetivos nesta nota, mas a votação terminou empatada entre “talvez” e “veremos amanhã”.',
+    comments: [
+      {
+        id: 'c52-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'De um lado o “Geovane Ban Ban Ban”, do outro o “Adriano Lista Lista e Listas”! Escolha difícil pro eleitor de Monteiro kkkkk',
+        likes: 924,
+      },
+      {
+        id: 'c52-2',
+        author: 'Dona Socorro',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'O dedo erguido de chapéu de palha parece presidente de reunião de condomínio anunciando a pauta número 47!',
+        likes: 712,
+      },
+    ],
+  },
+  {
     id: '51',
     slug: 'plateia-ironiza-posicionamento-de-geovane-no-debate-isso-la-e-pose-de-gente-disse-sarah',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:52:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:52',
     readTime: '1 min de postura duvidosa',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior anota em ritmo concentrado sobre a mesa plástica com a perna esquerda completamente esticada rumo ao lado de Adriano.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 107290,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Moderadora geral apoia a mão na mesa plástica e aplica bronca em Geovane Júnior, que ouve de cabeça baixa enquanto Adriano observa sob o chapéu de palha.',
-    featured: 'secondary',
     breaking: true,
     views: 99870,
     content: [
