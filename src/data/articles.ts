@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '44',
+    slug: 'agressao-candidato-ameaca-dar-mesada-na-oposicao-e-dispara-passa-no-debito',
+    title:
+      'AGRESSÃO! Candidato ameaça dar “mesada” na oposição e, questionado sobre o valor da mesa, dispara: “Passa no débito!”',
+    subtitle:
+      'Em plena transmissão na Chapa Quente, Geovane ergueu o púlpito plástico com uma só mão em direção a Adriano, que seguiu anotando em paz sob o chapéu de palha.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:37:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de cadeirada evitada',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-ameaca-mesada-adriano-debito.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante na Lanchonete Chapa Quente mostra Geovane levantando a mesa branca com uma mão enquanto Adriano observa tranquilamente do outro lado.',
+    featured: 'hero',
+    breaking: true,
+    views: 81540,
+    content: [
+      'A violência simbólica — e de plástico branco — voltou a dar as caras no debate eleitoral de Monteiro. Depois de quase ir às vias de fato com o mediador e discutir regras sobre mensagens apagadas, Geovane Júnior perdeu a paciência em frente à Lanchonete Chapa Quente e ameaçou aplicar uma literal “mesada” na oposição.',
+      'No momento capturado pela lente sem credibilidade de O Papoco, Geovane ergueu o próprio púlpito de plástico com apenas uma mão, encarando o rival Adriano O Poderoso sob o olhar atento até de quem acompanhava a confusão pela janela da lanchonete.',
+      'Questionado logo após o gesto sobre quanto custaria o prejuízo caso a mesa branca voasse na calçada, o candidato não perdeu a piada nem a pose e cravou a frase que já tomou conta da noite: “Passa no débito!”',
+      'Do outro lado do debate, Adriano O Poderoso demonstrou nervos de aço (ou confiança absoluta no peso leve da mobília): manteve a postura sentada, protegeu o chapéu de palha contra o vento da oposição e seguiu com a caneta na mão, supostamente registrando o incidente no relatório técnico.',
+      'Até o fechamento desta edição, a mesa plástica voltou intacta ao chão da calçada sem necessidade de maquininha, e o mediador de três celulares ainda não decidiu se a ameaça de mesada gera direito de resposta, cartão amarelo ou apenas acréscimo na conta da lanchonete.',
+    ],
+    editorNote:
+      'O Papoco consultou o departamento financeiro da redação para confirmar se uma mesa plástica de lanchonete é aceita em débito ou só no fiado após o resultado das urnas.',
+    comments: [
+      {
+        id: 'c44-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: '“Passa no débito!” kkkkkk levantou a mesa da Chapa Quente com uma mão só e a pessoa na janela atrás assistindo de camarote!',
+        likes: 612,
+      },
+      {
+        id: 'c44-2',
+        author: 'Zeca da Banca',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Adriano nem piscou! Depois do atentado canino e do vento da oposição, uma mesada de plástico não assusta mais não kkkkk',
+        likes: 438,
+      },
+    ],
+  },
+  {
     id: '43',
     slug: 'debate-eleitores-externos-mensagens-apagadas-vento-da-oposicao-e-quase-briga-com-mediador',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:35:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:35',
     readTime: '2 min de réplica e ventania',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane gesticula em tom animado na mesa branca enquanto Adriano anota detalhes técnicos — e protege o chapéu de palha do chamado “vento da oposição”.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 76340,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior e Adriano O Poderoso posicionados em suas mesas plásticas de campanha em frente à fachada da Lanchonete Chapa Quente no início do debate desta noite.',
-    featured: 'secondary',
     breaking: true,
     views: 68920,
     content: [
