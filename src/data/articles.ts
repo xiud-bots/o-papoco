@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '73',
+    slug: 'adriano-ja-tinha-iniciado-mudancas-na-praca-antes-do-empate-e-resultado-pega-candidato-de-surpresa',
+    title:
+      'SALTO ALTO?! Adriano já tinha iniciado mudanças na praça certo da vitória e resultado empatado pegou candidato de surpresa',
+    subtitle:
+      'Com chapéu branco de faixa preta já colocado no busto da praça como início do plano de governo, candidato do MPM não esperava o 6 a 6; redação não conseguiu contato com as campanhas.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T20:30:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de bastidores pós-urna',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/adriano-inicia-mudanca-busto-praca.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante noturno mostra o busto da praça já usando o chapéu branco de faixa preta — suposta primeira etapa das mudanças iniciadas antes mesmo da apuração final.',
+    featured: 'hero',
+    breaking: true,
+    views: 271430,
+    content: [
+      'A poeira do empate histórico em 6 a 6 na eleição presidencial do grupo “Dominó chapa quente” mal começou a baixar e um novo flagrante noturno já incendeia os bastidores de Monteiro. Segundo relatos e registros que circulam nos grupos da cidade, Adriano O Poderoso (Nº 31 — MPM) já havia iniciado a implantação de seus programas de governo antes mesmo do resultado oficial.',
+      'Confiante na vitória e tratando a apuração deste domingo como mera formalidade, o candidato já tinha preparado as primeiras mudanças na praça do Centro — ponto que virou símbolo da campanha desde a polêmica proposta de substituir o busto atual por uma escultura com o próprio rosto.',
+      'Na foto registrada à noite logo após o encerramento das urnas, o monumento já aparece “customizado” com o famoso chapéu branco de faixa preta, marca registrada de Adriano tanto no debate quanto nos rumores da madrugada. Para os observadores de calçada, o gesto funcionou como uma espécie de etapa provisória da reforma prometida.',
+      'O problema para os planos de transição imediata foi o placar oficial: com 6 votos para cada lado (50% a 50% entre MPM e ODL), o resultado final pegou o candidato totalmente de surpresa, deixando em suspenso tanto a continuação das intervenções na praça quanto o futuro do chapéu que agora vigia o pedestal no escuro.',
+      'A reportagem de O Papoco tentou entrar em contato com Adriano O Poderoso e com Geovanni Jr para confirmar qual avaliação as duas campanhas fazem do empate e dos próximos passos da disputa, mas até a publicação desta matéria não conseguiu retorno de nenhum dos candidatos.',
+    ],
+    editorNote:
+      'O Papoco segue de plantão na praça para informar se o chapéu permanecerá no busto até um possível segundo turno ou se será recolhido pela comissão eleitoral como patrimônio provisório do empate.',
+    comments: [
+      {
+        id: 'c73-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Botou o chapéu no busto antes da apuração acabar e deu 6 a 6! O salto alto mais histórico da Chapa Quente kkkkkk',
+        likes: 3128,
+      },
+      {
+        id: 'c73-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Cumpriu metade da promessa antes de ganhar! Se empatar de novo no segundo turno vai ter que botar uma mesa de dominó no pedestal kkkkk',
+        likes: 2645,
+      },
+    ],
+  },
+  {
     id: '72',
     slug: 'historico-eleicao-presidencial-da-chapa-quente-termina-empatada-tem-que-ter-segundo-turno',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Monteiro',
     bairro: 'Centro',
     publishedAt: '2026-12-20T20:21:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:21',
     readTime: '2 min de apuração histórica',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Painel oficial da apuração confirma o empate inédito: Adriano O Poderoso (MPM) com 6 votos (50%) e Geovanni Jr (ODL) com 6 votos (50%).',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 254890,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Painel oficial da eleição “Presidência Dominó chapa quente” confirma apenas Adriano O Poderoso (31) e Geovanni Jr (66) na disputa deste domingo, das 08:00 às 20:00.',
-    featured: 'secondary',
     breaking: true,
     views: 214590,
     content: [
