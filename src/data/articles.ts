@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '60',
+    slug: 'e-os-caga-fogo-candidatos-tremem-com-pergunta-sobre-trapacas-no-jogo',
+    title:
+      '“E os caga-fogo?”: Candidatos tremem com pergunta sobre trapaças no jogo, e Adriano promete cota de 3 por dupla',
+    subtitle:
+      'Edição #60 do portal registra o momento de maior sinceridade legislativa da madrugada na Chapa Quente, com rivais se encarando sobre as mesas brancas para regulamentar o dominó.',
+    category: 'esportes-duvidosos',
+    categoryLabel: 'Esportes Duvidosos',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:07:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de regulamento duvidoso',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/debate-caga-fogo-trapacas-domino.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Geovane Júnior e Adriano O Poderoso se encaram com as mãos entrelaçadas sobre as mesas plásticas da Chapa Quente durante o tenso debate sobre os caga-fogo.',
+    featured: 'hero',
+    breaking: true,
+    views: 146890,
+    content: [
+      'A edição histórica de número 60 de O Papoco chegou ao tema mais sensível da democracia de calçada em Monteiro. Quando tudo parecia caminhar para o encerramento da madrugada na Lanchonete Chapa Quente, uma pergunta direto da ferida fez os dois candidatos tremerem nas mesas plásticas: “E os caga-fogo?”',
+      'O questionamento sobre as famosas trapaças e jogadas suspeitas na mesa de dominó provocou silêncio imediato e encarada frontal. No flagrante registrado diante da janela da lanchonete, Geovane Júnior e Adriano O Poderoso dobraram os braços sobre o tampo branco e se olharam nos olhos como negociadores de um tratado de paz de alto risco.',
+      'Sentindo a pressão da plateia — e tentando desviar o foco das acusações anteriores sobre o dinheiro da farmácia —, Adriano surpreendeu com uma proposta de regulamentação pragmática: prometeu oficialmente o direito a 3 caga-fogo para cada dupla durante as partidas.',
+      'Nos grupos de WhatsApp da cidade, especialistas em batida de pedra já começaram a debater o impacto da medida: parte defende que legalizar três caga-fogo por dupla traz transparência para o jogo, enquanto puristas alertam que a regra pode transformar qualquer partida de quarta-feira em CPI do dominó.',
+      'Até o fechamento desta edição sem nenhuma credibilidade, Geovane ainda avaliava se aceita a cota sugerida ou se prefere aplicar “Ban!” direto no primeiro jogador que espiar a pedra do vizinho.',
+    ],
+    editorNote:
+      'O Papoco consultou a federação imaginária de dominó do Cariri, que informou não reconhecer o caga-fogo como fundamento oficial — mas admitiu que ninguém joga sem soltar pelo menos um.',
+    comments: [
+      {
+        id: 'c60-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'PROPOSTA DO SÉCULO: direito a 3 caga-fogo por dupla kkkkkkkk o homem finalmente falou a língua do povo!',
+        likes: 1342,
+      },
+      {
+        id: 'c60-2',
+        author: 'Zeca da Banca',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Matéria 60 e os dois se encarando sérios como se estivessem negociando tratado nuclear por causa de dominó kkkkk',
+        likes: 1087,
+      },
+    ],
+  },
+  {
     id: '59',
     slug: 'arma-secreta-trouxeram-alguem-pra-desestabilizar-o-psicologico-dos-candidatos',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:04:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:04',
     readTime: '1 min de guerra psicológica',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Presença misteriosa surge na lateral do cenário da Lanchonete Chapa Quente enquanto Geovane e Adriano parecem visivelmente desconcertados nas mesas brancas.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 141280,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso aponta para Geovane Júnior durante o desabafo mais explosivo da noite na Chapa Quente, enquanto o rival segue concentrado nas anotações.',
-    featured: 'secondary',
     breaking: true,
     views: 131540,
     content: [
