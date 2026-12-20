@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '54',
+    slug: 'bote-na-minha-conta-adriano-promete-renovar-dominos-mesas-e-equipamentos-revolucionarios',
+    title:
+      '“Bote na minha conta!”: Candidato Adriano se compromete a renovar dominós, mesas e equipamentos revolucionários',
+    subtitle:
+      'Esfregando as mãos diante do púlpito branco na Chapa Quente, postulante prometeu modernizar toda a estrutura de lazer da calçada — e deixou o mistério sobre o financiamento no ar.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:56:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de promessa milionária',
+    author: 'Padeiro Infiltrado',
+    authorRole: 'Setorista de Balcão & Merenda',
+    image: '/images/adriano-bote-na-minha-conta-dominos.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano O Poderoso esfrega as mãos à mesa plástica da Lanchonete Chapa Quente após prometer bancar a renovação dos dominós e do mobiliário.',
+    featured: 'hero',
+    breaking: true,
+    views: 118760,
+    content: [
+      'Mesmo depois de parte da plateia abandonar as cadeiras vermelhas e brancas reclamando do baixo nível, Adriano O Poderoso resolveu jogar sua cartada de encerramento em frente à Lanchonete Chapa Quente. Esfregando as mãos com confiança de empreiteiro, o candidato anunciou o compromisso: “Bote na minha conta!”',
+      'No pacote apresentado à boca pequena na reta final de sábado, Adriano prometeu renovar completamente os jogos de dominó, substituir as mesas plásticas de campanha e investir em “equipamentos revolucionários” para elevar o padrão do lazer noturno monteirense.',
+      'A promessa funcionou como alfinetada direta ao rival Geovane Júnior — tanto pela proposta furada de dominó na terça-feira fechada quanto pela ameaça de arremessar uma das mesas no débito minutos antes.',
+      'Nos grupos de WhatsApp da cidade, porém, a matemática de calçada já começou a apitar: eleitores lembraram que poucas horas atrás o próprio Adriano justificou a gaveta zerada da farmácia garantindo que não entrou dinheiro no caixa hoje.',
+      'Procurado pela redação sem credibilidade de O Papoco para informar em quantas parcelas pretende passar os dominós novos — ou se tudo vai entrar em uma nova lista democrática —, o candidato manteve o chapéu firme e não revelou se a conta aceita Pix, fiado ou promessa pós-urna.',
+    ],
+    editorNote:
+      'O Papoco tentou reservar uma mesa revolucionária nova para o próximo domingo, mas o garçom do bloquinho disse que o pedido só sai depois que o caixa da farmácia voltar a encher.',
+    comments: [
+      {
+        id: 'c54-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: '“Bote na minha conta!” vindo do homem do caixa vazio da farmácia kkkkkkkk confiança é tudo nessa vida!',
+        likes: 1012,
+      },
+      {
+        id: 'c54-2',
+        author: 'Beto do Espetinho',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Só quero ver o que é esse “equipamento revolucionário” pro dominó — pedra com LED e cola anti-roubo? kkkkk',
+        likes: 827,
+      },
+    ],
+  },
+  {
     id: '53',
     slug: 'cadeiras-vazias-eleitores-abandonam-o-debate-bando-de-leso-disparou-eleitora',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:55:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:55',
     readTime: '1 min de esvaziamento geral',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Cadeiras plásticas vermelha e brancas completamente vazias na calçada da Chapa Quente após a debandada da plateia no fim do debate.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 114930,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior anota em ritmo concentrado sobre a mesa plástica com a perna esquerda completamente esticada rumo ao lado de Adriano.',
-    featured: 'secondary',
     breaking: true,
     views: 107290,
     content: [
