@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '57',
+    slug: 'vagabundo-e-laranja-do-proprio-pai-adriano-rebate-acusacoes-e-joga-tudo-no-ventilador',
+    title:
+      '“Vagabundo e laranja do próprio pai!”: Adriano rebate acusações sobre a farmácia e joga tudo no ventilador na reta final',
+    subtitle:
+      'Em pé diante da Chapa Quente e de braço esticado na direção da mesa vizinha, candidato disparou o contra-ataque mais pesado da noite enquanto Geovane manteve a cabeça baixa no papel.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:59:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de ventilador ligado no máximo',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-rebate-laranja-do-proprio-pai.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano O Poderoso aponta para Geovane Júnior durante o desabafo mais explosivo da noite na Chapa Quente, enquanto o rival segue concentrado nas anotações.',
+    featured: 'hero',
+    breaking: true,
+    views: 131540,
+    content: [
+      'A tréplica de Adriano O Poderoso não esperou nem o relógio virar para domingo. Segundos depois de ser acusado de planejar comprar os novos dominós com dinheiro desviado da farmácia, o candidato perdeu a cerimônia, deixou o chapéu na cabeça e partiu para o contra-ataque jogando merda no ventilador em plena calçada da Lanchonete Chapa Quente.',
+      'De pé no meio do cenário improvisado e com o braço apontado diretamente para a mesa vizinha, Adriano devolveu sem nenhum filtro: “Vagabundo e laranja do próprio pai!”, disparou diante dos olhares atônitos de quem ainda acompanhava a reta final da transmissão.',
+      'No flagrante registrado exatamente durante a rajada verbal, o contraste não poderia ser maior: enquanto Adriano vociferava com expressão revoltada no centro da calçada, Geovane Júnior permaneceu sentado e de cabeça completamente baixa, escrevendo em silêncio como se estivesse redigindo uma nova nota de repúdio — ou mais uma lista de banimentos.',
+      'Nos grupos de WhatsApp de Monteiro, o bate-boca da meia-noite já foi coroado como o ponto máximo do baixo nível que fez a plateia abandonar as cadeiras vermelhas e brancas minutos antes.',
+      'Com o sábado se encerrando entre listas democráticas, ameaça de “mesada”, bronca da direção geral e acusações pesadas de lado a lado, o veredito final fica agora nas mãos dos eleitores neste domingo — isso se ainda sobrar algum fôlego depois da madrugada histórica da Chapa Quente.',
+    ],
+    editorNote:
+      'O Papoco informa que desligou o ventilador da redação por precaução sanitária e reforça que nenhuma das acusações trocadas no debate possui qualquer checagem ou credibilidade.',
+    comments: [
+      {
+        id: 'c57-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'O nível caiu tanto que furou o concreto da calçada da Chapa Quente kkkkkk “laranja do próprio pai!” fechou a noite com chave de ouro!',
+        likes: 1189,
+      },
+      {
+        id: 'c57-2',
+        author: 'Beto do Espetinho',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Geovane fingindo que tá concentrado no caderninho pra não responder kkkkkk domingo vai pegar fogo!',
+        likes: 947,
+      },
+    ],
+  },
+  {
     id: '56',
     slug: 'esse-domino-vai-ser-comprado-com-dinheiro-desviado-da-farmacia-geovane-acusa-adriano',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:58:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:58',
     readTime: '1 min de acusação cruzada',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'De chapéu de palha sobre o peito, Adriano aponta com o polegar na direção de Geovane Júnior, que segue anotando acusações sobre a mesa da Chapa Quente.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 126910,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso esfrega as mãos à mesa plástica da Lanchonete Chapa Quente após prometer bancar a renovação dos dominós e do mobiliário.',
-    featured: 'secondary',
     breaking: true,
     views: 118760,
     content: [
