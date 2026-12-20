@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '64',
+    slug: 'eleitores-deixam-debate-antes-de-finalizar-levam-cadeiras-era-melhor-ver-o-jogo-do-pele',
+    title:
+      'Eleitores deixam debate antes do fim, levam até as cadeiras e disparam: “Era melhor ver o jogo do Pelé!”',
+    subtitle:
+      'Com pilhas de cadeiras brancas e vermelhas da Coca-Cola nos braços, plateia esvaziou de vez a calçada da Chapa Quente na madrugada de domingo.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:13:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de encerramento antecipado',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/eleitores-levam-cadeiras-jogo-do-pele.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Eleitor recolhe e leva duas pilhas de cadeiras plásticas — brancas e vermelhas da Coca-Cola — deixando o debate antes mesmo do encerramento oficial.',
+    featured: 'hero',
+    breaking: true,
+    views: 168540,
+    content: [
+      'A paciência restante da audiência na Lanchonete Chapa Quente acabou de vez na madrugada deste domingo. Antes mesmo de o debate entre Adriano O Poderoso e Geovane Júnior chegar ao encerramento oficial, os eleitores não apenas levantaram da plateia — como recolheram e levaram as próprias cadeiras embora.',
+      'No flagrante registrado rumo ao estacionamento, o mesmo apoiador que minutos antes havia aberto os braços oferecendo contribuir para a vaquinha de Adriano aparece carregando duas pilhas inteiras de plástico: cadeiras brancas em uma mão e cadeiras vermelhas da Coca-Cola na outra.',
+      'Na saída apressada, o resumo da decepção veio em frase clássica de fim de noite: “Era melhor ver o jogo do Pelé!”, disparou a turma que encerrou a participação após enfrentar banimentos, listas infinitas, vento da oposição, corrida descalça com mesa no ar, disputa pelo caga-fogo e dilemas sobre namorada.',
+      'Com a remoção das cadeiras vermelhas da Coca-Cola — ironicamente a marca mais cobrada pelos clientes ao lado do ovo de codorna —, restaram no cenário apenas os dois púlpitos brancos e a dúvida se ainda haverá quórum para a declaração final.',
+      'Agora, a menos de uma jornada de votação, o eleitorado de Monteiro dorme exausto e aguardando o domingo para decidir nas urnas quem sobrevive à temporada mais caótica já inventada por O Papoco.',
+    ],
+    editorNote:
+      'A redação tentou pedir uma cadeira emprestada para assistir ao jogo do Pelé imaginário no intervalo, mas todas já tinham sido empilhadas e levadas para casa.',
+    comments: [
+      {
+        id: 'c64-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'O mesmo eleitor do “EU CONTRIBUO!” saiu levando até as cadeiras da Coca-Cola embora kkkkkk arco de personagem perfeito!',
+        likes: 1692,
+      },
+      {
+        id: 'c64-2',
+        author: 'Beto do Espetinho',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: '“Era melhor ver o jogo do Pelé!” fechou o debate com chave de ouro! Agora é só abrir a urna!',
+        likes: 1384,
+      },
+    ],
+  },
+  {
     id: '63',
     slug: 'se-um-candidato-arrumar-namorada-que-proiba-o-domino-adriano-termina-e-geovane-leva-pra-jogar',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:11:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:11',
     readTime: '1 min de dilema amoroso',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso cai na gargalhada balançando o chapéu de palha à mesa da Chapa Quente diante da pergunta sobre namorada contra o dominó.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 162940,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Em flagrante borrado pela correria, Geovane Júnior avança descalço segurando a mesa plástica no alto enquanto Adriano assiste calmo da cadeira vizinha.',
-    featured: 'secondary',
     breaking: true,
     views: 152410,
     content: [
