@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '40',
+    slug: 'compra-de-votos-adriano-visto-levando-varios-lanches-vesperas-da-eleicao',
+    title:
+      'Compra de votos: Candidato Adriano é visto levando vários lanches na calada da noite e suspeitas disparam às vésperas da eleição',
+    subtitle:
+      'Poucos minutos após abordar eleitor de barba branca, postulante foi flagrado com bag térmica nas costas e sacolas cheias rumo às motos; mistério do caixa vazio da farmácia ganha novo capítulo.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T22:50:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de delivery eleitoral',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/adriano-levando-lanches-compra-de-votos.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante noturno registra Adriano de bag de entregador nas costas e diversas sacolas de lanches nas mãos ao lado das motocicletas.',
+    featured: 'hero',
+    breaking: true,
+    views: 61450,
+    content: [
+      'A suspeita de compra de votos em Monteiro acaba de ganhar um reforço pesado — e embalado em sacola plástica. Nesta noite de sábado, a poucas horas da abertura das urnas, o candidato Adriano O Poderoso foi flagrado carregando vários lanches ao mesmo tempo em plena rua iluminada.',
+      'No registro feito logo após a abordagem corpo a corpo ao Papai Noel saxofonista — ainda com a mesma camiseta clara e calça jeans — Adriano aparece equipado com uma bag preta de entregador nas costas e múltiplas sacolas de comida penduradas nos braços, se aproximando apressado das motocicletas estacionadas na calçada.',
+      'Bastou a imagem circular nos grupos de WhatsApp para a desconfiança generalizada disparar. Eleitores de diversos bairros apontam que a operação de “delivery eleitoral” às vésperas da votação teria um objetivo claro: garantir votos na base do lanche quentinho antes do amanhecer de domingo.',
+      'Para os detetives de calçada mais atentos, a cena também reacende a maior dúvida financeira do dia: será que o dinheiro que não apareceu na gaveta vazia da farmácia foi convertido em hambúrguer, pastel e refrigerante para a madrugada de campanha — ou trata-se apenas de um contra-ataque ao novo garçom articulado por Geovane na Chapa Quente?',
+      'Procurado pela redação sem credibilidade de O Papoco, Adriano não respondeu se os lanches eram para consumo próprio, para a equipe de panfletagem ou para distribuir voto a voto junto com os almoços suspeitos do restaurante Sabor de Casa.',
+    ],
+    editorNote:
+      'O Papoco tentou acompanhar a rota das sacolas para conferir se tinha maionese caseira e Coca-Cola gelada junto, mas a moto saiu antes que o repórter conseguisse atravessar a rua.',
+    comments: [
+      {
+        id: 'c40-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'A bag térmica cheia e mais duas sacolas na mão! Primeiro o Sabor de Casa, agora o iVoto Express na madrugada kkkkk',
+        likes: 412,
+      },
+      {
+        id: 'c40-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'Achamos pra onde foi o faturamento do caixa vazio da farmácia! Tá tudo embalado ali nas sacolas!',
+        likes: 318,
+      },
+    ],
+  },
+  {
     id: '39',
     slug: 'adriano-visto-fazendo-campanha-tentando-converter-votos-de-novos-eleitores-papai-noel',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T22:40:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 22:40',
     readTime: '2 min de corpo a corpo natalino',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno registra o candidato Adriano apresentando propostas cara a cara para um suposto novo eleitor saxofonista na calçada decorada.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 57910,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro feito atrás do balcão mostra Adriano conferindo minuciosamente a gaveta vazia da farmácia ao lado do caderninho de anotações e do cofrinho azul.',
-    featured: 'secondary',
     breaking: true,
     views: 51240,
     content: [
