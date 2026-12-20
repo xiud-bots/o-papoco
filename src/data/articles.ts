@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '48',
+    slug: 'geovane-ban-ban-ban-propostas-passam-sempre-por-banimento-e-leitura-de-mensagens-antigas',
+    title:
+      'Geovane Ban Ban Ban! Propostas do candidato passam sempre por banimento do grupo entre leituras de mensagens antigas e bate-boca com a plateia',
+    subtitle:
+      'Com celular em punho e dedo balançando em velocidade máxima, postulante não soltou outro tema durante o debate na Chapa Quente e transformou o arquivo do WhatsApp em plataforma eleitoral.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:45:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de banimento preventivo',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-ban-ban-ban-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Geovane Júnior lê mensagens antigas do grupo no celular enquanto gesticula enfaticamente diante da janela da Lanchonete Chapa Quente.',
+    featured: 'hero',
+    breaking: true,
+    views: 96410,
+    content: [
+      'A cada minuto que avança na Lanchonete Chapa Quente, o programa de governo de Geovane Júnior fica mais fácil de memorizar — e mais assustador para qualquer participante de grupo de WhatsApp. Entre novas discussões com a plateia e a leitura dramática de mensagens antigas resgatadas do celular, não sai outra coisa da boca do candidato: é ban, ban, ban!',
+      'No flagrante registrado diante da janela da lanchonete, Geovane aparece concentrado na tela do aparelho, esbravejando sobre o histórico do grupo enquanto agita o dedo no ar em velocidade suficiente para borrar até a imagem.',
+      'Segundo testemunhas das cadeiras brancas, toda vez que um eleitor ou o mediador tentava puxar assunto sobre infraestrutura, cardápio da Chapa Quente ou propostas para a cidade, a resposta desembocava invariavelmente na mesma solução administrativa: remover do grupo.',
+      'Nos bastidores, o clima já virou brincadeira entre os próprios rivais: há quem aposte que, se eleito, Geovane vai trocar o Diário Oficial do município por uma lista diária de “fulano saiu / foi removido pelo administrador”.',
+      'Enquanto isso, a plateia segue se dividindo entre rir das leituras antigas puxadas do fundo do baú digital e torcer para não ser o próximo nome pronunciado em voz alta antes do encerramento da transmissão.',
+    ],
+    editorNote:
+      'A redação de O Papoco colocou o próprio celular no modo avião durante a cobertura por precaução, temendo levar ban por excesso de manchetes sem credibilidade.',
+    comments: [
+      {
+        id: 'c48-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Resgatou mensagem antiga do grupo ao vivo e ainda soltou o gesto borrado de tanto gritar BAN! kkkkkk',
+        likes: 752,
+      },
+      {
+        id: 'c48-2',
+        author: 'Beto do Espetinho',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Primeiro ato de governo vai ser virar admin geral de todos os grupos de Monteiro!',
+        likes: 548,
+      },
+    ],
+  },
+  {
     id: '47',
     slug: 'mediador-dispara-o-candidato-debate-mais-comigo-do-que-com-a-oposicao-e-repreende-geovane',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:43:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:43',
     readTime: '1 min de puxão de orelha ao vivo',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sorrindo e com a mão estendida diante dos três celulares sobre a mesa plástica, mediador resume o impasse com Geovane Júnior na Lanchonete Chapa Quente.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 92840,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Geovane Júnior com a mão na testa e caneta em punho na mesa branca da Chapa Quente durante o momento de respostas curtas e diretas.',
-    featured: 'secondary',
     breaking: true,
     views: 84910,
     content: [
