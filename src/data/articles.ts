@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '38',
+    slug: 'geovane-articula-contratacao-de-novos-garcons-para-a-lanchonete-chapa-quente',
+    title:
+      'Candidato Geovane já articulou contratação de novos garçons para a lanchonete Chapa Quente na reta final da campanha',
+    subtitle:
+      'Novo atendente foi flagrado anotando pedidos de eleitores nas cadeiras plásticas nesta noite de sábado; redação ainda não apurou quem vai pagar a conta.',
+    category: 'monteiro',
+    categoryLabel: 'Monteiro',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T21:18:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de atendimento de calçada',
+    author: 'Padeiro Infiltrado',
+    authorRole: 'Setorista de Balcão & Merenda',
+    image: '/images/chapa-quente-novo-garcom-geovane.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante noturno mostra o suposto novo garçom, de camisa azul e bloquinho em punho, anotando pedidos de eleitores nas cadeiras brancas da Chapa Quente.',
+    featured: 'hero',
+    breaking: true,
+    views: 54180,
+    content: [
+      'A campanha de Geovane Júnior decidiu acelerar o pacote de medidas para a culinária noturna de Monteiro na véspera da eleição. Depois de prometer alterações no cardápio e testar novos petiscos crocantes na cumbuca vermelha, o candidato agora teria articulado a contratação de novos garçons para reforçar o atendimento da lanchonete Chapa Quente.',
+      'Na noite deste sábado, o suposto primeiro contratado já foi flagrado em plena operação na calçada iluminada pelas luzes de Natal: de camisa azul, óculos e bloquinho branco na mão, o novo atendente passava entre as cadeiras plásticas retirando os pedidos dos eleitores com concentração digna de boca de urna.',
+      'Nos grupos de WhatsApp do Centro, a novidade foi recebida como uma resposta direta à pressão gastronômica do dia — principalmente depois do suspeito almoço coletivo no restaurante Sabor de Casa e das cobranças recorrentes pelo sumiço de Coca-Cola e ovo de codorna no balcão.',
+      'Apesar do entusiasmo dos clientes sentados na calçada, um detalhe crucial permanece em aberto: a redação sem credibilidade de O Papoco não conseguiu apurar quem, afinal, vai pagar a conta no fim da noite — nem o salário do garçom, nem os petiscos anotados no bloquinho.',
+      'Enquanto isso, observadores maldosos já comentam que a conta certamente não vai ser fechada com o caixa vazio da farmácia de Adriano O Poderoso, deixando o desfecho financeiro da noite para depois da apuração de domingo.',
+    ],
+    editorNote:
+      'O Papoco tentou dar uma espiada no bloquinho do novo garçom para ver se os eleitores estavam pedindo pastel, Coca-Cola ou promessa de campanha, mas a caligrafia parecia receita de médico.',
+    comments: [
+      {
+        id: 'c38-1',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Se o garçom tá anotando na véspera da eleição, já quero saber se vai sair por conta da chapa ou se é fiado até segunda!',
+        likes: 327,
+      },
+      {
+        id: 'c38-2',
+        author: 'Cicinho do Som',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Só espero que agora chegue ovo de codorna e Coca-Cola gelada sem demora kkkkk',
+        likes: 214,
+      },
+    ],
+  },
+  {
     id: '37',
     slug: 'ta-vazio-porque-nao-entrou-dinheiro-adriano-justifica-caixa-zerado-na-farmacia',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T17:50:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 17:50',
     readTime: '2 min de auditoria de balcão',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro feito atrás do balcão mostra Adriano conferindo minuciosamente a gaveta vazia da farmácia ao lado do caderninho de anotações e do cofrinho azul.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 51240,
     content: [
@@ -151,7 +201,6 @@ export const ARTICLES: Article[] = [
       mp3Src: '/audio/audio-adriano-busto-praca.mp3',
       transcript: 'Eu não esqueço dela, e ela vai lembrar sempre de mim.',
     },
-    featured: 'secondary',
     breaking: true,
     views: 44720,
     content: [
