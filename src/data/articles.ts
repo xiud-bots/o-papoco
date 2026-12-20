@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '67',
+    slug: 'nova-candidatura-a-vista-sarah-promete-criar-novos-casais-e-acabar-com-solteiros-do-grupo',
+    title:
+      'Nova candidatura à vista! Sarah se lança para a próxima eleição e promete criar novos casais e acabar com os solteiros do grupo',
+    subtitle:
+      'Logo após o embate quente na calçada da Chapa Quente, pré-candidata apresentou plataforma romântica ousada; redação não apurou como ela pretende cumprir a promessa nem quando começa a agir.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:21:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de plataforma cupido',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/sarah-nova-candidata-acabar-solteiros.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Sarah concede entrevista improvisada diante da janela da Lanchonete Chapa Quente após anunciar sua pré-candidatura para a próxima eleição.',
+    featured: 'hero',
+    breaking: true,
+    views: 187450,
+    content: [
+      'A disputa atual de Monteiro mal encerrou o debate da madrugada e já nasceu a primeira pré-candidatura declarada para a próxima temporada. Em pleno pátio da Lanchonete Chapa Quente, Sarah surpreendeu a todos ao se lançar oficialmente como futura concorrente.',
+      'Deixando de lado discussões sobre dominó na terça-feira, caga-fogo, caixa vazio da farmácia e cadeiradas no palco, a nova postulante apresentou uma meta social ambiciosa: prometeu formar novos casais e acabar definitivamente com os solteiros do grupo.',
+      'No flagrante registrado em frente à janela da lanchonete, Sarah aparece concentrada e gesticulando no melhor estilo entrevista coletiva — enquanto Geovane Júnior, ainda no canto da cena, e a moderadora geral ao fundo acompanham a virada de chave da política local.',
+      'Nos grupos de WhatsApp da cidade, a reação foi instantânea: metade dos solteiros já declarou voto antecipado por pura esperança, enquanto a outra metade passou a cobrar um plano detalhado de metas e prazos para o programa “Solteiro Zero”.',
+      'A redação sem credibilidade de O Papoco, no entanto, não conseguiu apurar como Sarah pretende cumprir a promessa — se será na base do encontro forçado na Chapa Quente, da lista democrática de pretendentes ou do banimento para quem continuar enrolando — nem quando exatamente a operação cupido vai começar.',
+    ],
+    editorNote:
+      'O Papoco informa que já reservou duas cadeiras vermelhas da Coca-Cola na Chapa Quente para cobrir o primeiro casal oficializado pela futura gestão cupido.',
+    comments: [
+      {
+        id: 'c67-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Esqueçam dominó e caga-fogo! Acabar com os solteiros do grupo é a proposta mais ousada da história de Monteiro kkkkkk',
+        likes: 2018,
+      },
+      {
+        id: 'c67-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Já quero saber onde assina o cadastro do programa Solteiro Zero! Tem meu voto na próxima eleição!',
+        likes: 1647,
+      },
+    ],
+  },
+  {
     id: '66',
     slug: 'eleitora-dispara-ele-esta-oprimindo-as-mulheres-sarah-quase-vai-as-vias-de-fato-com-geovane',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:19:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:19',
     readTime: '1 min de barraco pós-debate',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sarah ergue o dedo durante o bate-boca com Geovane Júnior em frente à Chapa Quente enquanto a moderadora geral acompanha tudo de braços cruzados ao fundo.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 181340,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Eleitor recolhe e leva duas pilhas de cadeiras plásticas — brancas e vermelhas da Coca-Cola — deixando o debate antes mesmo do encerramento oficial.',
-    featured: 'secondary',
     breaking: true,
     views: 168540,
     content: [
