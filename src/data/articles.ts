@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '45',
+    slug: 'candidato-monossilabico-geovane-resume-respostas-a-ban-removo-do-grupo-e-se-lasque',
+    title:
+      'Candidato monossilábico! Geovane resume respostas do debate a “Ban!”, “Removo do grupo!” e “Se lasque!”',
+    subtitle:
+      'Após quase jogar a mesa plástica no rival, postulante economizou sílabas diante da plateia da Chapa Quente e transformou o vocabulário em dicionário oficial de WhatsApp.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:39:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min (ou menos, igual às respostas)',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/geovane-candidato-monossilabico-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Geovane Júnior com a mão na testa e caneta em punho na mesa branca da Chapa Quente durante o momento de respostas curtas e diretas.',
+    featured: 'hero',
+    breaking: true,
+    views: 84910,
+    content: [
+      'Depois de discutir com o mediador, votar contra eleitores externos e levantar o púlpito plástico ameaçando uma “mesada” no rival, Geovane Júnior decidiu economizar energia — e sílabas — na reta final do debate em frente à Lanchonete Chapa Quente.',
+      'A cada nova pergunta ou provocação vinda da plateia e de Adriano O Poderoso, o candidato abandonou qualquer discurso longo e recorreu a um repertório direto ao ponto que imediatamente virou piada pronta na cidade.',
+      'Entre as pérolas catalogadas pelo plantão sem credibilidade de O Papoco estão respostas cirúrgicas como “Ban!”, “Removo do grupo!”, “Se eu vi, tudo bem!”, “Problema dele!” e o encerramento clássico “Se lasque!” — e absolutamente nada mais.',
+      'No registro feito sob a janela da lanchonete, Geovane aparece com a mão apoiada na testa e a caneta parada sobre a mesa, dando a entender que já estava anotando quem entraria na próxima lista de remoção do grupo oficial.',
+      'Nos grupos de WhatsApp de Monteiro, eleitores já sugerem que o candidato economizou tanta palavra no debate que o plano de governo inteiro deve caber em uma figurinha com o texto: “Vota logo ou é ban!”.',
+    ],
+    editorNote:
+      'O Papoco pediu um direito de resposta mais detalhado a Geovane sobre o resumo de seu vocabulário, mas a única resposta enviada ao redator foi: “Problema dele!”.',
+    comments: [
+      {
+        id: 'c45-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'O plano de governo de Geovane cabe inteiro num áudio de 2 segundos: “Ban! Removo do grupo! Se lasque!” kkkkkk',
+        likes: 643,
+      },
+      {
+        id: 'c45-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Melhor representante dos administradores de grupo de WhatsApp do Brasil! Se eu vi, tudo bem!',
+        likes: 472,
+      },
+    ],
+  },
+  {
     id: '44',
     slug: 'agressao-candidato-ameaca-dar-mesada-na-oposicao-e-dispara-passa-no-debito',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:37:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:37',
     readTime: '2 min de cadeirada evitada',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante na Lanchonete Chapa Quente mostra Geovane levantando a mesa branca com uma mão enquanto Adriano observa tranquilamente do outro lado.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 81540,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Mediador do debate na Chapa Quente confere as supostas regras no celular enquanto outros dois aparelhos descansam sobre a mesa plástica.',
-    featured: 'secondary',
     breaking: true,
     views: 72480,
     content: [
