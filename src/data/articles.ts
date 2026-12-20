@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '71',
+    slug: 'plantao-boca-de-urna-comparecimento-chega-a-80-por-cento-superando-eleicao-nacional',
+    title:
+      'PLANTÃO BOCA DE URNA: Comparecimento já chega a 80% e supera a eleição presidencial nacional',
+    subtitle:
+      '12 dos 15 eleitores aptos já registraram o voto; faltando apenas duas horas para o fechamento da urna às 20h, cresce a expectativa por novos cadastros e 100% de participação.',
+    category: 'monteiro',
+    categoryLabel: 'Monteiro',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T17:51:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de apuração parcial',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/plantao-boca-de-urna-regras-eleicao.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Disputa oficial entre Adriano O Poderoso (31 — MPM) e Geovanni Jr (66 — ODL) segue aberta até às 20:00 com 80% de comparecimento confirmado.',
+    featured: 'hero',
+    breaking: true,
+    views: 229840,
+    content: [
+      'A mobilização eleitoral do grupo “Dominó chapa quente” acaba de atingir um patamar histórico — e já superou a média de comparecimento da eleição presidencial nacional. Segundo parcial divulgada no fim da tarde deste domingo, exatos 80% dos eleitores aptos já passaram pela urna.',
+      'Ao todo, 12 dos 15 eleitores cadastrados já confirmaram o voto no duelo direto entre Adriano O Poderoso (Nº 31 — MPM) e Geovanni Jr (Nº 66 — ODL), sem opção de branco ou nulo após o veto categórico da comissão eleitoral.',
+      'Com pouco mais de duas horas restantes antes do encerramento oficial às 20:00, a expectativa nos bastidores cresce em duas frentes: de um lado, a torcida para que os três retardatários fechem os 100% de presença; de outro, a corrida de última hora pelo cadastro de novos eleitores externos.',
+      'Nos grupos de WhatsApp da cidade, a reta final também virou teste para os nervos das duas chapas — que passam a tarde alternando telefonemas de cobrança, promessas de dominó renovado na quarta-feira e piadas sobre quem vai virar o administrador oficial do grupo.',
+      'Até às 20h, os números finais seguem trancados a sete chaves, mas o plantão sem credibilidade de O Papoco já garante que a festa da apuração vai render manchete tão barulhenta quanto o debate da Lanchonete Chapa Quente.',
+    ],
+    editorNote:
+      'A redação de O Papoco parabeniza o engajamento democrático dos 12 votantes e lembra aos 3 restantes que a urna fecha às 20:00 — sem direito a pedir “caga-fogo” depois do prazo.',
+    comments: [
+      {
+        id: 'c71-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: '80% de comparecimento! Mais gente interessada no admin do dominó que na eleição nacional kkkkkk',
+        likes: 2514,
+      },
+      {
+        id: 'c71-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Cadê os 3 que faltam pra bater 100%?! Corre que às 20h fecha tudo!',
+        likes: 1986,
+      },
+    ],
+  },
+  {
     id: '70',
     slug: 'plantao-boca-de-urna-mudancas-de-ultima-hora-nas-regras-de-votacao-e-candidatura',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Monteiro',
     bairro: 'Centro',
     publishedAt: '2026-12-20T03:15:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 03:15',
     readTime: '2 min de plantão eleitoral',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Painel oficial da eleição “Presidência Dominó chapa quente” confirma apenas Adriano O Poderoso (31) e Geovanni Jr (66) na disputa deste domingo, das 08:00 às 20:00.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 214590,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Pressionado pelo dedo em riste de uma eleitora, Adriano O Poderoso abre as mãos com expressão desconcertada segurando uma sacolinha branca na porta lateral da Chapa Quente.',
-    featured: 'secondary',
     breaking: true,
     views: 193820,
     content: [
