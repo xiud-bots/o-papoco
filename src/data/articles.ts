@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '58',
+    slug: 'violencia-versus-respeito-candidatos-dao-propostas-de-resolver-problemas-no-soco-e-no-dialogo',
+    title:
+      'Violência versus respeito: Candidatos dividem propostas entre resolver problemas no soco e apostar no diálogo na virada da eleição',
+    subtitle:
+      'Com o relógio já marcando domingo na Lanchonete Chapa Quente, debate expõe os dois métodos opostos para pacificar Monteiro — com direito a chapéu segurado contra a ventania.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:01:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de soco e diálogo',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/violencia-versus-respeito-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano O Poderoso segura o chapéu de palha enquanto apresenta sua proposta em frente à Lanchonete Chapa Quente já na madrugada de domingo.',
+    featured: 'hero',
+    breaking: true,
+    views: 135820,
+    content: [
+      'A virada oficial para o domingo de eleição em Monteiro não trouxe trégua — pelo contrário, deixou ainda mais clara a escolha diante do eleitor. Em plena madrugada na calçada da Lanchonete Chapa Quente, os candidatos resumiram a filosofia de governo em um duelo direto: violência versus respeito.',
+      'De um lado da pauta, propostas mais radicais sugerem resolver qualquer impasse local na base do soco — ecoando a recente escalada de ânimos que já contou com ida às vias de fato na praça ao lado do violão “Patrick”, ameaça de “mesada” no débito e quase briga com o mediador.',
+      'Do outro lado, o discurso aposta no respeito e no diálogo para conduzir os problemas do bairro, tentando convencer a plateia de que ainda é possível pacificar a disputa sem arremessar mobília plástica nem sair distribuindo banimentos em grupo.',
+      'No flagrante registrado sob o letreiro da Chapa Quente, Adriano O Poderoso aparece segurando firmemente o chapéu de palha contra o vento da madrugada enquanto defende o próprio ponto de vista com a mão fechada sobre a mesa.',
+      'Com a urna oficialmente aberta no calendário deste domingo, a grande dúvida nos grupos de WhatsApp da cidade é simples: será que o eleitor de Monteiro vai acordar preferindo a diplomacia das listas democráticas ou a política do soco, do ban e da cadeira vazia?',
+    ],
+    editorNote:
+      'O Papoco tentou promover um aperto de mão simbólico entre os dois modelos de gestão na virada da meia-noite, mas o mediador guardou os três celulares e declarou encerrado o expediente.',
+    comments: [
+      {
+        id: 'c58-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Meia-noite já é dia de eleição e os dois ainda tão decidindo se resolvem no soco ou no diálogo kkkkkk',
+        likes: 1214,
+      },
+      {
+        id: 'c58-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Pelo menos Adriano não soltou o chapéu de palha nem depois da meia-noite! Bom domingo de votação, Monteiro!',
+        likes: 981,
+      },
+    ],
+  },
+  {
     id: '57',
     slug: 'vagabundo-e-laranja-do-proprio-pai-adriano-rebate-acusacoes-e-joga-tudo-no-ventilador',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:59:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Ontem, às 23:59',
     readTime: '1 min de ventilador ligado no máximo',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso aponta para Geovane Júnior durante o desabafo mais explosivo da noite na Chapa Quente, enquanto o rival segue concentrado nas anotações.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 131540,
     content: [
@@ -87,7 +137,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:58:00-03:00',
-    displayDate: 'Hoje, às 23:58',
+    displayDate: 'Ontem, às 23:58',
     readTime: '1 min de acusação cruzada',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -137,7 +187,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:57:00-03:00',
-    displayDate: 'Hoje, às 23:57',
+    displayDate: 'Ontem, às 23:57',
     readTime: '1 min de solidariedade eleitoral',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Eleitor abre os braços em gesto dramático na cadeira plástica diante da Chapa Quente ao declarar apoio à suposta vaquinha em favor de Adriano.',
-    featured: 'secondary',
     breaking: true,
     views: 122480,
     content: [
