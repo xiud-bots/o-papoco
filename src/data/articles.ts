@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '72',
+    slug: 'historico-eleicao-presidencial-da-chapa-quente-termina-empatada-tem-que-ter-segundo-turno',
+    title:
+      'HISTÓRICO! Eleição presidencial da Chapa Quente termina empatada em 6 a 6 e especialistas cravam: “Tem que ter segundo turno!”',
+    subtitle:
+      'Com 12 dos 15 eleitores votando (80% de comparecimento), Adriano O Poderoso (31) e Geovanni Jr (66) terminam cravados em 50% cada na apuração oficial deste domingo.',
+    category: 'monteiro',
+    categoryLabel: 'Monteiro',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T20:21:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de apuração histórica',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/resultado-oficial-empate-chapa-quente.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Painel oficial da apuração confirma o empate inédito: Adriano O Poderoso (MPM) com 6 votos (50%) e Geovanni Jr (ODL) com 6 votos (50%).',
+    featured: 'hero',
+    breaking: true,
+    views: 254890,
+    content: [
+      'A apuração oficial da eleição presidencial do grupo “Dominó chapa quente” acaba de entrar para a história da democracia de calçada de Monteiro — e com o desfecho mais dramático possível. Encerrada a votação às 20h deste domingo, o placar final revelou um empate absoluto: 6 votos a 6.',
+      'Segundo o painel oficial divulgado logo após o fechamento das urnas, 12 dos 15 eleitores aptos registraram o voto, consolidando 80% de comparecimento — suficiente para superar a eleição nacional, mas não para desempatar a disputa entre o MPM e o ODL.',
+      'De um lado, Adriano O Poderoso (Nº 31 — Mudança Para Melhor) somou exatamente 6 votos (50%). Do outro, Geovanni Jr (Nº 66 — Ordem Disciplina e Lanche) também alcançou os mesmos 6 votos (50%), deixando as duas barras de progresso rigorosamente lado a lado.',
+      'A reação nos grupos de WhatsApp da cidade foi instantânea. Reunidos na frente da Lanchonete Chapa Quente e analisando os números com toda a seriedade de uma mesa de dominó, os especialistas cravaram em uníssono: “Tem que ter segundo turno!”',
+      'Com os 3 eleitores faltantes virando subitamente os maiores cobiçados de Monteiro — e o debate ainda vivo na memória entre banimentos, listas democráticas, caga-fogo e cadeirada com o violão “Patrick” —, a redação sem credibilidade de O Papoco já prepara as urnas para o próximo capítulo dessa novela.',
+    ],
+    editorNote:
+      'O Papoco verificou se um eventual empate no segundo turno será resolvido no dominó, na lista democrática ou no sorteio de Coca-Cola com ovo de codorna — ainda sem confirmação da comissão eleitoral.',
+    comments: [
+      {
+        id: 'c72-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: '6 A 6!! 50% A 50%!! Nem o melhor roteirista de novela das 9 conseguiria escrever esse final kkkkkk',
+        likes: 2894,
+      },
+      {
+        id: 'c72-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Os 3 eleitores que não votaram agora vão ganhar jantar no Sabor de Casa e café na Chapa Quente kkkkk TEM QUE TER SEGUNDO TURNO!',
+        likes: 2341,
+      },
+    ],
+  },
+  {
     id: '71',
     slug: 'plantao-boca-de-urna-comparecimento-chega-a-80-por-cento-superando-eleicao-nacional',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Monteiro',
     bairro: 'Centro',
     publishedAt: '2026-12-20T17:51:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 17:51',
     readTime: '1 min de apuração parcial',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Disputa oficial entre Adriano O Poderoso (31 — MPM) e Geovanni Jr (66 — ODL) segue aberta até às 20:00 com 80% de comparecimento confirmado.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 229840,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso segura o chapéu branco de faixa preta em frente à Chapa Quente, visual que reascendeu rumores nos grupos da cidade.',
-    featured: 'secondary',
     breaking: true,
     views: 198640,
     content: [
