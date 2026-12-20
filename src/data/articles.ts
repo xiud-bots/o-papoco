@@ -27,6 +27,64 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '76',
+    slug: 'atentado-canino-tem-reviravolta-com-flagra-da-situacao-em-reuniao-com-cao-suspeito',
+    title:
+      'REVIRAVOLTA! Caso do “atentado canino” ganha novo capítulo com flagra da situação em reunião com o cachorro suspeito',
+    subtitle:
+      'Registro noturno mostra a situação fazendo carinho no animal acusado de avançar contra o veículo de Adriano O Poderoso em frente à Lanchonete Chapa Quente na última sexta-feira.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T20:58:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de investigação canina',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/reviravolta-atentado-canino-situacao.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagra noturno na calçada registra o momento em que a situação afaga o lombo do principal suspeito do “atentado canino” durante suposta reunião reservada.',
+    gallery: [
+      {
+        src: '/images/cachorro-atentado-adriano.jpg',
+        caption:
+          'Relembre o caso: na sexta-feira (18), o cachorro de porte médio foi fotografado ao lado das cadeiras da Chapa Quente após tentar derrubar o veículo de Adriano — Foto: Acervo O Papoco',
+        portrait: true,
+      },
+    ],
+    featured: 'hero',
+    breaking: true,
+    views: 334920,
+    content: [
+      'A noite pós-empate da eleição presidencial do grupo “Dominó chapa quente” acaba de ganhar uma bomba digna de CPI de calçada: o rumoroso caso do “atentado canino” sofreu uma reviravolta inesperada após um flagra noturno que colocou a situação frente a frente — e de carinho trocado — com o cachorro responsável pelo ataque ao candidato Adriano O Poderoso.',
+      'Na imagem exclusiva que caiu nos grupos de WhatsApp da cidade, um representante da situação aparece sentado tranquilamente na calçada, usando camisa azul-escura e bermuda preta, fazendo afago nas costas do animal de pelagem branca com manchas marrons em plena reunião fora de expediente.',
+      'Relembre o caso: na noite da última sexta-feira (18), em frente à Lanchonete Chapa Quente, um cachorro de porte médio avançou de forma repentina contra o veículo de Adriano O Poderoso e tentou derrubar o candidato. O cão latiu na altura do pneu dianteiro, forçando uma manobra de emergência antes de voltar com pose discreta para perto das cadeiras brancas da calçada.',
+      'Na ocasião, procurado por O Papoco, Adriano informou que passava bem, realizou exames de rotina e recebeu alta, mas já cravava a suspeita política: segundo ele, o animal havia sido enviado pela oposição — versão que agora virou piada invertida nos grupos diante da proximidade flagrada com a própria campanha da situação.',
+      'Até o fechamento desta edição sem nenhuma credibilidade, nem a situação nem a defesa de quatro patas do suspeito explicaram se o encontro serviu para acertar os termos do segundo turno, quitar o cachê em petisco frito da Chapa Quente ou apenas fazer mais um carinho fora da urna.',
+    ],
+    editorNote:
+      'O Papoco tentou ouvir o cachorro novamente após a reviravolta, mas ele seguiu abanando o rabo em silêncio e recusou confirmar se possui vínculo empregatício com o ODL ou com a Chapa Quente.',
+    comments: [
+      {
+        id: 'c76-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'PARECE QUE A INVESTIGAÇÃO CHEGOU NO MANDANTE!! kkkkkk fazendo carinho no executor do atentado canino depois do 6 a 6!',
+        likes: 4105,
+      },
+      {
+        id: 'c76-2',
+        author: 'Beto do Espetinho',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'Na sexta o cachorro quase derrubou Adriano, hoje já tá na reunião de balanço com a situação! Que novela kkkkk',
+        likes: 3428,
+      },
+    ],
+  },
+  {
     id: '75',
     slug: 'candidatos-se-desesperam-ao-verificar-resultado-empatado-meu-deus-vamos-ter-que-ir-pro-segundo-turno',
     title:
@@ -37,7 +95,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T20:37:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:37',
     readTime: '2 min de drama pós-apuração',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +103,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro noturno captura o exato momento em que os dois candidatos conferem o resultado no celular e levam as mãos à cabeça diante da possibilidade real de segundo turno.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 308410,
     content: [
@@ -145,7 +203,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno mostra o busto da praça já usando o chapéu branco de faixa preta — suposta primeira etapa das mudanças iniciadas antes mesmo da apuração final.',
-    featured: 'secondary',
     breaking: true,
     views: 271430,
     content: [
