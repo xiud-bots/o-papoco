@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '75',
+    slug: 'candidatos-se-desesperam-ao-verificar-resultado-empatado-meu-deus-vamos-ter-que-ir-pro-segundo-turno',
+    title:
+      'DESESPERO NA CALÇADA! Candidatos reagem ao empate e entram em pânico: “Meu Deus! Vamos ter que ir pro segundo turno?”',
+    subtitle:
+      'Sem esperar o placar inédito de 6 a 6, Adriano O Poderoso e Geovanni Jr levam as mãos à cabeça diante do celular e ficam sem saber como continuar a campanha que consumiu suas vidas na última semana.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T20:37:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de drama pós-apuração',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/candidatos-desespero-segundo-turno.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Registro noturno captura o exato momento em que os dois candidatos conferem o resultado no celular e levam as mãos à cabeça diante da possibilidade real de segundo turno.',
+    featured: 'hero',
+    breaking: true,
+    views: 308410,
+    content: [
+      'A apuração histórica da eleição presidencial do grupo “Dominó chapa quente” saiu do campo da estatística e entrou diretamente no terreno do desespero coletivo. Depois do silêncio inicial das campanhas, Adriano O Poderoso (MPM) e Geovanni Jr (ODL) foram finalmente flagrados conferindo o resultado no celular — e a reação sincronizada já virou a imagem definitiva deste domingo.',
+      'Parados na calçada sob as luzes noturnas da rua, ao lado de um carro prata estacionado, os dois rivais repetiram exatamente o mesmo gesto: cabeça baixa, olhos travados na tela e a mão espalmada na testa em total incredulidade ao confirmar que o placar de 6 a 6 não era erro de atualização.',
+      'Segundo testemunhas que acompanhavam o momento de tensão, o desabafo escapou em uníssono entre suspiros de exaustão: “Meu Deus! Vamos ter que ir pro segundo turno?” — pergunta que resume o terror de quem já imaginava encerrar o domingo dormindo em paz.',
+      'Sem esperar o resultado inédito, os dois candidatos ficaram visivelmente perdidos sobre como continuar uma campanha que consumiu suas vidas na última semana, entre debates acalorados na Lanchonete Chapa Quente, áudios vazados, denúncias de compra de lanche, listas democráticas e até mudanças antecipadas na praça.',
+      'De Crocs ou de chinelo com a chave pendurada na mão, nenhum dos postulantes parecia ter fôlego — ou proposta nova — para aguentar mais uma rodada de promessas e cobranças nos grupos de WhatsApp. Enquanto a comissão eleitoral não anuncia o calendário oficial do desempate, o único consenso em Monteiro é o pânico geral de quem achava que a novela acabava às 20h.',
+    ],
+    editorNote:
+      'A redação sem credibilidade de O Papoco informa que já está estocando café para um eventual segundo turno e recomenda aos candidatos que guardem pelo menos uma proposta inédita no bloco de notas.',
+    comments: [
+      {
+        id: 'c75-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'A sincronia das duas mãos na cabeça olhando pro celular! Parecem dois estudantes vendo a nota da recuperação kkkkkk',
+        likes: 3812,
+      },
+      {
+        id: 'c75-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Uma semana inteira de campanha, briga, cadeirada e jingle pra dar 6 a 6! Aguenta coração que o segundo turno vem aí kkkkk',
+        likes: 3194,
+      },
+    ],
+  },
+  {
     id: '74',
     slug: 'eleitor-omisso-que-faltou-a-votacao-se-esconde-da-reportagem-com-bolsa-e-especialistas-apontam-culpados-pelo-empate',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T20:32:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:32',
     readTime: '2 min de perseguição jornalística',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrado em uma quadra de areia nesta noite, eleitor ausente da votação da Chapa Quente usa uma bolsinha preta e verde para evitar as lentes de O Papoco.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 289740,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Painel oficial da apuração confirma o empate inédito: Adriano O Poderoso (MPM) com 6 votos (50%) e Geovanni Jr (ODL) com 6 votos (50%).',
-    featured: 'secondary',
     breaking: true,
     views: 254890,
     content: [
