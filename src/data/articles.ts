@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '69',
+    slug: 'promessa-ao-ze-pilintra-adriano-aparece-com-visual-novo-e-revive-boatos-de-pactos',
+    title:
+      'Promessa ao Zé Pilantra? Candidato Adriano aparece com visual novo e eleitores revivem boatos de pactos para ganhar a eleição',
+    subtitle:
+      'Chapéu branco de faixa preta reacendeu as teorias nascidas na visita às imediações do centro espírita; eleitores questionam se o look é estilo pessoal ou tentativa de homenagear a entidade.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T03:02:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de mistério da madrugada',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/adriano-visual-ze-pilintra.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Adriano O Poderoso segura o chapéu branco de faixa preta em frente à Chapa Quente, visual que reascendeu rumores nos grupos da cidade.',
+    featured: 'hero',
+    breaking: true,
+    views: 198640,
+    content: [
+      'A madrugada deste domingo de eleição em Monteiro não deu trégua nem depois das três da manhã. Um detalhe no figurino de Adriano O Poderoso — que já vinha chamando atenção desde o debate na Lanchonete Chapa Quente e até na projeção do novo busto da praça — voltou a virar o principal assunto dos grupos de WhatsApp: será promessa ao “Zé Pilantra”?',
+      'Assim que os registros do candidato de chapéu branco com faixa preta voltaram a circular nas rodas noturnas, eleitores rapidamente resgataram a notícia anterior em que Adriano foi flagrado passando de moto bem em frente à Associação Espírita Seareiros do Bem, vizinha a um cabaré.',
+      'Juntando o chapéu clássico ao roteiro misterioso de ontem, as fontes de calçada passaram a especular sobre possíveis pactos ou promessas espirituais na tentativa de garantir uma ajudinha extra antes da abertura das urnas neste domingo.',
+      'Entre uma risada e outra na vigília da madrugada, a dúvida que dividiu o eleitorado foi direta: o visual adotado por Adriano é apenas questão de estilo pessoal para enfrentar o “vento da oposição” ou uma tentativa descarada de se parecer com a famosa entidade?',
+      'Procurada pelo plantão sem credibilidade de O Papoco, a equipe de Adriano não respondeu se o chapéu já estava incluído na vaquinha comunitária dos eleitores ou se faz parte de um pedido oficial para encerrar a eleição sem novas cadeiradas.',
+    ],
+    editorNote:
+      'O Papoco reforça seu lema de 0,0% de credibilidade: qualquer semelhança entre chapéu branco de faixa preta e promessa espiritual de madrugada é pura invenção da calçada.',
+    comments: [
+      {
+        id: 'c69-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Primeiro passou na frente do centro espírita, agora não tira o chapéu branco nem de madrugada! kkkkkk',
+        likes: 2218,
+      },
+      {
+        id: 'c69-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: '3 horas da manhã e o povo ainda ligando os pontos do chapéu de Adriano! Monteiro não dorme em dia de eleição!',
+        likes: 1794,
+      },
+    ],
+  },
+  {
     id: '68',
     slug: 'adriano-leva-esculhambacao-de-eleitora-e-eleitores-esperam-pronunciamento',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:27:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:27',
     readTime: '1 min de pressão de calçada',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Pressionado pelo dedo em riste de uma eleitora, Adriano O Poderoso abre as mãos com expressão desconcertada segurando uma sacolinha branca na porta lateral da Chapa Quente.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 193820,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sarah ergue o dedo durante o bate-boca com Geovane Júnior em frente à Chapa Quente enquanto a moderadora geral acompanha tudo de braços cruzados ao fundo.',
-    featured: 'secondary',
     breaking: true,
     views: 181340,
     content: [
