@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '56',
+    slug: 'esse-domino-vai-ser-comprado-com-dinheiro-desviado-da-farmacia-geovane-acusa-adriano',
+    title:
+      '“Esse dominó vai ser comprado com dinheiro desviado da farmácia!”: Geovane dispara acusação contra Adriano na reta final',
+    subtitle:
+      'Mesmo após eleitores oferecerem vaquinha solidária, rival atacou a promessa de renovação das mesas e jogos; de chapéu no peito, Adriano apontou de volta para o adversário.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:58:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de acusação cruzada',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-acusa-adriano-domino-farmacia.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'De chapéu de palha sobre o peito, Adriano aponta com o polegar na direção de Geovane Júnior, que segue anotando acusações sobre a mesa da Chapa Quente.',
+    featured: 'hero',
+    breaking: true,
+    views: 126910,
+    content: [
+      'A menos de dois minutos da meia-noite e do início oficial do domingo de eleição em Monteiro, a polêmica financeira da farmácia voltou a explodir em frente à Lanchonete Chapa Quente. Geovane Júnior não engoliu o pacote de promessas do rival e disparou sem rodeios contra o plano de renovação dos jogos de mesa.',
+      '“Esse dominó vai ser comprado com dinheiro desviado da farmácia!”, acusou Geovane em alto e bom som, resgatando o fantasma da gaveta vazia flagrada horas antes atrás do balcão e colocando em xeque até o entusiasmado “Bote na minha conta!” anunciado por Adriano.',
+      'Enquanto Geovane seguia inclinado sobre o caderno registrando cada suposta inconsistência contábil, Adriano O Poderoso levantou-se da cadeira segurando o chapéu de palha junto ao peito — em pose solene de ofendido — e apontou com o polegar diretamente para o rival.',
+      'Nos grupos de WhatsApp da cidade, o confronto fechou o sábado em ponto de ebulição: defensores de Adriano lembram que os eleitores já até prometeram fazer vaquinha comunitária para ajudar nas despesas, enquanto aliados de Geovane insistem que a auditoria do dominó precisa sair antes do primeiro jogo.',
+      'Com isso, os dois candidatos viram a madrugada empatados em acusações, bordões e ameaças de mesa plástica — deixando para o voto popular de amanhã decidir se o futuro de Monteiro será decidido no banimento ou na lista democrática.',
+    ],
+    editorNote:
+      'O Papoco tentou verificar a procedência das futuras pedras de dominó, mas o caixa da farmácia segue mudo e a vaquinha ainda não divulgou a meta oficial.',
+    comments: [
+      {
+        id: 'c56-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Adriano com o chapéu no peito parecendo que tá ouvindo o hino enquanto leva acusação do dominó da farmácia kkkkkk',
+        likes: 1128,
+      },
+      {
+        id: 'c56-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Eu só quero votar logo amanhã pra saber se o dominó novo sai na quarta — porque terça a Chapa Quente não abre!',
+        likes: 903,
+      },
+    ],
+  },
+  {
     id: '55',
     slug: 'eu-contribuo-eleitores-se-compadecem-da-situacao-financeira-de-adriano-e-aderem-a-vaquinha',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:57:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:57',
     readTime: '1 min de solidariedade eleitoral',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Eleitor abre os braços em gesto dramático na cadeira plástica diante da Chapa Quente ao declarar apoio à suposta vaquinha em favor de Adriano.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 122480,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Cadeiras plásticas vermelha e brancas completamente vazias na calçada da Chapa Quente após a debandada da plateia no fim do debate.',
-    featured: 'secondary',
     breaking: true,
     views: 114930,
     content: [
