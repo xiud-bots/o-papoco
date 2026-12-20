@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '41',
+    slug: 'urgente-inicia-agora-debate-entre-os-candidatos-adriano-e-geovane-na-chapa-quente',
+    title:
+      'URGENTE: Inicia agora o grande debate entre os candidatos Adriano e Geovane em frente à Lanchonete Chapa Quente',
+    subtitle:
+      'Em mesas plásticas espaçadas como púlpitos oficiais, rivais ficam frente a frente horas antes da votação; noite promete confronto acirrado após ida às vias de fato na praça ontem à noite.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:25:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de confronto direto',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/debate-chapa-quente-adriano-geovane.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Geovane Júnior e Adriano O Poderoso posicionados em suas mesas plásticas de campanha em frente à fachada da Lanchonete Chapa Quente no início do debate desta noite.',
+    featured: 'hero',
+    breaking: true,
+    views: 68920,
+    content: [
+      'A menos de uma hora do encerramento oficial da véspera eleitoral, Monteiro parou para acompanhar o confronto mais esperado da temporada: acaba de começar o debate entre os candidatos Adriano O Poderoso e Geovane Júnior, realizado ao vivo — e sem nenhuma mediação credenciada — bem em frente à Lanchonete Chapa Quente.',
+      'Longe de estúdios climatizados, a organização improvisou dois púlpitos de respeito: duas mesas plásticas brancas estrategicamente separadas por uma distância segura sob a parede do letreiro “Lanchonete Chapa Quente”, evitando contato físico imediato logo na abertura dos trabalhos.',
+      'A tensão no ar tem motivo recente. A noite promete confronto acirrado justamente porque os dois rivais estiveram às vias de fato ontem à noite na praça — episódio memorável em que até o violão “Patrick” acabou envolvido no meio do empurra-empurra.',
+      'De um lado, Geovane Júnior apostou no visual discreto de camisa escura e celular em punho; do outro, Adriano O Poderoso compareceu usando o chapéu de palha já consagrado no projeto do novo busto da praça, mãos cruzadas e olhar concentrado de quem ensaiou todas as réplicas.',
+      'Entre os temas aguardados nos blocos sem cronômetro estão o destino do faturamento do caixa vazio da farmácia, as suspeitas de compra de votos no Sabor de Casa e no delivery de lanches, o novo garçom contratado para a Chapa Quente, o retorno da Coca-Cola com ovo de codorna e o mistério da passagem entre o centro espírita e o cabaré.',
+    ],
+    editorNote:
+      'O Papoco informou que não há direito de resposta nem cronômetro oficial — o tempo de fala dura até chegar o pedido da mesa ou alguém lembrar do violão Patrick.',
+    comments: [
+      {
+        id: 'c41-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Duas mesas brancas da Chapa Quente fazendo papel de púlpito oficial! Melhor debate da história política de Monteiro!',
+        likes: 482,
+      },
+      {
+        id: 'c41-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Separaram bem as mesas pra não ter revanche de ontem! Adriano já veio até de chapéu do busto kkkkk',
+        likes: 349,
+      },
+    ],
+  },
+  {
     id: '40',
     slug: 'compra-de-votos-adriano-visto-levando-varios-lanches-vesperas-da-eleicao',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T22:50:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 22:50',
     readTime: '2 min de delivery eleitoral',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno registra Adriano de bag de entregador nas costas e diversas sacolas de lanches nas mãos ao lado das motocicletas.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 61450,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno mostra o suposto novo garçom, de camisa azul e bloquinho em punho, anotando pedidos de eleitores nas cadeiras brancas da Chapa Quente.',
-    featured: 'secondary',
     breaking: true,
     views: 54180,
     content: [
