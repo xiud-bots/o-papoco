@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '65',
+    slug: 'candidato-geovane-abandona-debate-e-ameaca-cadeirada-no-opositor',
+    title:
+      'CADEIRADA À VISTA! Candidato Geovane abandona o debate com o violão “Patrick” nas costas e ameaça acertar o opositor',
+    subtitle:
+      'De cadeira plástica branca erguida sobre o ombro em frente à Lanchonete Chapa Quente, postulante avançou rumo a Adriano, que já levantou a guarda para se defender.',
+    category: 'policial-leve',
+    categoryLabel: 'Policial (Sem Gravidade)',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:17:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de cadeirada histórica',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-cadeirada-adriano-patrick-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Com o violão “Patrick” nas costas e a cadeira plástica erguida no ombro, Geovane Júnior avança na direção de Adriano O Poderoso, que arma a guarda sentado à mesa.',
+    featured: 'hero',
+    breaking: true,
+    views: 174920,
+    content: [
+      'A temporada eleitoral de Monteiro finalmente entregou a cena mais clássica dos debates televisivos brasileiros — versão calçada da Lanchonete Chapa Quente. Sem plateia, sem cadeiras sobrando para o público e com os ânimos estourados, o candidato Geovane Júnior abandonou o púlpito e ameaçou dar uma cadeirada no opositor.',
+      'No flagrante digno de museu do jornalismo sem credibilidade, Geovane aparece carregando o lendário violão “Patrick” na capa preta presa às costas enquanto sustenta a cadeira plástica branca sobre o ombro, avançando diretamente na direção de Adriano O Poderoso.',
+      'Mesmo cercado pelo imprevisto da madrugada, Adriano não pensou duas vezes para acionar o protocolo de emergência: manteve o chapéu de palha intacto na cabeça, jogou o corpo para o lado e levantou os dois punhos fechados em guarda de boxeador para amortecer a possível investida.',
+      'O episódio marca a escalada definitiva após uma noite que já contou com ameaça de “mesada” no débito, bronca da direção geral, discussão sobre caga-fogo no dominó e eleitores indo embora dizendo que era melhor ver o jogo do Pelé.',
+      'Até o fechamento desta edição, o violão “Patrick” continuava são e salvo na capa acolchoada, e a cadeira branca seguia sem danos estruturais — encerrando o debate mais caótico que Monteiro jamais presenciou.',
+    ],
+    editorNote:
+      'O Papoco reforça que nenhuma cadeira, nenhum chapéu de palha e nenhuma corda do violão Patrick sofreram ferimentos graves durante a encenação do encerramento.',
+    comments: [
+      {
+        id: 'c65-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'O violão Patrick nas costas, a cadeira branca erguida e Adriano armando a guarda de boxe sentado de chapéu! ESSA É A CAPA DO ANO kkkkkkk',
+        likes: 1843,
+      },
+      {
+        id: 'c65-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Melhor que debate em rede nacional! Ainda bem que os eleitores já tinham levado as cadeiras da Coca-Cola embora kkkkk',
+        likes: 1498,
+      },
+    ],
+  },
+  {
     id: '64',
     slug: 'eleitores-deixam-debate-antes-de-finalizar-levam-cadeiras-era-melhor-ver-o-jogo-do-pele',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:13:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:13',
     readTime: '1 min de encerramento antecipado',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Eleitor recolhe e leva duas pilhas de cadeiras plásticas — brancas e vermelhas da Coca-Cola — deixando o debate antes mesmo do encerramento oficial.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 168540,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sentado novamente diante da janela da Chapa Quente com as pernas cruzadas e a caneta caída no piso, Geovane decreta a regra rígida contra o caga-fogo.',
-    featured: 'secondary',
     breaking: true,
     views: 157630,
     content: [
