@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '53',
+    slug: 'cadeiras-vazias-eleitores-abandonam-o-debate-bando-de-leso-disparou-eleitora',
+    title:
+      'Cadeiras vazias: Eleitores abandonam o debate reclamando de baixo nível; “Bando de leso!”, disparou eleitora',
+    subtitle:
+      'Após sequência de banimentos, listas infinitas, mesada no débito e bronca da direção, a plateia da Chapa Quente levantou e foi embora deixando apenas o plástico vazio na calçada.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:55:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de esvaziamento geral',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/cadeiras-vazias-eleitores-abandonam-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Cadeiras plásticas vermelha e brancas completamente vazias na calçada da Chapa Quente após a debandada da plateia no fim do debate.',
+    featured: 'hero',
+    breaking: true,
+    views: 114930,
+    content: [
+      'A paciência do eleitorado de Monteiro finalmente chegou ao fim nesta reta final de sábado. Diante da Lanchonete Chapa Quente, o cenário lotado do início do debate deu lugar a uma fila de cadeiras plásticas vermelhas e brancas completamente vazias após a debandada geral da plateia.',
+      'Revoltados com o baixo nível da noite — que acumulou dedo em riste, ameaça de “mesada” no débito, bronca da direção geral, propostas de dominó na terça-feira fechada e a disputa entre “Ban!” e listas democráticas — os eleitores resolveram encerrar a própria participação antes mesmo do apito final.',
+      'Na saída, uma eleitora resumiu sem filtro o sentimento unânime de quem encarou as cadeiras da calçada sob a luz natalina: “Bando de leso!”, disparou ela ao abandonar o setor VIP do debate.',
+      'No registro feito logo após o esvaziamento, restaram apenas as cadeiras desalinhadas e as motos estacionadas do outro lado da rua, em contraste total com a quantidade de promessas e provocações trocadas minutos antes.',
+      'Agora, faltando poucos minutos para a meia-noite e a chegada oficial do domingo de votação, o maior desafio de Adriano O Poderoso e Geovane Júnior não é mais vencer o debate — mas convencer a plateia a voltar para a calçada e escolher um dos dois nas urnas.',
+    ],
+    editorNote:
+      'A redação de O Papoco também recolheu o bloquinho após a frase da eleitora; afinal, é impossível competir com uma manchete pronta dessas.',
+    comments: [
+      {
+        id: 'c53-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Essa eleitora ganhou o debate inteiro com apenas três palavras: “Bando de leso!” kkkkkk',
+        likes: 968,
+      },
+      {
+        id: 'c53-2',
+        author: 'Dona Socorro',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Começou com debate histórico e terminou com três cadeiras vazias olhando pras motos! Final digno de Monteiro!',
+        likes: 784,
+      },
+    ],
+  },
+  {
     id: '52',
     slug: 'lista-lista-e-listas-propostas-do-candidato-adriano-se-resumem-a-combinar-democraticamente',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:53:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:53',
     readTime: '1 min de lista democrática',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso levanta o dedo indicador sob o letreiro da Chapa Quente enquanto enumera mais um item de suas listas democráticas.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 110850,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Foto de arquivo de Geovane Júnior e Adriano O Poderoso em frente à Lanchonete Chapa Quente, cujo calendário de funcionamento virou tema central do debate.',
-    featured: 'secondary',
     breaking: true,
     views: 103420,
     content: [
