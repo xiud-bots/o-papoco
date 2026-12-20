@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '59',
+    slug: 'arma-secreta-trouxeram-alguem-pra-desestabilizar-o-psicologico-dos-candidatos',
+    title:
+      'Arma secreta: Trouxeram alguém para desestabilizar o psicológico dos candidatos no debate da Chapa Quente',
+    subtitle:
+      'Aparição surpresa na lateral do palco improvisado mudou o clima em segundos; Geovane perdeu o foco nas anotações e Adriano quase derrubou a própria linha de raciocínio.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:04:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de guerra psicológica',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/arma-secreta-debate-chapa-quente.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Presença misteriosa surge na lateral do cenário da Lanchonete Chapa Quente enquanto Geovane e Adriano parecem visivelmente desconcertados nas mesas brancas.',
+    featured: 'hero',
+    breaking: true,
+    views: 141280,
+    content: [
+      'Quando todo mundo já achava que o debate da madrugada na Lanchonete Chapa Quente tinha esgotado todas as reviravoltas possíveis, um movimento inesperado de bastidores sacudiu a calçada: a organização — ou alguma chapa misteriosa — teria acionado uma verdadeira arma secreta para desestabilizar o psicológico dos candidatos.',
+      'No flagrante registrado já nos primeiros minutos deste domingo, uma presença de blusa rosa e bolsa combinando surgiu tranquilamente na lateral esquerda do palco improvisado, mãos na cintura, observando o desenrolar do confronto sem dizer uma única palavra.',
+      'O efeito foi imediato e capturado em cheio pela lente de O Papoco: de um lado, Geovane Júnior esqueceu o “Ban!” e virou o rosto totalmente de lado encarando o rival; do outro, Adriano O Poderoso levou a mão ao rosto sob o chapéu de palha, claramente tentando recuperar o fio da meada das suas listas democráticas.',
+      'Nos grupos de WhatsApp de Monteiro, as teorias conspiratórias multiplicaram-se na mesma velocidade da virada da meia-noite. A principal pergunta da madrugada passou a ser se a tática de guerra psicológica partiu da oposição, do mediador de três celulares ou da própria direção geral cansada da bagunça.',
+      'Procurada pela redação sem credibilidade de O Papoco, nenhuma das campanhas assumiu a autoria da jogada estratégica — mas todos concordam que foi mais eficiente para tirar a concentração dos candidatos do que qualquer direito de resposta da noite.',
+    ],
+    editorNote:
+      'O Papoco tentou checar se a suposta arma secreta possui credencial de fiscal de debate ou apenas apareceu para conferir o movimento da Chapa Quente na madrugada.',
+    comments: [
+      {
+        id: 'c59-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Funcionou melhor que os três celulares do mediador kkkkkk os dois perderam o roteiro no mesmo segundo!',
+        likes: 1265,
+      },
+      {
+        id: 'c59-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Essa eleição de Monteiro tem até guerra psicológica de madrugada na calçada! Ninguém dorme hoje!',
+        likes: 1018,
+      },
+    ],
+  },
+  {
     id: '58',
     slug: 'violencia-versus-respeito-candidatos-dao-propostas-de-resolver-problemas-no-soco-e-no-dialogo',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:01:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:01',
     readTime: '1 min de soco e diálogo',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso segura o chapéu de palha enquanto apresenta sua proposta em frente à Lanchonete Chapa Quente já na madrugada de domingo.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 135820,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'De chapéu de palha sobre o peito, Adriano aponta com o polegar na direção de Geovane Júnior, que segue anotando acusações sobre a mesa da Chapa Quente.',
-    featured: 'secondary',
     breaking: true,
     views: 126910,
     content: [
