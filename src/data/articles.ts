@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '55',
+    slug: 'eu-contribuo-eleitores-se-compadecem-da-situacao-financeira-de-adriano-e-aderem-a-vaquinha',
+    title:
+      '“Eu contribuo!”: Eleitores se compadecem da situação financeira de Adriano e prometem participar de vaquinha',
+    subtitle:
+      'Após promessa milionária de dominós novos e o episódio do caixa zerado da farmácia, simpatizantes abriram os braços na calçada da Chapa Quente para ajudar o candidato a fechar a conta.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:57:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de solidariedade eleitoral',
+    author: 'Lúcia Fuxico',
+    authorRole: 'Plantão de Bastidores Duvidosos',
+    image: '/images/eleitor-eu-contribuo-vaquinha-adriano.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Eleitor abre os braços em gesto dramático na cadeira plástica diante da Chapa Quente ao declarar apoio à suposta vaquinha em favor de Adriano.',
+    featured: 'hero',
+    breaking: true,
+    views: 122480,
+    content: [
+      'A solidariedade falou mais alto nos últimos instantes antes da meia-noite em Monteiro. Depois de ver Adriano O Poderoso cravar um corajoso “Bote na minha conta!” para renovar dominós, mesas e equipamentos revolucionários — mesmo após ter sido flagrado com a gaveta da farmácia completamente vazia —, parte dos eleitores resolveu se mobilizar.',
+      'Sentado em uma cadeira plástica na calçada da Chapa Quente, um apoiador simbolizou o espírito da campanha emergencial: abriu os braços de par em par com expressão comovida e disparou a frase que já viralizou entre os presentes: “Eu contribuo!”',
+      'Segundo relatos colhidos entre os que resistiram ao esvaziamento da plateia, vários eleitores se compadeceram da situação financeira apertada do candidato e afirmaram que já estão dispostos a participar de uma vaquinha comunitária para evitar que o projeto do dominó revolucionário fique só no papel.',
+      'Nos grupos de WhatsApp da cidade, a discussão agora gira em torno do valor mínimo da cota — se a vaquinha vai aceitar moeda de troco, vale-salgadinho, comanda do Sabor de Casa ou até contribuição em Coca-Cola gelada com ovo de codorna.',
+      'Procurada pela redação sem credibilidade de O Papoco, a coordenação de Adriano não divulgou ainda a chave Pix oficial da vaquinha, mas especialistas suspeitam que o anúncio deve entrar primeiro em uma nova lista democrática.',
+    ],
+    editorNote:
+      'O Papoco tentou estimar quanto seria necessário arrecadar para renovar as mesas e os dominós da calçada, mas o caixa da redação também se encontra em situação de solidariedade financeira com a farmácia.',
+    comments: [
+      {
+        id: 'c55-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'A expressão de braços abertos dizendo “EU CONTRIBUO!” kkkkkk é a melhor reação da história da política de calçada!',
+        likes: 1054,
+      },
+      {
+        id: 'c55-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'Prometeu “Bote na minha conta!” e em menos de dois minutos já abriu vaquinha com os eleitores! Gênio!',
+        likes: 863,
+      },
+    ],
+  },
+  {
     id: '54',
     slug: 'bote-na-minha-conta-adriano-promete-renovar-dominos-mesas-e-equipamentos-revolucionarios',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:56:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:56',
     readTime: '1 min de promessa milionária',
     author: 'Padeiro Infiltrado',
     authorRole: 'Setorista de Balcão & Merenda',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso esfrega as mãos à mesa plástica da Lanchonete Chapa Quente após prometer bancar a renovação dos dominós e do mobiliário.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 118760,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano O Poderoso levanta o dedo indicador sob o letreiro da Chapa Quente enquanto enumera mais um item de suas listas democráticas.',
-    featured: 'secondary',
     breaking: true,
     views: 110850,
     content: [
