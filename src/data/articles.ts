@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '74',
+    slug: 'eleitor-omisso-que-faltou-a-votacao-se-esconde-da-reportagem-com-bolsa-e-especialistas-apontam-culpados-pelo-empate',
+    title:
+      'FLAGRANTE! Eleitor que faltou à festa da democracia se esconde da reportagem e especialistas apontam os omissos como culpados pelo empate',
+    subtitle:
+      'Um dos três ausentes na eleição de 12 votos em 15 foi encontrado cobrindo o rosto com uma bolsinha da Adidas; analistas de calçada responsabilizam abstenções pelo 6 a 6 histórico.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T20:32:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de perseguição jornalística',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/eleitor-omisso-se-esconde-reportagem.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrado em uma quadra de areia nesta noite, eleitor ausente da votação da Chapa Quente usa uma bolsinha preta e verde para evitar as lentes de O Papoco.',
+    featured: 'hero',
+    breaking: true,
+    views: 289740,
+    content: [
+      'A caça aos três votos perdidos que deixaram a eleição presidencial do grupo “Dominó chapa quente” empatada em 6 a 6 acaba de ganhar o seu primeiro flagrante. Um dos eleitores que deixou de participar da festa da democracia neste domingo foi encontrado pela reportagem — e tentou desaparecer atrás de uma bolsinha da Adidas.',
+      'Avistado sob a cobertura de uma quadra de areia logo após o fechamento das urnas, o votante faltoso não pensou duas vezes ao perceber a câmera de O Papoco: manteve o celular firme na outra mão e ergueu a shoulder bag preta e verde cobrindo todo o rosto para não dar explicações sobre o sumiço.',
+      'Apesar de a comissão eleitoral ter proibido votos em branco e nulos sob o lema “Aqui não, a omissão está proibida!”, os três eleitores que não registraram escolha acabaram entrando para o centro da crise pós-apuração — já que qualquer um desses votos teria definido o vencedor entre Adriano O Poderoso (MPM) e Geovanni Jr (ODL).',
+      'Reunidos ainda sob o choque do empate, especialistas de calçada não tiveram piedade ao avaliar o cenário: para eles, os omissos são os verdadeiros culpados pelo 6 a 6 histórico e pela agonia de ter que aguardar um possível segundo turno.',
+      'O Papoco tentou colher ao menos uma justificativa — nem que fosse por trás da alça da bolsinha —, mas o eleitor permaneceu em silêncio absoluto e se recusou a revelar se a ausência foi estratégia política, esquecimento ou compromisso inadiável na quadra.',
+    ],
+    editorNote:
+      'A redação preserva a identidade do eleitor (até porque ele mesmo deu um jeito nisso com a pochete) e lembra que ainda restam outros dois ausentes foragidos das perguntas da imprensa.',
+    comments: [
+      {
+        id: 'c74-1',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'há 1 min',
+        text: 'Se escondeu com a bolsinha da Adidas achando que ninguém ia cobrar o voto decisivo kkkkkk os omissos paguem o café da apuração!',
+        likes: 3492,
+      },
+      {
+        id: 'c74-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'A comissão proibiu voto branco, aí o cidadão inventou o voto invisível na quadra de areia! Culpado oficial do 6 a 6 kkkkk',
+        likes: 2874,
+      },
+    ],
+  },
+  {
     id: '73',
     slug: 'adriano-ja-tinha-iniciado-mudancas-na-praca-antes-do-empate-e-resultado-pega-candidato-de-surpresa',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T20:30:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:30',
     readTime: '2 min de bastidores pós-urna',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno mostra o busto da praça já usando o chapéu branco de faixa preta — suposta primeira etapa das mudanças iniciadas antes mesmo da apuração final.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 271430,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Disputa oficial entre Adriano O Poderoso (31 — MPM) e Geovanni Jr (66 — ODL) segue aberta até às 20:00 com 80% de comparecimento confirmado.',
-    featured: 'secondary',
     breaking: true,
     views: 229840,
     content: [
