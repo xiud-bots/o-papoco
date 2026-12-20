@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '47',
+    slug: 'mediador-dispara-o-candidato-debate-mais-comigo-do-que-com-a-oposicao-e-repreende-geovane',
+    title:
+      'Mediador dispara: “O candidato debate mais comigo do que com a oposição!” ao repreender Geovane no calor do confronto',
+    subtitle:
+      'Diante dos três celulares alinhados na mesa branca da Chapa Quente, condutor ironizou a postura do postulante com sorriso largo e palma aberta.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T23:43:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de puxão de orelha ao vivo',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/mediador-repreende-geovane-debate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Sorrindo e com a mão estendida diante dos três celulares sobre a mesa plástica, mediador resume o impasse com Geovane Júnior na Lanchonete Chapa Quente.',
+    featured: 'hero',
+    breaking: true,
+    views: 92840,
+    content: [
+      'A noite de debate em frente à Lanchonete Chapa Quente confirmou que o confronto principal desta reta final talvez nem seja apenas entre Adriano O Poderoso e Geovane Júnior. Cansado de tanta reclamação e pedido de intervenção, o próprio mediador soltou a frase mais sincera da madrugada para repreender Geovane.',
+      'Com um sorriso irônico e a palma da mão estendida em sinal de incredulidade, o condutor olhou para a plateia diante dos três celulares alinhados sobre a mesa branca e disparou: “O candidato debate mais comigo do que com a oposição!”',
+      'O puxão de orelha resume bem o roteiro turbulento da noite: desde o início do evento, o mediador precisou driblar regras criadas em cima da hora, ameaça de ida às vias de fato, pedidos cruzados de direito de resposta e até a enxurrada de “Ban!” e “Removo do grupo!” disparada por Geovane.',
+      'Enquanto isso, Adriano O Poderoso aproveitava as pausas da discussão paralela para ajeitar o chapéu de palha e continuar apontando o dedo apenas quando o regulamento improvisado permitia — reforçando o clima de novela mexicana de calçada.',
+      'Nos grupos de WhatsApp de Monteiro, eleitores já estão lançando a candidatura espontânea do mediador para o segundo turno, argumentando que ele já conseguiu mais tempo de réplica contra Geovane do que qualquer adversário oficial da chapa.',
+    ],
+    editorNote:
+      'A redação perguntou ao mediador se ele já cogita trocar os três celulares por um púlpito próprio na próxima eleição; ele apenas abriu a mão de novo e riu para a câmera.',
+    comments: [
+      {
+        id: 'c47-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Essa foto com a mão estendida e os três celulares de cronômetro na mesa é capa de revista kkkkkkk',
+        likes: 718,
+      },
+      {
+        id: 'c47-2',
+        author: 'Tia Lurdes',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'O mediador já ganhou mais debate que a oposição inteira! Falou a verdade todinha!',
+        likes: 531,
+      },
+    ],
+  },
+  {
     id: '46',
     slug: 'seu-leso-candidato-adriano-aponta-dedo-e-dispara-contra-geovane-no-debate',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-19T23:41:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 23:41',
     readTime: '1 min de dedo em riste',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Adriano estica o braço e aponta diretamente para Geovane sobre as mesas plásticas da Lanchonete Chapa Quente durante novo pico de tensão do debate.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 89320,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante na Lanchonete Chapa Quente mostra Geovane levantando a mesa branca com uma mão enquanto Adriano observa tranquilamente do outro lado.',
-    featured: 'secondary',
     breaking: true,
     views: 81540,
     content: [
