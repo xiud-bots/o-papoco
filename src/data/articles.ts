@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '39',
+    slug: 'adriano-visto-fazendo-campanha-tentando-converter-votos-de-novos-eleitores-papai-noel',
+    title:
+      'Candidato Adriano é visto fazendo campanha noturna e tentando converter votos de novos eleitores de última hora',
+    subtitle:
+      'De chinelo e camiseta básica, postulante apostou no corpo a corpo frente a frente na calçada iluminada; eleitor de barba branca e saxofone ouviu tudo em silêncio absoluto.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-19T22:40:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de corpo a corpo natalino',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/adriano-campanha-papai-noel-saxofone.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Flagrante noturno registra o candidato Adriano apresentando propostas cara a cara para um suposto novo eleitor saxofonista na calçada decorada.',
+    featured: 'hero',
+    breaking: true,
+    views: 57910,
+    content: [
+      'A poucas horas da votação em Monteiro, o candidato Adriano O Poderoso mostrou que não está deixando nenhum voto potencial escapar — nem mesmo os de temporada. Na noite deste sábado, ele foi flagrado fazendo campanha corpo a corpo em uma calçada decorada com luzes de Natal, tentando converter votos de novos eleitores na base da conversa direta.',
+      'No registro, Adriano aparece de camiseta clara, calça jeans e chinelo, inclinado com postura séria de debate diante de um eleitor recém-chegado ao pedaço: de roupa vermelha, barba branca impecável e um saxofone dourado em mãos, o possível apoiador acompanhou toda a abordagem sem interromper uma única palavra.',
+      'Segundo moradores que passaram pela rua, o candidato teria aproveitado a audiência atenta para rebater a movimentação rival na Chapa Quente, defender a versão do caixa zerado da farmácia e ainda testar se o público aceita um solo natalino para acompanhar o novo busto da praça.',
+      'Nos grupos de WhatsApp da cidade, eleitores já ironizam a estratégia afirmando que, depois de procurar apoio perto do centro espírita e do cabaré, Adriano resolveu investir até no eleitorado do Polo Norte — mesmo sem saber se o título de eleitor do Papai Noel foi transferido para Monteiro a tempo.',
+      'Procurado pela redação sem credibilidade de O Papoco, o eleitor de barba branca permaneceu mudo, mantendo o saxofone firme e sem confirmar se o voto vai para Adriano ou se vai apenas entregar carvão nas urnas.',
+    ],
+    editorNote:
+      'O Papoco verificou junto ao cartório imaginário do Cariri se boneco de Papai Noel saxofonista tem direito a voto facultativo; até o fechamento desta edição, não houve resposta oficial nem solo de sax.',
+    comments: [
+      {
+        id: 'c39-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Se convencer o Papai Noel a votar em Monteiro já garante presente adiantado! O homem não desperdiça nem decoração de calçada kkkkk',
+        likes: 398,
+      },
+      {
+        id: 'c39-2',
+        author: 'Dona Socorro',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'O Papai Noel de saxofone foi o único que escutou todas as propostas sem interromper!',
+        likes: 274,
+      },
+    ],
+  },
+  {
     id: '38',
     slug: 'geovane-articula-contratacao-de-novos-garcons-para-a-lanchonete-chapa-quente',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Monteiro',
     bairro: 'Centro',
     publishedAt: '2026-12-19T21:18:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 21:18',
     readTime: '2 min de atendimento de calçada',
     author: 'Padeiro Infiltrado',
     authorRole: 'Setorista de Balcão & Merenda',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante noturno mostra o suposto novo garçom, de camisa azul e bloquinho em punho, anotando pedidos de eleitores nas cadeiras brancas da Chapa Quente.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 54180,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrante mostra Adriano de moto, moletom azul, bermuda branca e chinelo passando em frente à Associação Espírita Seareiros do Bem neste sábado.',
-    featured: 'secondary',
     breaking: true,
     views: 47380,
     content: [
