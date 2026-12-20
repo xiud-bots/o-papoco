@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '68',
+    slug: 'adriano-leva-esculhambacao-de-eleitora-e-eleitores-esperam-pronunciamento',
+    title:
+      'Adriano leva esculhambação de eleitora em frente à Chapa Quente e eleitores cobram pronunciamento oficial',
+    subtitle:
+      'De braços abertos, chapéu firme e sacolinha branca pendurada no punho, candidato ficou sem saída sob o dedo em riste após ser pressionado na madrugada.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T00:27:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de pressão de calçada',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/adriano-leva-esculhambacao-eleitora.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Pressionado pelo dedo em riste de uma eleitora, Adriano O Poderoso abre as mãos com expressão desconcertada segurando uma sacolinha branca na porta lateral da Chapa Quente.',
+    featured: 'hero',
+    breaking: true,
+    views: 193820,
+    content: [
+      'A madrugada de domingo não está perdoando ninguém na política de calçada de Monteiro. Depois de Geovane Júnior levar bronca da direção geral e discutir cara a cara com Sarah, agora foi a vez de Adriano O Poderoso sentir o peso da cobrança direta do eleitorado.',
+      'No flagrante registrado em frente à porta lateral da Lanchonete Chapa Quente, Adriano levou uma esculhambação ao vivo de uma eleitora indignada, que entrou no enquadramento de dedo em riste para pressionar o candidato sem dar chance de enrolação.',
+      'Acuado sob o próprio chapéu de palha e carregando uma misteriosa sacolinha branca pendurada no pulso, o postulante não teve outra reação além de abrir as duas palmas das mãos com cara de quem não sabia onde enfiar as listas democráticas.',
+      'Logo atrás, na entrada iluminada da lanchonete, testemunhas tratavam de virar o rosto discretamente para não acabar entrando no fogo cruzado da bronca da madrugada.',
+      'Após a pressão pública, eleitores nos grupos de WhatsApp de Monteiro aguardam agora um pronunciamento oficial de Adriano — de preferência explicando se vai rebater a esculhambação tecnicamente, abrir uma vaquinha ou incluir o episódio na próxima lista.',
+    ],
+    editorNote:
+      'O Papoco tentou perguntar o que havia dentro da sacolinha branca pendurada no punho do candidato, mas a eleitora ainda não havia encerrado a esculhambação.',
+    comments: [
+      {
+        id: 'c68-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Essa foto em primeira pessoa com o dedo entrando na tela e Adriano de mão aberta tá nível cinema europeu kkkkkk',
+        likes: 2145,
+      },
+      {
+        id: 'c68-2',
+        author: 'Dona Socorro',
+        bairro: 'Vila Santa Maria',
+        timeAgo: 'agora mesmo',
+        text: 'Não escapou um hoje! Primeiro Geovane, agora Adriano! A calçada de Monteiro tá mais braba que debate da TV!',
+        likes: 1712,
+      },
+    ],
+  },
+  {
     id: '67',
     slug: 'nova-candidatura-a-vista-sarah-promete-criar-novos-casais-e-acabar-com-solteiros-do-grupo',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T00:21:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:21',
     readTime: '1 min de plataforma cupido',
     author: 'Lúcia Fuxico',
     authorRole: 'Plantão de Bastidores Duvidosos',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sarah concede entrevista improvisada diante da janela da Lanchonete Chapa Quente após anunciar sua pré-candidatura para a próxima eleição.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 187450,
     content: [
@@ -145,7 +195,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Com o violão “Patrick” nas costas e a cadeira plástica erguida no ombro, Geovane Júnior avança na direção de Adriano O Poderoso, que arma a guarda sentado à mesa.',
-    featured: 'secondary',
     breaking: true,
     views: 174920,
     content: [
