@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '77',
+    slug: 'transicao-de-carreira-apos-resultado-desfavoravel-adriano-ensaia-nova-profissao-como-ajudante-de-motoboy',
+    title:
+      'TRANSIÇÃO DE CARREIRA: Após empate desfavorável nas urnas, Adriano já ensaia nova profissão e vira ajudante de motoboy',
+    subtitle:
+      'De mochila nas costas e celular colado ao rosto na garupa de uma CG Titan vermelha, candidato do MPM inicia rotina de entregas noturnas enquanto aguarda o futuro da eleição.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-20T21:19:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de rota de calçada',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/adriano-ajudante-motoboy-entregas.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Com mochila preta nas costas, chinelo no pé e celular pronto para confirmar o endereço, Adriano O Poderoso estreia na garupa como ajudante de motoboy na noite de Monteiro.',
+    featured: 'hero',
+    breaking: true,
+    views: 356280,
+    content: [
+      'A vida pós-apuração não espera ninguém — e Adriano O Poderoso (Nº 31 — MPM) parece já ter ligado o modo “plano B” na mesma noite deste domingo. Após o resultado desfavorável no empate em 6 a 6 na eleição do grupo “Dominó chapa quente”, o candidato foi flagrado ensaiando uma inesperada transição de carreira como ajudante de motoboy.',
+      'No registro exclusivo feito logo após a cena de desespero diante da tela do celular, Adriano aparece acomodado na garupa de uma Honda CG Titan vermelha, ostentando o uniforme completo da nova função: camisa polo branca, bermuda jeans, chinelo de dedo e uma mochila preta presa aos ombros.',
+      'Com o aparelho erguido junto ao rosto — em postura típica de quem confere o número da casa, manda áudio de “tô chegando no portão” ou tenta recuperar a clientela da campanha —, o postulante assumiu com seriedade o posto de auxiliar de entregas sob o comando do piloto titular da moto.',
+      'A reviravolta profissional rapidamente virou piada carinhosa nos grupos de WhatsApp da cidade. Eleitores lembraram que, horas antes, o candidato já se comportava como vitorioso preparando mudanças no busto da praça e, agora, troca o palanque improvisado da Chapa Quente pelo assento traseiro do frete noturno.',
+      'Entre palpites de que a iniciativa serve para reforçar o caixa depois da campanha (dispensando nova vaquinha comunitária) ou para entregar santinhos de porta em porta caso o segundo turno se confirme, a redação sem credibilidade de O Papoco tentou acionar um pedido teste — mas até o fechamento desta edição a corrida seguia em rota.',
+    ],
+    editorNote:
+      'A equipe de O Papoco esclarece que não conseguiu confirmar se a mochila carregava pedidos da Chapa Quente, medicamentos da farmácia ou apenas as listas democráticas dobradas para um eventual segundo turno.',
+    comments: [
+      {
+        id: 'c77-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'De “Presidente Adriano O Poderoso” na placa do busto para ajudante de motoboy na garupa da Titan em menos de 1 hora! kkkkkk o homem não para!',
+        likes: 4382,
+      },
+      {
+        id: 'c77-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'Se chegar entrega com áudio “tô no portão” já vou dar 5 estrelas e pedir pra votar no segundo turno kkkkk',
+        likes: 3791,
+      },
+    ],
+  },
+  {
     id: '76',
     slug: 'atentado-canino-tem-reviravolta-com-flagra-da-situacao-em-reuniao-com-cao-suspeito',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Policial (Sem Gravidade)',
     bairro: 'Centro',
     publishedAt: '2026-12-20T20:58:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 20:58',
     readTime: '2 min de investigação canina',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -53,7 +103,7 @@ export const ARTICLES: Article[] = [
         portrait: true,
       },
     ],
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 334920,
     content: [
@@ -153,7 +203,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Flagrado em uma quadra de areia nesta noite, eleitor ausente da votação da Chapa Quente usa uma bolsinha preta e verde para evitar as lentes de O Papoco.',
-    featured: 'secondary',
     breaking: true,
     views: 289740,
     content: [
