@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '78',
+    slug: 'decide-no-domino-apos-empate-na-eleicao-candidatos-apostam-candidaturas-na-chapa-quente',
+    title:
+      'Decide no dominó! Após empate na eleição, candidatos decidem apostar as candidaturas na Chapa Quente',
+    subtitle:
+      'Sem clima para um segundo turno nas urnas, Adriano O Poderoso e Geovanni Jr marcam a partida decisiva para hoje, segunda-feira (21), após as 22:00, na Lanchonete Chapa Quente.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-21T00:08:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '2 min de mesa e pedra virada',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/decide-no-domino-chapa-quente.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Frente a frente e de punhos erguidos diante da parede da Lanchonete Chapa Quente, Adriano O Poderoso e Geovanni Jr selam o desafio que vai decidir no dominó o destino das candidaturas.',
+    featured: 'hero',
+    breaking: true,
+    views: 389420,
+    content: [
+      'Decide no dominó! Após o empate histórico em 6 a 6 na eleição presidencial do grupo “Dominó chapa quente”, os candidatos Adriano O Poderoso (Nº 31 — MPM) e Geovanni Jr (ODL) resolveram encerrar a agonia do possível segundo turno da forma mais tradicional de Monteiro: apostando as próprias candidaturas diretamente na mesa de dominó.',
+      'A partida decisiva já tem data, hora e endereço confirmados: o confronto acontecerá hoje, segunda-feira (21), após as 22:00, na Lanchonete Chapa Quente — palco oficial dos debates, das cadeiradas e de quase todas as reviravoltas da semana eleitoral.',
+      'No registro exclusivo que oficializou o desafio, os dois rivais aparecem encarando-se em frente ao letreiro da Lanchonete Chapa Quente, em pose de pesagem de luta livre: Adriano de polo clara e bermuda jeans, e Geovanni Jr de camisa azul-escura e bermuda preta, ambos de óculos, punhos fechados e mãos travadas no centro da calçada.',
+      'A aposta eleva a tensão ao limite máximo na cidade. Quem perder na pedra não perde apenas a eleição — perde a própria candidatura, encerrando de vez a disputa que já rendeu áudios vazados, denúncia de compra de lanche, busto com chapéu branco e até transição improvisada de ajudante de motoboy.',
+      'Com a expectativa de calçada lotada a partir das 22:00, os grupos de WhatsApp já começaram a discutir as regras de segurança da mesa, se o famoso “caga-fogo” estará liberado ou proibido e se a redação sem credibilidade de O Papoco conseguirá uma cadeira próxima antes que a primeira pedra bata com força no tampo.',
+    ],
+    editorNote:
+      'A equipe de O Papoco informa que já reservou um lugar na calçada da Chapa Quente para a cobertura ao vivo desta segunda-feira após as 22:00 — mas não garante integridade física das cadeiras brancas durante o desempate.',
+    comments: [
+      {
+        id: 'c78-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'Esquece urna eletrônica e segundo turno! Resolver eleição empatada no dominó depois das 22:00 na Chapa Quente é o auge da democracia de Monteiro kkkkk',
+        likes: 5120,
+      },
+      {
+        id: 'c78-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'A encarada na frente da parede da Chapa Quente parece luta do UFC! Quero ver quem vai aguentar a pressão sem puxar caga-fogo hoje à noite kkkkk',
+        likes: 4218,
+      },
+    ],
+  },
+  {
     id: '77',
     slug: 'transicao-de-carreira-apos-resultado-desfavoravel-adriano-ensaia-nova-profissao-como-ajudante-de-motoboy',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-20T21:19:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Ontem, às 21:19',
     readTime: '2 min de rota de calçada',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Com mochila preta nas costas, chinelo no pé e celular pronto para confirmar o endereço, Adriano O Poderoso estreia na garupa como ajudante de motoboy na noite de Monteiro.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 356280,
     content: [
@@ -153,7 +203,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Registro noturno captura o exato momento em que os dois candidatos conferem o resultado no celular e levam as mãos à cabeça diante da possibilidade real de segundo turno.',
-    featured: 'secondary',
     breaking: true,
     views: 308410,
     content: [
