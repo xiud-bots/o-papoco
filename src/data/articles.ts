@@ -32,7 +32,7 @@ export const ARTICLES: Article[] = [
     title:
       'REVIRAVOLTA! Presidente Adriano renuncia mandato, indica Geovanne como seu sucessor e afirma: “As promessas serão cumpridas!”',
     subtitle:
-      'Em pronunciamento de madrugada na frente da Chapa Quente, campeão do 10 a 9 passa a faixa antes da meia-noite; Geovanne, que acompanhava tudo nos bastidores, se surpreende: “É o que?”',
+      'Em pronunciamento de madrugada na frente da Chapa Quente, campeão do 10 a 9 passa a faixa antes da meia-noite; Geovanne, que acompanhava tudo nos bastidores, se surpreende: “Como é que é a história?”',
     category: 'politica-calcada',
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
@@ -60,7 +60,7 @@ export const ARTICLES: Article[] = [
       'REVIRAVOLTA HISTÓRICA NA MADRUGADA! Menos de uma hora depois de vencer a maratona de dominó por 10 a 9 e enfrentar até ameaça de expulsão no grupo “Dominó chapa quente”, o presidente eleito Adriano O Poderoso (Nº 31 — MPM) chocou Monteiro ao renunciar ao mandato em vídeo gravado em frente à Lanchonete Chapa Quente.',
       'Com o capuz do casaco azul erguido e postura solene diante do letreiro desbotado da lanchonete, Adriano não apenas abriu mão do cargo recém-conquistado — como também indicou ninguém menos que seu rival derrotado, Geovanne (Geovanni Jr, Nº 66 — ODL), como o seu sucessor oficial.',
       'Para encerrar o pronunciamento deixando o peso das cobranças bem claro para a nova gestão, o agora ex-presidente cravou a frase que já entrou para a história da política de calçada: “As promessas serão cumpridas!”',
-      'Nos bastidores, acompanhando o discurso direto de cima da moto no estacionamento, Geovanne foi pego totalmente de surpresa com a nomeação relâmpago — e soltou a reação mais sincera da noite: “É o que?”',
+      'Nos bastidores, acompanhando o discurso direto de cima da moto no estacionamento, Geovanne foi pego totalmente de surpresa com a nomeação relâmpago — e soltou a reação mais sincera da noite: “Como é que é a história?”',
       'Em menos de 48 horas, a eleição da Chapa Quente entregou empate nas urnas (6 a 6), virada no dominó (1 a 0, 2 a 1, 5 a 5, 9 a 9 e 10 a 9), tentativa de golpe pelo WhatsApp, renúncia na calçada e transferência de dívida eleitoral em tempo real. Agora resta saber se Geovanne aceita a herança — ou se vai convocar o busto da praça para esclarecer a situação.',
     ],
     editorNote:
@@ -79,7 +79,7 @@ export const ARTICLES: Article[] = [
         author: 'Naldo Motos',
         bairro: 'Vila Popular',
         timeAgo: 'há 1 min',
-        text: 'O “É o que?” do Geovanne ali nos bastidores merece prêmio de cinema nacional kkkkkk essa eleição nunca mais acaba!',
+        text: 'O “Como é que é a história?” do Geovanne ali nos bastidores merece prêmio de cinema nacional kkkkkk essa eleição nunca mais acaba!',
         likes: 10385,
       },
     ],
