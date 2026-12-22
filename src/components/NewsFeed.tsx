@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clock, MapPin, MessageSquare, ArrowRight, Volume2 } from 'lucide-react';
+import { Clock, MapPin, MessageSquare, ArrowRight, Video, Volume2 } from 'lucide-react';
 import { BAIRROS } from '../data/articles';
 import type { Article, BairroName } from '../types/news';
 
@@ -113,6 +113,12 @@ export const NewsFeed: React.FC<NewsFeedProps> = ({
                       <span className="text-[10px] font-black uppercase bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded inline-flex items-center gap-1">
                         <Volume2 className="w-3 h-3 text-[#C4161C]" />
                         Áudio
+                      </span>
+                    )}
+                    {article.video && (
+                      <span className="text-[10px] font-black uppercase bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded inline-flex items-center gap-1">
+                        <Video className="w-3 h-3 text-[#C4161C]" />
+                        Vídeo
                       </span>
                     )}
                     <span className="text-gray-300">•</span>

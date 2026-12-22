@@ -10,6 +10,7 @@ import {
   ThumbsUp,
   Laugh,
   Sparkles,
+  Video,
   Volume2,
 } from 'lucide-react';
 import type { Article, ArticleComment, BairroName } from '../types/news';
@@ -162,33 +163,68 @@ export const ArticleDetail: React.FC<ArticleDetailProps> = ({
             </button>
           </div>
 
-          {/* Feature Photo */}
-          <figure className="my-6">
-            <div
-              className={
-                article.imagePortrait
-                  ? 'max-w-sm mx-auto rounded-lg overflow-hidden border border-gray-200 bg-gray-100'
-                  : 'rounded-lg overflow-hidden border border-gray-200 bg-gray-100 aspect-16/9'
-              }
-            >
-              <img
-                src={article.image}
-                alt={article.title}
+          {/* Feature Media (Video or Photo) */}
+          {article.video ? (
+            <figure className="my-6">
+              <div className="rounded-lg border-2 border-[#C4161C]/30 bg-[#1F1F1F] text-white overflow-hidden shadow-sm">
+                <div className="bg-[#C4161C] px-4 py-2 flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider">
+                    <Video className="w-4 h-4" />
+                    {article.video.title}
+                  </span>
+                  <span className="text-[10px] font-bold uppercase bg-black/30 px-2 py-0.5 rounded-full shrink-0">
+                    Vídeo Exclusivo
+                  </span>
+                </div>
+                <div className="p-3 sm:p-4 flex justify-center bg-black">
+                  <video
+                    controls
+                    playsInline
+                    preload="metadata"
+                    poster={article.video.poster ?? article.image}
+                    className={
+                      article.video.portrait
+                        ? 'max-h-[540px] w-auto max-w-full rounded bg-black'
+                        : 'w-full rounded bg-black'
+                    }
+                  >
+                    <source src={article.video.src} type="video/mp4" />
+                    Seu navegador não suporta reprodução de vídeo.
+                  </video>
+                </div>
+              </div>
+              <figcaption className="mt-2 text-xs text-gray-500 italic text-center">
+                {article.video.caption ?? article.imageCaption} — Vídeo: Plantão Noturno / O Papoco
+              </figcaption>
+            </figure>
+          ) : (
+            <figure className="my-6">
+              <div
                 className={
                   article.imagePortrait
-                    ? 'w-full h-auto object-cover'
-                    : 'w-full h-full object-cover object-top'
+                    ? 'max-w-sm mx-auto rounded-lg overflow-hidden border border-gray-200 bg-gray-100'
+                    : 'rounded-lg overflow-hidden border border-gray-200 bg-gray-100 aspect-16/9'
                 }
-              />
-            </div>
-            <figcaption
-              className={`mt-2 text-xs text-gray-500 italic ${
-                article.imagePortrait ? 'text-center' : ''
-              }`}
-            >
-              {article.imageCaption} — Foto: Arquivo Imaginário / O Papoco
-            </figcaption>
-          </figure>
+              >
+                <img
+                  src={article.image}
+                  alt={article.title}
+                  className={
+                    article.imagePortrait
+                      ? 'w-full h-auto object-cover'
+                      : 'w-full h-full object-cover object-top'
+                  }
+                />
+              </div>
+              <figcaption
+                className={`mt-2 text-xs text-gray-500 italic ${
+                  article.imagePortrait ? 'text-center' : ''
+                }`}
+              >
+                {article.imageCaption} — Foto: Arquivo Imaginário / O Papoco
+              </figcaption>
+            </figure>
+          )}
 
           {/* Leaked Audio Player */}
           {article.audio && (

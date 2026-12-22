@@ -27,6 +27,64 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '85',
+    slug: 'reviravolta-presidente-adriano-renuncia-mandato-indica-geovanne-como-sucessor',
+    title:
+      'REVIRAVOLTA! Presidente Adriano renuncia mandato, indica Geovanne como seu sucessor e afirma: “As promessas serão cumpridas!”',
+    subtitle:
+      'Em pronunciamento de madrugada na frente da Chapa Quente, campeão do 10 a 9 passa a faixa antes da meia-noite; Geovanne, que acompanhava tudo nos bastidores, se surpreende: “É o que?”',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-22T00:02:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de pronunciamento oficial',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-renuncia-mandato-indica-geovanne.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'De capuz azul em frente à fachada da Lanchonete Chapa Quente, Adriano O Poderoso faz pronunciamento histórico renunciando ao mandato logo após vencer no dominó por 10 a 9.',
+    video: {
+      title: 'Pronunciamento completo de renúncia e reação nos bastidores',
+      src: '/video/adriano-renuncia-indica-geovanne.mp4',
+      poster: '/images/adriano-renuncia-mandato-indica-geovanne.jpg',
+      portrait: true,
+      caption:
+        'Em vídeo exclusivo gravado na calçada da Lanchonete Chapa Quente, Adriano anuncia a renúncia, indica Geovanne como sucessor e garante: “As promessas serão cumpridas!”.',
+    },
+    featured: 'hero',
+    breaking: true,
+    views: 894320,
+    content: [
+      'REVIRAVOLTA HISTÓRICA NA MADRUGADA! Menos de uma hora depois de vencer a maratona de dominó por 10 a 9 e enfrentar até ameaça de expulsão no grupo “Dominó chapa quente”, o presidente eleito Adriano O Poderoso (Nº 31 — MPM) chocou Monteiro ao renunciar ao mandato em vídeo gravado em frente à Lanchonete Chapa Quente.',
+      'Com o capuz do casaco azul erguido e postura solene diante do letreiro desbotado da lanchonete, Adriano não apenas abriu mão do cargo recém-conquistado — como também indicou ninguém menos que seu rival derrotado, Geovanne (Geovanni Jr, Nº 66 — ODL), como o seu sucessor oficial.',
+      'Para encerrar o pronunciamento deixando o peso das cobranças bem claro para a nova gestão, o agora ex-presidente cravou a frase que já entrou para a história da política de calçada: “As promessas serão cumpridas!”',
+      'Nos bastidores, acompanhando o discurso direto de cima da moto no estacionamento, Geovanne foi pego totalmente de surpresa com a nomeação relâmpago — e soltou a reação mais sincera da noite: “É o que?”',
+      'Em menos de 48 horas, a eleição da Chapa Quente entregou empate nas urnas (6 a 6), virada no dominó (1 a 0, 2 a 1, 5 a 5, 9 a 9 e 10 a 9), tentativa de golpe pelo WhatsApp, renúncia na calçada e transferência de dívida eleitoral em tempo real. Agora resta saber se Geovanne aceita a herança — ou se vai convocar o busto da praça para esclarecer a situação.',
+    ],
+    editorNote:
+      'A equipe de O Papoco registra que a planilha de cobrança das promessas de campanha acabou de ser redirecionada automaticamente para o novo sucessor — embora Geovanne siga sem entender como virou presidente depois de perder por 10 a 9.',
+    comments: [
+      {
+        id: 'c85-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'O CARA GANHOU NO DOMINÓ, SOFREU AMEAÇA DE GOLPE, RENUNCIOU E JOGOU AS PROMESSAS NO COLO DO GEOVANNE!! Gênio incompreendido kkkkk',
+        likes: 11240,
+      },
+      {
+        id: 'c85-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'O “É o que?” do Geovanne ali nos bastidores merece prêmio de cinema nacional kkkkkk essa eleição nunca mais acaba!',
+        likes: 10385,
+      },
+    ],
+  },
+  {
     id: '84',
     slug: 'golpe-ditador-se-revolta-com-derrota-e-ameaca-tirar-adriano-do-grupo',
     title:
@@ -37,14 +95,14 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-21T23:17:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Ontem, às 23:17',
     readTime: '1 min de crise institucional',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
     image: '/images/golpe-ditador-ameaca-remover-adriano.jpg',
     imageCaption:
       'Flagrante exclusivo no celular mostra o exato instante em que a tela de confirmação “Remover Adriano do grupo ‘Dominó chapa quente’?” surge aberta com o dedo próximo ao botão vermelho “Remover”.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 718490,
     content: [
@@ -86,7 +144,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-21T23:16:00-03:00',
-    displayDate: 'Hoje, às 23:16',
+    displayDate: 'Ontem, às 23:16',
     readTime: '2 min de ressaca eleitoral',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -143,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Mãos em movimento acelerado embaralham as pedras azuis sobre a mesa branca da Lanchonete Chapa Quente para a última e decisiva partida: 9 a 9, quem vencer leva a eleição.',
-    featured: 'secondary',
     breaking: true,
     views: 519240,
     content: [

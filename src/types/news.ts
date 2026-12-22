@@ -49,6 +49,13 @@ export interface Article {
     mp3Src?: string;
     transcript?: string;
   };
+  video?: {
+    title: string;
+    src: string;
+    poster?: string;
+    portrait?: boolean;
+    caption?: string;
+  };
   featured?: 'hero' | 'secondary';
   breaking?: boolean;
   views: number;
