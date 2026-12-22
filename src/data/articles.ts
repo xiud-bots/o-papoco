@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '86',
+    slug: 'desespero-ditador-geovanne-teme-cobrancas-de-promessas-e-impede-eleitores-de-se-manifestar',
+    title:
+      'DESESPERO! Ditador Geovanne teme cobranças de promessas de campanha feitas por Adriano e impede os eleitores de se manifestar',
+    subtitle:
+      'Após link da renúncia repercutir no grupo “Dominó chapa quente” com direito a “A ditadura continua”, configuração do WhatsApp é fechada para permitir apenas mensagens de admins.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-22T15:20:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de censura de zap',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/ditador-geovanne-silencia-grupo-chapa-quente.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Print do grupo “Dominó chapa quente” registra o exato momento em que o chat é trancado com o aviso: “Você mudou as configurações deste grupo para permitir que somente admins enviem mensagens ao grupo.”',
+    featured: 'hero',
+    breaking: true,
+    views: 963410,
+    content: [
+      'O primeiro ato oficial do novo governo não foi obra na praça nem reforma do dominó — foi cadeado no WhatsApp! Tomado pelo desespero diante das possíveis cobranças pelas promessas de campanha herdadas de Adriano O Poderoso (Nº 31 — MPM), o ditador Geovanne (Geovanni Jr, Nº 66 — ODL) trancou o grupo “Dominó chapa quente” e impediu os eleitores de se manifestar.',
+      'A crise escalou logo na madrugada desta terça-feira (22), minutos depois de o link da matéria de O Papoco sobre a renúncia histórica cair no chat às 00h09. A repercussão foi imediata: risadas, figurinhas, vídeo de reação e o desabafo profético de um eleitor que resumiu o clima em três palavras: “A ditadura continua”.',
+      'Não deu outra. No print exclusivo que circula em Monteiro, o aviso oficial do aplicativo aparece cravado no rodapé da conversa: “Você mudou as configurações deste grupo para permitir que somente admins enviem mensagens ao grupo.” — encerrando qualquer tentativa popular de cobrar o busto da praça, a renovação das quartas-feiras ou explicações sobre a sucessão relâmpago.',
+      'Para os analistas de calçada, o movimento confirma que a frase final de Adriano no pronunciamento de renúncia (“As promessas serão cumpridas!”) atingiu o alvo em cheio: sem conseguir responder como virou sucessor após perder por 10 a 9, a saída encontrada foi silenciar a plateia.',
+      'Enquanto os eleitores aguardam a reabertura democrática do grupo — ou o surgimento de um grupo clandestino de oposição na calçada —, o plantão sem credibilidade de O Papoco permanece de olho para ver se a censura vai durar mais que o mandato do presidente anterior.',
+    ],
+    editorNote:
+      'A redação de O Papoco avisa que continua enviando as cobranças das promessas de campanha normalmente — mesmo que o único canal aberto agora seja o grito na porta da Lanchonete Chapa Quente.',
+    comments: [
+      {
+        id: 'c86-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'TRANCAR O GRUPO PRA NÃO OUVIR COBRANÇA DO BUSTO DA PRAÇA É O AUGE!! kkkkkk o primeiro decreto do novo ditador foi o silêncio!',
+        likes: 12480,
+      },
+      {
+        id: 'c86-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Um eleitor mandou “A ditadura continua” à 00:16 e antes de amanhecer já tava todo mundo mudo no zap kkkkk profeta demais!',
+        likes: 11892,
+      },
+    ],
+  },
+  {
     id: '85',
     slug: 'reviravolta-presidente-adriano-renuncia-mandato-indica-geovanne-como-sucessor',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-22T00:02:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:02',
     readTime: '1 min de pronunciamento oficial',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -53,7 +103,7 @@ export const ARTICLES: Article[] = [
       caption:
         'Em vídeo exclusivo gravado na calçada da Lanchonete Chapa Quente, Adriano anuncia a renúncia, indica Geovanne como sucessor e garante: “As promessas serão cumpridas!”.',
     },
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 894320,
     content: [
@@ -152,7 +202,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Com a pedra azul 3-1 erguida na mão direita e a mão esquerda na testa em puro desespero, Adriano O Poderoso celebra — ou lamenta — a vitória por 10 a 9 que transformou promessas de campanha em obrigação oficial.',
-    featured: 'secondary',
     breaking: true,
     views: 642180,
     content: [
