@@ -27,6 +27,300 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '84',
+    slug: 'golpe-ditador-se-revolta-com-derrota-e-ameaca-tirar-adriano-do-grupo',
+    title:
+      'GOLPE! Ditador se revolta com derrota e ameaça tirar Adriano do grupo',
+    subtitle:
+      'Apenas um minuto após o 10 a 9 na mesa da Chapa Quente, tela de administrador já aparece aberta na confirmação “Remover Adriano do grupo ‘Dominó chapa quente’?” com o polegar em prontidão.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-21T23:17:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de crise institucional',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/golpe-ditador-ameaca-remover-adriano.jpg',
+    imageCaption:
+      'Flagrante exclusivo no celular mostra o exato instante em que a tela de confirmação “Remover Adriano do grupo ‘Dominó chapa quente’?” surge aberta com o dedo próximo ao botão vermelho “Remover”.',
+    featured: 'hero',
+    breaking: true,
+    views: 718490,
+    content: [
+      'A transição pacífica durou exatamente sessenta segundos! Mal acabou o drama do 10 a 9 na mesa branca da Lanchonete Chapa Quente e a eleição do grupo “Dominó chapa quente” entrou em estado de alerta máximo: GOLPE! Revoltado com a derrota na última pedra, o ditador ameaçou expulsar o recém-eleito Adriano O Poderoso (Nº 31 — MPM) do próprio grupo.',
+      'No flagrante exclusivo obtido pela redação às 23h17 desta segunda-feira (21), a tela do celular aparece aberta diretamente na aba de membros (12 participantes) com a janela de confirmação pronta para ser disparada: “Remover Adriano do grupo ‘Dominó chapa quente’?”.',
+      'Logo abaixo do aviso, o botão vermelho “Remover” brilha perigosamente a poucos milímetros do polegar direito do administrador — uma cena que deixou até os mais experientes comentaristas de calçada sem saber se riem ou acionam o tribunal da cadeira branca.',
+      'A ironia fica ainda maior porque o perfil de Adriano ainda ostenta o recado de campanha “Vote 31” mesmo depois de já ter derrotado Geovane (Geovanni Jr, Nº 66 — ODL) na morte súbita do dominó — e de ter saído da mesa com a mão na testa preocupado com as promessas que teria de cumprir.',
+      'Resta saber se o clique no botão vermelho será consumado ou se a crise institucional será encerrada antes da meia-noite. Até lá, o plantão de O Papoco segue de olho no celular do ditador para saber se o campeão vai perder o mandato antes mesmo de receber a chave de admin.',
+    ],
+    editorNote:
+      'O Papoco esclarece que nunca viu uma transição de poder passar de “vitória amarga” para “tentativa de impeachment via WhatsApp” em menos de dois minutos. Seguiremos em plantão até a poeira baixar.',
+    comments: [
+      {
+        id: 'c84-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'NEM DEU TEMPO DE COMEMORAR O 10 A 9 E JÁ VEIO O GOLPE!! kkkkkk o dedo literalmente do lado do botão “Remover”!',
+        likes: 9410,
+      },
+      {
+        id: 'c84-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Se tirar o campeão do grupo vai ser o maior plot twist da história da Chapa Quente! Chama o mediador do debate urgente!!',
+        likes: 8732,
+      },
+    ],
+  },
+  {
+    id: '83',
+    slug: 'vitoria-amarga-adriano-vence-disputa-no-domino-por-10-a-9-e-se-desespera-com-promessas-da-campanha',
+    title:
+      'Vitória amarga! Adriano vence disputa no dominó por 10 a 9 e se desespera com as promessas da campanha',
+    subtitle:
+      'Após fechar a maratona épica contra Geovane na última partida na Chapa Quente, novo presidente do grupo “Dominó chapa quente” leva a mão à testa com a pedra decisiva na mão.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-21T23:16:00-03:00',
+    displayDate: 'Hoje, às 23:16',
+    readTime: '2 min de ressaca eleitoral',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/adriano-vitoria-amarga-10-a-9.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Com a pedra azul 3-1 erguida na mão direita e a mão esquerda na testa em puro desespero, Adriano O Poderoso celebra — ou lamenta — a vitória por 10 a 9 que transformou promessas de campanha em obrigação oficial.',
+    featured: 'secondary',
+    breaking: true,
+    views: 642180,
+    content: [
+      'Acabou a novela — e começou o desespero! Na noite histórica desta segunda-feira (21), Adriano O Poderoso (Nº 31 — MPM) venceu Geovane (Geovanni Jr, Nº 66 — ODL) por 10 a 9 na última e dramática partida de dominó na Lanchonete Chapa Quente, encerrando de vez a eleição do grupo “Dominó chapa quente”.',
+      'Mas o clima da foto oficial do campeão está longe de parecer festa da vitória. Sentado diante da mesa branca sob a luz do poste, Adriano aparece com a pedra azul da decisão (um 3-1) erguida na mão direita e a outra mão espalmada na testa, em cena digna de quem acabou de perceber que agora vai ter que cumprir tudo o que prometeu.',
+      'A jornada até o 10 a 9 parecia interminável: empate de 6 a 6 nas urnas de domingo, 1 a 0 para Geovane, virada de 2 a 1 para Adriano, empate na metade (5 a 5), sufoco máximo no 9 a 9 e morte súbita na última mão antes de a eleição finalmente ganhar um vencedor.',
+      'Só que junto com a faixa simbólica de presidente e administrador do grupo veio a conta salgada das promessas de campanha: o novo busto com o próprio rosto na praça (que já começou com chapéu branco), a rotina renovada do dominó na quarta-feira, a cobrança pelas “listas democráticas” e a eterna fiscalização dos eleitores que não esquecem uma vírgula — nem as dívidas de lanche.',
+      'Vitória amarga ou alívio tardio, o fato é que a eleição da Chapa Quente finalmente acabou — e o mandato já começa com o presidente eleito tentando entender se dá tempo de voltar para a garupa da Titan como ajudante de motoboy antes que chegue a primeira cobrança.',
+    ],
+    editorNote:
+      'A redação sem credibilidade de O Papoco parabeniza Adriano O Poderoso pelo 10 a 9 e avisa que já abriu a planilha oficial para cobrar cada promessa de campanha a partir de amanhã às 8h.',
+    comments: [
+      {
+        id: 'c83-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'GANHOU POR 10 A 9 E A CARA É DE QUEM PERDEU!! kkkkkk caiu a ficha que agora tem que entregar o busto na praça e pagar a conta da campanha!',
+        likes: 8140,
+      },
+      {
+        id: 'c83-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Que final histórica na Chapa Quente! 6 a 6 na urna, 9 a 9 na mesa e 10 a 9 no terno e ás! Parabéns Presidente Adriano — e boa sorte com as promessas kkkkk',
+        likes: 7325,
+      },
+    ],
+  },
+  {
+    id: '82',
+    slug: '9-a-9-desempate-decisivo-sera-na-ultima-partida-de-domino',
+    title: '9 a 9! Desempate decisivo será na última partida na Chapa Quente',
+    subtitle:
+      'Depois do 6 a 6 nas urnas e do 5 a 5 na metade da série, Adriano O Poderoso e Geovane levam a eleição para o tudo ou nada: quem fizer o 10º ponto leva tudo.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-21T23:11:00-03:00',
+    displayDate: 'Hoje, às 23:11',
+    readTime: '1 min de tudo ou nada',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/decisao-domino-9-a-9-ultima-partida.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Mãos em movimento acelerado embaralham as pedras azuis sobre a mesa branca da Lanchonete Chapa Quente para a última e decisiva partida: 9 a 9, quem vencer leva a eleição.',
+    featured: 'secondary',
+    breaking: true,
+    views: 519240,
+    content: [
+      'Aconteceu o que parecia roteiro de novela! A profecia de calçada virou realidade na noite desta segunda-feira (21): 9 a 9 na mesa da Lanchonete Chapa Quente! O desempate definitivo entre Adriano O Poderoso (Nº 31 — MPM) e Geovane (Geovanni Jr, Nº 66 — ODL) será decidido na última partida.',
+      'Não teve jeito: nem as urnas de domingo (6 a 6), nem a vantagem inicial de Geovane (1 a 0), nem a virada de Adriano (2 a 1), nem o equilíbrio da metade do caminho (5 a 5) foram suficientes para separar os dois rivais antes do limite absoluto do placar.',
+      'No registro exclusivo feito direto sobre a mesa branca, o clima de final histórica fica estampado no borrão das duas mãos embaralhando às pressas as pedras azuis viradas para baixo para preparar o derradeiro round.',
+      'Agora não existe margem de erro, revanche de calçada nem segunda chance: a próxima mão é a eleição inteira em cima de sete pedras. Quem chegar ao 10º ponto vence a disputa; quem perder dá adeus à candidatura.',
+      'A redação sem credibilidade de O Papoco segura o fôlego e permanece de plantão colada na mesa branca para cravar, nos próximos minutos, o vencedor definitivo da eleição mais longa — e empatada — da história de Monteiro.',
+    ],
+    editorNote:
+      'A redação bem que avisou no 5 a 5: empatou em 9 a 9 e agora não tem mais copo plástico que aguente. Segurem as cadeiras que a próxima batida define o presidente.',
+    comments: [
+      {
+        id: 'c82-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: '9 A 9!! EU NÃO ACREDITO! 6 a 6 na urna, 5 a 5 na metade e agora 9 a 9 na última pedra! Meu coração não aguenta kkkkk',
+        likes: 6420,
+      },
+      {
+        id: 'c82-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Olha a velocidade desse embaralhar na foto!! Agora é morte súbita na Chapa Quente, quem piscar perde a presidência!',
+        likes: 5718,
+      },
+    ],
+  },
+  {
+    id: '81',
+    slug: '5-a-5-jogo-empata-na-metade-da-meta-da-vitoria-na-decisao-de-domino',
+    title:
+      '5 a 5! Jogo empata exatamente na metade da meta da vitória na Chapa Quente',
+    subtitle:
+      'Nem Adriano nem Geovane conseguem desgarrar no placar que vai até 10: tensão sobe na mesa branca com meio copo de refrigerante, mãos entrelaçadas e empate absoluto.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-21T22:54:00-03:00',
+    displayDate: 'Hoje, às 22:54',
+    readTime: '1 min de tensão na mesa',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/decisao-domino-5-a-5-empate.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Com as pedras azuis espalhadas após mais uma mão disputada e as mãos entrelaçadas de tensão no outro lado da mesa, a decisão empata em 5 a 5 na metade do caminho para o 10.',
+    breaking: true,
+    views: 467530,
+    content: [
+      'A sina do empate não larga essa eleição! Depois do 6 a 6 histórico nas urnas do grupo “Dominó chapa quente”, o placar agora trava exatamente na metade da meta da vitória: 5 a 5 na mesa da Lanchonete Chapa Quente!',
+      'Perto das 23h desta segunda-feira (21), nem Adriano O Poderoso (Nº 31 — MPM) nem Geovane (Geovanni Jr, Nº 66 — ODL) conseguiram abrir vantagem definitiva na corrida até 10 pontos. Do 1 a 0 inicial para Geovane à virada rápida de 2 a 1 para Adriano, o duelo foi ponto lá, ponto cá até alcançar o equilíbrio absoluto.',
+      'O registro exclusivo da redação retrata bem o clima da mesa branca: pedras azuis enfileiradas no centro, um copo plástico com refrigerante pela metade no canto e o adversário de mãos entrelaçadas, concentrado, medindo cada movimento antes do próximo round.',
+      'Chegar em 5 a 5 significa que tudo começa do zero — só que agora com o cansaço da noite, a calçada em silêncio tenso e a pressão multiplicada. Quem vencer cinco rodadas primeiro leva a eleição e enterra a candidatura do rival.',
+      'Enquanto os dois lados respiram fundo para a segunda metade da batalha, o plantão de O Papoco segue de pé na Chapa Quente esperando para ver quem vai quebrar a igualdade e disparar rumo ao 10º ponto.',
+    ],
+    editorNote:
+      'Especialistas de calçada consultados pela redação alertam: se empatar de novo em 9 a 9, vai faltar refrigerante no copo plástico e coração para os dois lados da mesa.',
+    comments: [
+      {
+        id: 'c81-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: '6 a 6 na urna e agora 5 a 5 no dominó!! Essa eleição tem alergia a vencedor, pelo amor de Deus kkkkk',
+        likes: 5890,
+      },
+      {
+        id: 'c81-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'As mãos cruzadas ali na foto dizem tudo kkkkk clima de final de Copa do Mundo na mesa da Chapa Quente!',
+        likes: 4932,
+      },
+    ],
+  },
+  {
+    id: '80',
+    slug: '2-a-1-adriano-vira-o-placar-na-decisao-de-domino',
+    title: '2 a 1! Adriano vira o placar na decisão de dominó da Chapa Quente',
+    subtitle:
+      'Em resposta imediata ao 1 a 0 inicial de Geovane, candidato do MPM vence duas seguidas na mesa branca e assume a liderança na corrida até 10 pontos.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-21T22:30:00-03:00',
+    displayDate: 'Hoje, às 22:30',
+    readTime: '1 min de plantão na mesa',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-1-a-0-decisao-domino.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Mesa branca da Lanchonete Chapa Quente segue pegando fogo na noite desta segunda-feira: após sair perdendo por 1 a 0, Adriano O Poderoso vira para 2 a 1 na série até 10.',
+    breaking: true,
+    views: 438910,
+    content: [
+      'A vantagem durou menos que um pedido na chapa! Apenas cinco minutos depois de Geovane (Geovanni Jr, Nº 66 — ODL) abrir o placar com 1 a 0, Adriano O Poderoso (Nº 31 — MPM) mostrou reação fulminante na mesa da Lanchonete Chapa Quente e virou o jogo: 2 a 1!',
+      'Sem dar tempo para a torcida adversária comemorar o primeiro ponto, Adriano emplacou a virada na disputa que vale as próprias candidaturas após o empate histórico de 6 a 6 na eleição do grupo “Dominó chapa quente”.',
+      'O ritmo acelerado confirma o que os comentaristas de calçada já avisavam desde o início da noite desta segunda-feira (21): na maratona até 10, qualquer vacilo muda o placar — e o jogo já virou teste de nervo tanto para os candidatos quanto para quem tenta acompanhar cada rodada.',
+      'Com 2 a 1 no marcador, agora é Geovane quem precisa correr atrás para empatar e evitar que Adriano embale uma sequência perigosa rumo ao décimo ponto decisivo.',
+      'O Papoco segue colado na mesa branca trazendo a atualização instantânea direto da calçada da Chapa Quente. Não pisque que a próxima pedra pode mudar tudo de novo!',
+    ],
+    editorNote:
+      'A redação sem credibilidade de O Papoco registra que o placar anda mudando mais rápido do que a gente consegue digitar a manchete — seguimos de olho em cada batida na mesa até alguém cravar o 10º ponto.',
+    comments: [
+      {
+        id: 'c80-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'NEM ESFRIOU O 1 A 0 E O HOMEM JÁ VIROU PRA 2 A 1!! Isso aí é mais emocionante que final de campeonato kkkkk',
+        likes: 5340,
+      },
+      {
+        id: 'c80-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'Nesse ritmo de uma notícia a cada 5 minutos vai ter mais matéria hoje do que pedra no dominó! Bora ver quem fecha o 10!',
+        likes: 4612,
+      },
+    ],
+  },
+  {
+    id: '79',
+    slug: '1-a-0-geovane-sai-na-frente-em-decisao-de-domino-placar-vai-ate-10',
+    title:
+      '1 a 0! Geovane sai na frente em decisão de dominó; placar vai até 10',
+    subtitle:
+      'Na mesa da Lanchonete Chapa Quente, candidato larga em vantagem sobre Adriano O Poderoso na série decisiva que vai definir as candidaturas após o empate histórico de 6 a 6.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-21T22:25:00-03:00',
+    displayDate: 'Hoje, às 22:25',
+    readTime: '2 min de pedra na mesa',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/geovane-1-a-0-decisao-domino.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Pedras azuis alinhadas na mesa branca da Lanchonete Chapa Quente marcam o primeiro ponto da noite na decisão que vai até 10.',
+    breaking: true,
+    views: 412860,
+    content: [
+      'A bola — ou melhor, a pedra — finalmente rolou na Lanchonete Chapa Quente! Na noite desta segunda-feira (21), logo após as 22:00, começou a tão aguardada decisão de dominó que vai definir o destino das candidaturas após o empate de 6 a 6 na eleição do grupo “Dominó chapa quente”. E o primeiro golpe já saiu: 1 a 0 para Geovane!',
+      'Diante da mesa branca lotada de tensão, as pedras azuis se alinharam em duas fileiras no centro enquanto o primeiro ponto era cravado no placar. Com o formato maratona confirmado até 10, Geovane (Geovanni Jr, ODL) larga na frente e joga a pressão para o lado de Adriano O Poderoso (Nº 31 — MPM).',
+      'No registro exclusivo da redação, ainda é possível ver a correria na mesa logo após a definição do round, com as pedras restantes recolhidas às pressas para a próxima mão — sinal claro de que ninguém ali está com tempo a perder nem com paciência para segundo turno tradicional.',
+      'Apesar da vantagem inicial de 1 a 0, os comentaristas de calçada lembram que o caminho até 10 ainda é longo: basta uma sequência ruim, um cálculo errado na contagem ou uma pedra presa na hora errada para o jogo virar completamente antes da meia-noite.',
+      'O Papoco segue em plantão total na calçada da Chapa Quente acompanhando cada mão da disputa. Agora resta saber se Geovane vai disparar rumo ao décimo ponto ou se Adriano já prepara a reação nas próximas rodadas.',
+    ],
+    editorNote:
+      'A reportagem de O Papoco manteve a câmera a uma distância segura da mesa branca para não atrapalhar a batida das pedras nem ser convocada como mesária de emergência no placar que vai até 10.',
+    comments: [
+      {
+        id: 'c79-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: '1 a 0 logo de cara!! Se o jogo vai até 10, prepara o café porque a madrugada na Chapa Quente vai ser longa kkkkk',
+        likes: 4980,
+      },
+      {
+        id: 'c79-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Vai até 10 mesmo?! Com esse ritmo aí a eleição só acaba junto com o horário de verão da calçada! Bora Adriano, reage!',
+        likes: 4105,
+      },
+    ],
+  },
+  {
     id: '78',
     slug: 'decide-no-domino-apos-empate-na-eleicao-candidatos-apostam-candidaturas-na-chapa-quente',
     title:
@@ -37,7 +331,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-21T00:08:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 00:08',
     readTime: '2 min de mesa e pedra virada',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +339,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Frente a frente e de punhos erguidos diante da parede da Lanchonete Chapa Quente, Adriano O Poderoso e Geovanni Jr selam o desafio que vai decidir no dominó o destino das candidaturas.',
-    featured: 'hero',
     breaking: true,
     views: 389420,
     content: [
@@ -95,7 +388,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Com mochila preta nas costas, chinelo no pé e celular pronto para confirmar o endereço, Adriano O Poderoso estreia na garupa como ajudante de motoboy na noite de Monteiro.',
-    featured: 'secondary',
     breaking: true,
     views: 356280,
     content: [
@@ -153,7 +445,6 @@ export const ARTICLES: Article[] = [
         portrait: true,
       },
     ],
-    featured: 'secondary',
     breaking: true,
     views: 334920,
     content: [
