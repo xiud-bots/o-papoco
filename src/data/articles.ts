@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '87',
+    slug: 'flagrado-na-concorrencia-apoiador-de-adriano-fotografado-por-paparazzis-em-estabelecimento-rival',
+    title:
+      'Flagrado na concorrência! Apoiador de Adriano é fotografado por paparazzis em estabelecimento rival',
+    subtitle:
+      'Registrado na noite desta terça-feira (22) diante do balcão da Master Burguer — e fazendo sinal de positivo para a lente —, aliado acende alerta vermelho: situação e oposição temem pronunciamento no grupo.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-22T23:32:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de crise diplomática',
+    author: 'Claudete Sem Fonte',
+    authorRole: 'Setorista de Calçada',
+    image: '/images/apoiador-adriano-flagrado-concorrencia-master-burguer.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Sem demonstrar o menor arrependimento, apoiador de Adriano O Poderoso ergue o polegar em frente ao balcão iluminado da Master Burguer durante flagra noturno de paparazzis na noite desta terça-feira.',
+    featured: 'hero',
+    breaking: true,
+    views: 1024830,
+    content: [
+      'BOMBA NOS BASTIDORES DA CHAPA! A noite desta terça-feira (22) ganhou um novo capítulo de alta tensão diplomática em Monteiro: um apoiador de Adriano O Poderoso (Nº 31 — MPM) foi flagrado por paparazzis dentro de um estabelecimento da concorrência direta — a hamburgueria Master Burguer.',
+      'No registro exclusivo feito da calçada entre cadeiras pretas empilhadas, o aliado aparece bem à vontade diante do balcão iluminado da rival, vestindo camisa de time e bermuda escura, e ainda mandou um sonoro sinal de positivo direto para a câmera, sob o olhar atento do atendente e ao lado de outros presentes circulando com pedidos e mochilas de entrega.',
+      'A foto caiu como uma bomba tanto no QG de Adriano quanto nos bastidores do atual comando de Geovanne (Geovanni Jr, Nº 66 — ODL). Segundo fontes sem nenhuma credibilidade, situação e oposição agora compartilham o mesmo receio: um eventual pronunciamento explosivo no grupo “Dominó chapa quente” — caso o cadeado do chat seja finalmente aberto.',
+      'Nos corredores de calçada, ninguém sabe ainda se a visita à concorrência foi apenas fome de fim de noite, missão secreta de degustação técnica ou um sinal político de rompimento com o tradicional lanche da Lanchonete Chapa Quente após a renúncia da madrugada.',
+      'Enquanto os dois lados ensaiam notas de esclarecimento sem confirmar se o apoiador vai voltar à mesa oficial na quarta-feira, o plantão de O Papoco segue de plantão na calçada — de olho em cada lanche pedido fora de território homologado.',
+    ],
+    editorNote:
+      'O Papoco tentou ouvir o apoiador sobre o que ele pediu na Master Burguer e se o sinal de positivo foi para o sanduíche ou para a lente dos paparazzis, mas até o fechamento desta edição ele seguia mastigando em silêncio.',
+    comments: [
+      {
+        id: 'c87-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'TRAIÇÃO CULINÁRIA AO VIVO!! E o homem ainda fez joinha pra foto dos paparazzis na frente do balcão da concorrência kkkkk',
+        likes: 13140,
+      },
+      {
+        id: 'c87-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Quero ver o ditador abrir o grupo agora só pra ouvir esse pronunciamento! Situação e oposição tremendo ao mesmo tempo kkkkk',
+        likes: 12055,
+      },
+    ],
+  },
+  {
     id: '86',
     slug: 'desespero-ditador-geovanne-teme-cobrancas-de-promessas-e-impede-eleitores-de-se-manifestar',
     title:
@@ -37,7 +87,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-22T15:20:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 15:20',
     readTime: '1 min de censura de zap',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -45,7 +95,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Print do grupo “Dominó chapa quente” registra o exato momento em que o chat é trancado com o aviso: “Você mudou as configurações deste grupo para permitir que somente admins enviem mensagens ao grupo.”',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 963410,
     content: [
@@ -152,7 +202,6 @@ export const ARTICLES: Article[] = [
     image: '/images/golpe-ditador-ameaca-remover-adriano.jpg',
     imageCaption:
       'Flagrante exclusivo no celular mostra o exato instante em que a tela de confirmação “Remover Adriano do grupo ‘Dominó chapa quente’?” surge aberta com o dedo próximo ao botão vermelho “Remover”.',
-    featured: 'secondary',
     breaking: true,
     views: 718490,
     content: [
