@@ -9,12 +9,27 @@ import { ArticleDetail } from './components/ArticleDetail';
 import { Footer } from './components/Footer';
 import type { BairroName, CategoryId } from './types/news';
 
-function getSlugFromHash(): string | null {
+const DEFAULT_TITLE = 'O Papoco — Notícias sem nenhuma credibilidade | Monteiro - PB';
+
+function getSlugFromLocation(): string | null {
+  const pathname = window.location.pathname;
+  if (pathname.startsWith('/noticia/')) {
+    const raw = pathname.slice('/noticia/'.length).replace(/\/+$/, '').replace(/\.html$/i, '');
+    if (raw) {
+      return decodeURIComponent(raw);
+    }
+  }
   const hash = window.location.hash;
   if (hash.startsWith('#/noticia/')) {
     return decodeURIComponent(hash.replace('#/noticia/', ''));
   }
   return null;
+}
+
+function clearArticleUrl() {
+  if (window.location.pathname.startsWith('/noticia/') || window.location.hash) {
+    window.history.pushState(null, '', '/');
+  }
 }
 
 const HERO_ARTICLE = ARTICLES.find((a) => a.featured === 'hero') ?? ARTICLES[0];
@@ -29,27 +44,37 @@ export function App() {
   const [activeCategory, setActiveCategory] = useState<CategoryId>('todas');
   const [selectedBairro, setSelectedBairro] = useState<BairroName | 'Todos'>('Todos');
   const [searchQuery, setSearchQuery] = useState('');
-  const [activeSlug, setActiveSlug] = useState<string | null>(() => getSlugFromHash());
+  const [activeSlug, setActiveSlug] = useState<string | null>(() => getSlugFromLocation());
 
   useEffect(() => {
-    const onHashChange = () => {
-      setActiveSlug(getSlugFromHash());
+    // Normaliza links antigos com #/noticia/ para /noticia/<slug>
+    if (window.location.hash.startsWith('#/noticia/')) {
+      const slug = decodeURIComponent(window.location.hash.replace('#/noticia/', ''));
+      if (slug) {
+        window.history.replaceState(null, '', `/noticia/${encodeURIComponent(slug)}`);
+      }
+    }
+
+    const onLocationChange = () => {
+      setActiveSlug(getSlugFromLocation());
       window.scrollTo({ top: 0, behavior: 'smooth' });
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+    window.addEventListener('popstate', onLocationChange);
+    window.addEventListener('hashchange', onLocationChange);
+    return () => {
+      window.removeEventListener('popstate', onLocationChange);
+      window.removeEventListener('hashchange', onLocationChange);
+    };
   }, []);
 
   const navigateToArticle = (slug: string) => {
-    window.location.hash = `#/noticia/${encodeURIComponent(slug)}`;
+    window.history.pushState(null, '', `/noticia/${encodeURIComponent(slug)}`);
     setActiveSlug(slug);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const navigateHome = () => {
-    if (window.location.hash) {
-      window.location.hash = '';
-    }
+    clearArticleUrl();
     setActiveSlug(null);
     setActiveCategory('todas');
     setSelectedBairro('Todos');
@@ -58,18 +83,14 @@ export function App() {
   };
 
   const handleSelectCategory = (cat: CategoryId) => {
-    if (window.location.hash) {
-      window.location.hash = '';
-    }
+    clearArticleUrl();
     setActiveSlug(null);
     setActiveCategory(cat);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleSelectBairro = (bairro: BairroName | 'Todos') => {
-    if (window.location.hash) {
-      window.location.hash = '';
-    }
+    clearArticleUrl();
     setActiveSlug(null);
     setSelectedBairro(bairro);
   };
@@ -78,6 +99,10 @@ export function App() {
     () => (activeSlug ? ARTICLES.find((a) => a.slug === activeSlug) ?? null : null),
     [activeSlug],
   );
+
+  useEffect(() => {
+    document.title = activeArticle ? `${activeArticle.title} | O Papoco` : DEFAULT_TITLE;
+  }, [activeArticle]);
 
   const isDefaultCapa =
     activeCategory === 'todas' && selectedBairro === 'Todos' && searchQuery.trim() === '';
@@ -131,7 +156,7 @@ export function App() {
         onSelectCategory={handleSelectCategory}
         onSearchChange={(q) => {
           if (activeSlug) {
-            window.location.hash = '';
+            clearArticleUrl();
             setActiveSlug(null);
           }
           setSearchQuery(q);

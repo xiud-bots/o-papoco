@@ -44,15 +44,25 @@ export const ArticleDetail: React.FC<ArticleDetailProps> = ({
   const [commentText, setCommentText] = useState('');
 
   const handleShare = async () => {
-    const url = window.location.href;
+    const shareUrl = `${window.location.origin}/noticia/${encodeURIComponent(article.slug)}`;
     try {
-      await navigator.clipboard.writeText(url);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2200);
+      await navigator.clipboard.writeText(shareUrl);
     } catch {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2200);
+      const textarea = document.createElement('textarea');
+      textarea.value = shareUrl;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+      } finally {
+        document.body.removeChild(textarea);
+      }
     }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2200);
   };
 
   const handleAddComment = (e: React.FormEvent) => {
