@@ -27,6 +27,63 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '88',
+    slug: 'clima-de-natal-ou-clima-de-ditadura-ditador-kin-geo-vani-ameaca-novo-banimento',
+    title:
+      'Clima de natal ou clima de ditadura? Ditador Kin Geo Vani ameaça novo banimento no período natalino',
+    subtitle:
+      'Em áudio vazado na véspera de Natal, líder do grupo “Dominó chapa quente” decreta censura até sábado e promete uma semana de gancho para quem comentar política.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-24T18:50:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de decreto natalino',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/ditador-kin-geo-vani-natal-ditadura.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'De terno preto, gravata cinza e olhar de gabinete oficial diante do estandarte vermelho, Kin Geo Vani reforça o recado natalino: falou de política no grupo até sábado, é ban na certa.',
+    audio: {
+      title: 'Áudio do decreto natalino de Kin Geo Vani',
+      oggSrc: '/audio/audio-kin-geo-vani-ban-natal.ogg',
+      mp3Src: '/audio/audio-kin-geo-vani-ban-natal.mp3',
+      transcript:
+        'Ói, vou logo dizendo aqui: quem falar de política de hoje até sábado no grupo vai levar ban, viu? Vai levar ban uma semaninha pra ficar pensando na vida no grupo aí, viu?',
+    },
+    featured: 'hero',
+    breaking: true,
+    views: 1189450,
+    content: [
+      'A ceia nem foi para a mesa e o espírito natalino já virou pauta de regime fechado em Monteiro! Na noite desta quinta-feira (24), véspera de Natal, o ditador Kin Geo Vani soltou um novo decreto em áudio no grupo “Dominó chapa quente” ameaçando banimento imediato para qualquer eleitor que ousar comentar política durante o período natalino.',
+      'No recado direto e sem direito a peru de consolação, o líder avisa que o bloqueio temático vale de hoje (24) até sábado (26) — e quem furar o silêncio vai passar sete dias fora do chat: “Vai levar ban uma semaninha pra ficar pensando na vida no grupo aí, viu?”.',
+      'A ofensiva natalina reforça o clima de tensão iniciado no começo da semana, quando o grupo já havia sido trancado apenas para administradores após a repercussão da renúncia de Adriano O Poderoso (Nº 31 — MPM) e da cobrança pelas promessas de campanha herdadas na madrugada.',
+      'Nas calçadas da cidade, eleitores dividem opiniões sobre o decreto: uns juram que a medida serve para garantir uma ceia em paz sem discussão sobre busto na praça ou dominó na quarta-feira; outros cravam que, entre pisca-pisca e aviso de ban, o clima tá mais para ditadura do que para Natal.',
+      'A redação sem credibilidade de O Papoco desejou boas festas à mesa inteira da Lanchonete Chapa Quente e já deixou o alerta no ar: até sábado, quem quiser falar de política vai ter que sussurrar perto do panetone para não passar a virada de semana na geladeira do WhatsApp.',
+    ],
+    editorNote:
+      'O Papoco recomenda aos leitores que, até sábado, limitem as mensagens no grupo a “Feliz Natal”, “onde é o dominó?” e figurinha de cachorro — qualquer menção ao 10 a 9 ou a promessas de campanha pode render sete dias de reflexão forçada.',
+    comments: [
+      {
+        id: 'c88-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: 'FELIZ NATAL DIRETO DO REGIME DE KIN GEO VANI!! kkkkkk nem o Papai Noel escapa do ban se falar do busto da praça antes de sábado!',
+        likes: 14820,
+      },
+      {
+        id: 'c88-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'Uma semaninha de ban “pra ficar pensando na vida” em plena ceia de Natal é a melhor medida provisória do ano kkkkk só falta a foto oficial na sala!',
+        likes: 13605,
+      },
+    ],
+  },
+  {
     id: '87',
     slug: 'flagrado-na-concorrencia-apoiador-de-adriano-fotografado-por-paparazzis-em-estabelecimento-rival',
     title:
@@ -37,7 +94,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-22T23:32:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: '22 dez, às 23:32',
     readTime: '1 min de crise diplomática',
     author: 'Claudete Sem Fonte',
     authorRole: 'Setorista de Calçada',
@@ -45,7 +102,7 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sem demonstrar o menor arrependimento, apoiador de Adriano O Poderoso ergue o polegar em frente ao balcão iluminado da Master Burguer durante flagra noturno de paparazzis na noite desta terça-feira.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 1024830,
     content: [
@@ -87,7 +144,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-22T15:20:00-03:00',
-    displayDate: 'Hoje, às 15:20',
+    displayDate: '22 dez, às 15:20',
     readTime: '1 min de censura de zap',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -137,7 +194,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-22T00:02:00-03:00',
-    displayDate: 'Hoje, às 00:02',
+    displayDate: '22 dez, às 00:02',
     readTime: '1 min de pronunciamento oficial',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -153,7 +210,6 @@ export const ARTICLES: Article[] = [
       caption:
         'Em vídeo exclusivo gravado na calçada da Lanchonete Chapa Quente, Adriano anuncia a renúncia, indica Geovanne como sucessor e garante: “As promessas serão cumpridas!”.',
     },
-    featured: 'secondary',
     breaking: true,
     views: 894320,
     content: [
