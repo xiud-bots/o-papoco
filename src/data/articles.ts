@@ -27,6 +27,56 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '90',
+    slug: 'apos-ameacas-ditador-se-aperta-e-tenta-comprar-apoio-com-nova-caixa-de-domino',
+    title:
+      'Após ameaças de integrantes, Ditador se aperta e tenta comprar apoio com melhorias nos equipamentos de dominó',
+    subtitle:
+      'Nova caixa preta rígida substitui a velha bolsinha azul toda esculhambada e recuperada do lixo, em manobra emergencial de gestão na Lanchonete Chapa Quente.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-28T20:51:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de obra de emergência',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Eleitoral Duvidoso',
+    image: '/images/ditador-nova-caixa-domino.jpg',
+    imagePortrait: true,
+    imageCaption:
+      'Lado a lado na mesa branca da Chapa Quente, a nova caixa preta rígida com desenho de sena em relevo começa a receber as pedras azuis aposentando a velha embalagem esculhambada.',
+    featured: 'hero',
+    breaking: true,
+    views: 1418920,
+    content: [
+      'A pressão das ruas — e do plantão sobre as mensagens apagadas — parece ter finalmente surtido efeito! Pressionado após ameaças e cobranças de integrantes do grupo “Dominó chapa quente”, o ditador Kin Geo Vani se apertou nesta segunda-feira (28) e resolveu tentar comprar apoio popular apostando em melhorias nos equipamentos oficiais de dominó.',
+      'A grande entrega do dia é um upgrade estrutural de respeito: uma nova caixa preta rígida, com tampa estampada com o clássico desenho da sena em relevo, que entra em operação imediatamente para substituir a histórica bolsinha azul — toda esculhambada, amassada e, segundo testemunhas de calçada, literalmente recuperada do lixo.',
+      'No registro exclusivo feito sobre a mesa branca, já é possível ver as pedras azuis migrando do antigo estojo sobrevivente para o novo compartimento preto, num claro gesto de “paz e infraestrutura” depois de dias marcados por cadeado no WhatsApp, ameaça de ban natalino e promessa de revelação bombástica.',
+      'Nos bastidores, porém, o eleitorado segue desconfiado: aliados aplaudem o fim da humilhação logística na hora de guardar o jogo, enquanto a oposição aponta que uma caixa nova não apaga o histórico de censura — nem substitui o aguardado plantão com as mensagens exclusivas que a redação prometeu divulgar na íntegra.',
+      'Enquanto as velhas pedras ganham endereço de luxo, o plantão sem credibilidade de O Papoco segue acompanhando de perto para saber se o pacote de bondades vai acalmar os ânimos da mesa ou se vem mais cobrança por aí.',
+    ],
+    editorNote:
+      'O Papoco parabeniza a aposentadoria digna da antiga caixa azul e confirma que, mesmo com tampa rígida e acabamento fosco, a redação segue firme aguardando o momento certo de soltar as mensagens secretas.',
+    comments: [
+      {
+        id: 'c90-1',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'agora mesmo',
+        text: 'DO LIXO PRO LUXO!! kkkkk bastou O Papoco ameaçar soltar as mensagens apagadas que apareceu caixa preta nova no mesmo dia!',
+        likes: 17120,
+      },
+      {
+        id: 'c90-2',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'há 1 min',
+        text: 'A velha embalagem azul já tava pedindo arrego desde o 10 a 9! Agora quero ver se a obra acaba na caixa ou se vem mesa nova também kkkkk',
+        likes: 15890,
+      },
+    ],
+  },
+  {
     id: '89',
     slug: 'bomba-mensagens-exclusivas-revelam-segredos-ocultos-dos-bastidores',
     title:
@@ -37,14 +87,14 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-28T17:36:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: 'Hoje, às 17:36',
     readTime: '1 min de plantão exclusivo',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Independente Duvidoso',
     image: '/images/bomba-mensagens-exclusivas-bastidores.jpg',
     imageCaption:
       'Arte de plantão de O Papoco antecipa a divulgação do conteúdo inédito obtido pela redação após mensagens serem apagadas mais cedo no grupo “Dominó chapa quente”.',
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 1342780,
     content: [
@@ -151,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Sem demonstrar o menor arrependimento, apoiador de Adriano O Poderoso ergue o polegar em frente ao balcão iluminado da Master Burguer durante flagra noturno de paparazzis na noite desta terça-feira.',
-    featured: 'secondary',
     breaking: true,
     views: 1024830,
     content: [
