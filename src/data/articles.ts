@@ -27,6 +27,55 @@ export const BAIRROS: BairroName[] = [
  */
 export const ARTICLES: Article[] = [
   {
+    id: '89',
+    slug: 'bomba-mensagens-exclusivas-revelam-segredos-ocultos-dos-bastidores',
+    title:
+      'Bomba! Mensagens exclusivas revelam segredos ocultos dos bastidores',
+    subtitle:
+      'Mensagens chocantes apagadas mais cedo no grupo serão reveladas na íntegra em plantão especial; portal reafirma independência e diz não temer banimento nem represália da ditadura.',
+    category: 'politica-calcada',
+    categoryLabel: 'Política de Calçada',
+    bairro: 'Centro',
+    publishedAt: '2026-12-28T17:36:00-03:00',
+    displayDate: 'Agora mesmo',
+    readTime: '1 min de plantão exclusivo',
+    author: 'Redação Sem Filtro',
+    authorRole: 'Plantão Independente Duvidoso',
+    image: '/images/bomba-mensagens-exclusivas-bastidores.jpg',
+    imageCaption:
+      'Arte de plantão de O Papoco antecipa a divulgação do conteúdo inédito obtido pela redação após mensagens serem apagadas mais cedo no grupo “Dominó chapa quente”.',
+    featured: 'hero',
+    breaking: true,
+    views: 1342780,
+    content: [
+      'Atenção, Monteiro! A calmaria pós-Natal acaba de ir pelos ares. A redação de O Papoco teve acesso a um conjunto inédito de mensagens exclusivas que prometem revelar segredos ocultos dos bastidores do grupo “Dominó chapa quente” — e o conteúdo chocante será publicado na íntegra em breve.',
+      'Mais cedo nesta segunda-feira (28), as mensagens foram apagadas às pressas dentro do grupo, acendendo o sinal de alerta entre os membros. Nos bastidores da calçada, o clima é de silêncio tenso: os integrantes temem novos banimentos, represálias e mais um decreto de emergência vindo da cúpula.',
+      'Mas este portal é independente. Este portal não tem medo da ditadura, não recua diante de ameaça de gancho de uma semaninha e não silencia quando o assunto é levar a notícia — mesmo sem nenhuma credibilidade — até o eleitor de Monteiro.',
+      'Aqui, a informação vem em primeiro lugar. Todo o material já está sob posse da equipe, passando pela tradicional checagem de calçada antes de ir ao ar sem cortes para que cada leitor tire suas próprias conclusões.',
+      'Fiquem atentos e deixem as notificações ligadas: a qualquer momento entra no ar o plantão especial de O Papoco onde disponibilizaremos as mensagens na íntegra.',
+    ],
+    editorNote:
+      'O Papoco informa que já salvou cópia de segurança das mensagens fora do alcance de qualquer admin — e reforça que nenhum cadeado no WhatsApp vai impedir o plantão mais aguardado da semana.',
+    comments: [
+      {
+        id: 'c89-1',
+        author: 'Zeca da Banca',
+        bairro: 'Centro',
+        timeAgo: 'agora mesmo',
+        text: '“ESTA MENSAGEM FOI APAGADA” É O NOVO SINAL DE QUE VEM BOMBA!! Solta logo esse plantão que a cidade inteira já tá com a pipoca pronta kkkkk',
+        likes: 16240,
+      },
+      {
+        id: 'c89-2',
+        author: 'Naldo Motos',
+        bairro: 'Vila Popular',
+        timeAgo: 'há 1 min',
+        text: 'O único portal que enfrenta a ditadura do grupo sem medo de levar ban! Traz logo essas mensagens na íntegra!!',
+        likes: 14910,
+      },
+    ],
+  },
+  {
     id: '88',
     slug: 'clima-de-natal-ou-clima-de-ditadura-ditador-kin-geo-vani-ameaca-novo-banimento',
     title:
@@ -37,7 +86,7 @@ export const ARTICLES: Article[] = [
     categoryLabel: 'Política de Calçada',
     bairro: 'Centro',
     publishedAt: '2026-12-24T18:50:00-03:00',
-    displayDate: 'Agora mesmo',
+    displayDate: '24 dez, às 18:50',
     readTime: '1 min de decreto natalino',
     author: 'Redação Sem Filtro',
     authorRole: 'Plantão Eleitoral Duvidoso',
@@ -52,7 +101,7 @@ export const ARTICLES: Article[] = [
       transcript:
         'Ói, vou logo dizendo aqui: quem falar de política de hoje até sábado no grupo vai levar ban, viu? Vai levar ban uma semaninha pra ficar pensando na vida no grupo aí, viu?',
     },
-    featured: 'hero',
+    featured: 'secondary',
     breaking: true,
     views: 1189450,
     content: [
@@ -152,7 +201,6 @@ export const ARTICLES: Article[] = [
     imagePortrait: true,
     imageCaption:
       'Print do grupo “Dominó chapa quente” registra o exato momento em que o chat é trancado com o aviso: “Você mudou as configurações deste grupo para permitir que somente admins enviem mensagens ao grupo.”',
-    featured: 'secondary',
     breaking: true,
     views: 963410,
     content: [
